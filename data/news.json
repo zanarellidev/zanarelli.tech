@@ -1,0 +1,545 @@
+{
+  "updated_at": "2026-11-28 21:23 UTC",
+  "feeds_ok": 21,
+  "feeds_total": 21,
+  "highlights": [
+    {
+      "headline": "Shadow AI: risco crescente de seguranca e governanca",
+      "summary": "Uso nao autorizado de ferramentas de IA nas empresas amplia lacunas de controle de acesso e auditoria.",
+      "impact": "Exige politicas de governanca e gateways centralizados de IA.",
+      "source": "The New Stack",
+      "url": "https://thenewstack.io/shadow-ai-employee-retention/"
+    },
+    {
+      "headline": "AWS lanca Account Access Manager para IAM multi-conta",
+      "summary": "Novo gerenciador centraliza atribuicao de usuarios a papeis IAM mantendo politicas de confianca e ABAC.",
+      "impact": "Reduz erros de configuracao de permissao em larga escala.",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    },
+    {
+      "headline": "Azure AI Gateway disponivel como servico independente",
+      "summary": "Gateway da Microsoft governa acesso a modelos de IA e servidores MCP com camada gratuita inicial.",
+      "impact": "Ajuda times a controlar custos, limites e seguranca de agentes.",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    },
+    {
+      "headline": "Modelos GGUF com malware atingem 2.400 usuarios",
+      "summary": "Pacotes LLM distribuidos no Hugging Face continham codigo malicioso oculto em artefatos.",
+      "impact": "Reforca necessidade de verificacao de supply chain em modelos.",
+      "source": "Hacker News",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "headline": "AWS Nitro Sandboxes isola execucao de agentes de IA",
+      "summary": "Ambientes isolados baseados em Nitro permitem rodar scripts gerados por agentes sem expor o host.",
+      "impact": "Eleva a seguranca operacional para automacoes autonomas.",
+      "source": "The New Stack",
+      "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/"
+    },
+    {
+      "headline": "Europa: criticas de privacidade na ePA e testes de seguranca em IA",
+      "summary": "Ex-autoridade alema cobra armazenamento federado no prontuario eletronico enquanto DeepSeek contrata auditoria externa.",
+      "impact": "Pressao regulatoria e auditorias independentes ganham peso na UE.",
+      "source": "Heise Online / TNW",
+      "url": "https://www.heise.de/news/Kritik-an-elektronischer-Patientenakte-Es-brennt-bei-der-ePA-11541550.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    }
+  ],
+  "items": [
+    {
+      "id": "N1",
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1110189/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_iso": "2026-11-27 14:22 UTC",
+      "summary": "Security updates have been issued by AlmaLinux (gdm, ghostscript, gnome-remote-desktop, grafana, kernel, kernel-rt, mariadb10.11, and virt:rhel and virt-devel:rhel), Debian (exim4, kernel, node-dompurify, and pam), Fedora (chromium, cockpit, forgejo, haveged, jupyterlab, kernel, mariadb10.11, mariadb11.8, mkvtoolnix, mosquitto, mozilla-ublock-origin, node...",
+      "corroborated_by": [
+        "LWN.net"
+      ]
+    },
+    {
+      "id": "N2",
+      "title": "Knuth: Moratorium on Bug Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_iso": "2026-11-28 21:55 UTC",
+      "summary": "Comments",
+      "corroborated_by": [
+        "Lobste.rs"
+      ]
+    },
+    {
+      "id": "N3",
+      "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+      "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_iso": "2026-11-28 20:51 UTC",
+      "summary": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack .",
+      "corroborated_by": [
+        "The New Stack"
+      ]
+    },
+    {
+      "id": "N4",
+      "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_iso": "2026-11-28 20:50 UTC",
+      "summary": "Comments",
+      "corroborated_by": [
+        "Lobste.rs"
+      ]
+    },
+    {
+      "id": "N5",
+      "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+      "url": "https://yawn.net/blog/mte-for-mastodon/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_iso": "2026-11-28 19:57 UTC",
+      "summary": "Comments",
+      "corroborated_by": [
+        "Lobste.rs"
+      ]
+    },
+    {
+      "id": "N6",
+      "title": "Moratorium",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_iso": "2026-11-28 17:53 UTC",
+      "summary": "",
+      "corroborated_by": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "N7",
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_iso": "2026-11-28 17:12 UTC",
+      "summary": "",
+      "corroborated_by": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "N8",
+      "title": "handyticket.de ausgefallen – zahlreiche Fahrkarten-Apps gestört",
+      "url": "https://www.heise.de/news/handyticket-de-ausgefallen-zahlreiche-Fahrkarten-Apps-gestoert-11541650.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_iso": "2026-11-28 17:04 UTC",
+      "summary": "Seit einigen Tagen zeigen viele Fahrkarten-Apps gebuchte Tickets nicht an. Dahinter steckt offenbar ein Ausfall bei handyticket.de.",
+      "corroborated_by": [
+        "Heise Online"
+      ]
+    },
+    {
+      "id": "N9",
+      "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+      "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_iso": "2026-11-28 17:00 UTC",
+      "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA’s Known Exploited Vulnerabilities (KEV) Catalog. It’s The post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed? appeared first on The New Stack .",
+      "corroborated_by": [
+        "The New Stack"
+      ]
+    },
+    {
+      "id": "N10",
+      "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+      "url": "https://thenewstack.io/shadow-ai-employee-retention/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_iso": "2026-11-28 16:00 UTC",
+      "summary": "Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of The post Shadow AI is not just a tech problem; it’s a people problem, too appeared first on The New Stack .",
+      "corroborated_by": [
+        "The New Stack"
+      ]
+    },
+    {
+      "id": "N11",
+      "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+      "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_iso": "2026-11-28 16:00 UTC",
+      "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
+      "corroborated_by": [
+        "InfoQ"
+      ]
+    },
+    {
+      "id": "N12",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_iso": "2026-11-28 15:55 UTC",
+      "summary": "",
+      "corroborated_by": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "N13",
+      "title": "Kritik an elektronischer Patientenakte: „Es brennt bei der ePA“",
+      "url": "https://www.heise.de/news/Kritik-an-elektronischer-Patientenakte-Es-brennt-bei-der-ePA-11541550.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_iso": "2026-11-28 14:51 UTC",
+      "summary": "Ex-Datenschützer Ulrich Kelber sieht gravierende Mängel bei der elektronischen Patientenakte und fordert stattdessen föderale Datenhaltung.",
+      "corroborated_by": [
+        "Heise Online"
+      ]
+    },
+    {
+      "id": "N14",
+      "title": "DeepSeek pays for outside test of whether V4 Pro could escape human control",
+      "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_iso": "2026-11-28 13:37 UTC",
+      "summary": "DeepSeek has paid an outside firm to test whether its flagship AI model could escape human control, the South China Morning Post reported on Saturday. The evaluation of V4 Pro was carried out by Concordia AI, a Beijing-based AI safety consultancy, and published on Wednesday. Concordia found that the model showed limited ability to copy […] This story cont...",
+      "corroborated_by": [
+        "The Next Web"
+      ]
+    },
+    {
+      "id": "N15",
+      "title": "US regulators shut United Fidelity Bank in biggest bank failure since 2024",
+      "url": "https://thenextweb.com/news/us-regulators-shut-united-fidelity-bank-in-biggest-bank-failure-since-2024",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_iso": "2026-11-28 13:27 UTC",
+      "summary": "US regulators closed United Fidelity Bank on Friday, the country’s largest bank failure in more than two years, Bloomberg reported. The Evansville, Indiana, lender had about $5.9bn in assets. The bank’s regulator, the OCC, shut it and put the Federal Deposit Insurance Corporation (FDIC) in charge. The FDIC said in a statement that First Citizens […] This...",
+      "corroborated_by": [
+        "The Next Web"
+      ]
+    },
+    {
+      "id": "N16",
+      "title": "About 40% of Instacart couriers also work for DoorDash, Gridwise data show",
+      "url": "https://thenextweb.com/news/about-40-of-instacart-couriers-also-work-for-doordash-gridwise-data-show",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_iso": "2026-11-28 13:03 UTC",
+      "summary": "About 40% of Instacart’s delivery workers also work for DoorDash, according to data from analytics company Gridwise. The figure, for the third quarter, was first reported by Business Insider on Saturday. DoorDash agreed in October to buy Instacart for about $17bn, or $65 a share. The deal still needs regulatory approval. The overlap matters because […] Th...",
+      "corroborated_by": [
+        "The Next Web"
+      ]
+    },
+    {
+      "id": "N17",
+      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_iso": "2026-11-28 10:08 UTC",
+      "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+      "corroborated_by": [
+        "InfoQ"
+      ]
+    },
+    {
+      "id": "N18",
+      "title": "Quantum: 'Five years, that's all we got…'",
+      "url": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_iso": "2026-11-28 09:24 UTC",
+      "summary": "Futuristic computing had a major presence in Chicago supercomputer show this year",
+      "corroborated_by": [
+        "The Register"
+      ]
+    },
+    {
+      "id": "N19",
+      "title": "Unkernel and Trynix just transported computing to 2035",
+      "url": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_iso": "2026-11-28 08:34 UTC",
+      "summary": "A fun demo has the potential to flip computing inside-out",
+      "corroborated_by": [
+        "The Register"
+      ]
+    },
+    {
+      "id": "N20",
+      "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+      "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_iso": "2026-11-28 07:57 UTC",
+      "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
+      "corroborated_by": [
+        "InfoQ"
+      ]
+    },
+    {
+      "id": "N21",
+      "title": "c't 3003 baut Fernseher mit KI-Agent um: Tizen wird zu „Apple TV“",
+      "url": "https://www.heise.de/news/c-t-3003-baut-Fernseher-mit-KI-Agent-um-Tizen-wird-zu-Apple-TV-11541121.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_iso": "2026-11-27 18:02 UTC",
+      "summary": "Schnell und einfach: Wir haben mit einem KI-Agenten die komplette Bedienoberfläche eines Samsung-TVs umgebaut – und Werbung und Tracker entfernt.",
+      "corroborated_by": [
+        "Heise Online"
+      ]
+    },
+    {
+      "id": "N22",
+      "title": "Smartphone shipments face another bleak year before modest 2028 comeback",
+      "url": "https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_iso": "2026-11-27 15:33 UTC",
+      "summary": "Counterpoint forecasts another 6% shipment drop in 2027, with volumes still below 2025 levels by decade's end",
+      "corroborated_by": [
+        "The Register"
+      ]
+    },
+    {
+      "id": "N23",
+      "title": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+      "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_iso": "2026-11-27 12:37 UTC",
+      "summary": "nextesy, a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round to accelerate growth in Switzerland, advance the development of its AI agents, and expand internationally over the course of next year. The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fif...",
+      "corroborated_by": [
+        "EU-Startups"
+      ]
+    },
+    {
+      "id": "N24",
+      "title": "Welcome to venture feudalism",
+      "url": "https://sifted.eu/articles/welcome-to-venture-feudalism/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_iso": "2026-11-27 10:58 UTC",
+      "summary": "",
+      "corroborated_by": [
+        "Sifted"
+      ]
+    },
+    {
+      "id": "N25",
+      "title": "Can Europe’s neolabs live up to the hype?",
+      "url": "https://sifted.eu/articles/europe-neolab-live-up-to-hype/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_iso": "2026-11-27 10:50 UTC",
+      "summary": "",
+      "corroborated_by": [
+        "Sifted"
+      ]
+    },
+    {
+      "id": "N26",
+      "title": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
+      "url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_iso": "2026-11-27 10:18 UTC",
+      "summary": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation. The round brings together Tiresias Angels, BPIFrance and two private banks. TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds, while BPIFrance contributed...",
+      "corroborated_by": [
+        "EU-Startups"
+      ]
+    },
+    {
+      "id": "N27",
+      "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
+      "url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_iso": "2026-11-28 21:30 UTC",
+      "summary": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes.",
+      "corroborated_by": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "N28",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_iso": "2026-11-28 21:15 UTC",
+      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
+      "corroborated_by": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "N29",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_iso": "2026-11-28 20:45 UTC",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "corroborated_by": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "N30",
+      "title": "People are pissed about Shrek 5’s new look",
+      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_iso": "2026-11-28 20:04 UTC",
+      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
+      "corroborated_by": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "N31",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_iso": "2026-11-28 18:54 UTC",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "corroborated_by": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "N32",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_iso": "2026-11-28 17:46 UTC",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "corroborated_by": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "N33",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_iso": "2026-11-28 16:43 UTC",
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "corroborated_by": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "N34",
+      "title": "7 Pro Tips to Get More Out of the Google Health App",
+      "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_iso": "2026-11-28 12:00 UTC",
+      "summary": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
+      "corroborated_by": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "N35",
+      "title": "Swift Saw the Secrets of Space Before Falling to Earth",
+      "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_iso": "2026-11-28 11:30 UTC",
+      "summary": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.",
+      "corroborated_by": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "N36",
+      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+      "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_iso": "2026-11-27 14:00 UTC",
+      "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully...",
+      "corroborated_by": [
+        "IEEE Spectrum"
+      ]
+    },
+    {
+      "id": "N37",
+      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_iso": "2026-11-27 13:00 UTC",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
+      "corroborated_by": [
+        "MIT Tech Review"
+      ]
+    },
+    {
+      "id": "N38",
+      "title": "Our 2027 Innovators Under 35 competition is now open",
+      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_iso": "2026-11-27 10:48 UTC",
+      "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations. We’re on the hunt for researchers and founders who are engineering solutions to some of…",
+      "corroborated_by": [
+        "MIT Tech Review"
+      ]
+    }
+  ]
+}
