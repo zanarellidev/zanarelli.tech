@@ -12,6 +12,7 @@ import json
 import os
 import re
 import time
+import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Set
@@ -78,16 +79,25 @@ def parse_ts(entry: Any) -> float:
     return time.time()
 
 
+def is_safe_http_url(url: str) -> bool:
+    try:
+        parsed = urllib.parse.urlparse(url)
+        return parsed.scheme in ("http", "https") and bool(parsed.netloc)
+    except Exception:
+        return False
+
+
 def fetch_feed(meta: Dict[str, str]) -> List[Dict[str, Any]]:
     req = urllib.request.Request(meta["url"], headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=12) as resp:
-        parsed = feedparser.parse(resp.read())
+        raw_bytes = resp.read(4 * 1024 * 1024)
+    parsed = feedparser.parse(raw_bytes)
     out = []
     now_ts = time.time()
     for entry in parsed.entries[:20]:
         title = strip_html(entry.get("title", ""), 200)
         link = (entry.get("link") or "").strip()
-        if not title or not link.startswith("http") or PROMO_RE.search(title):
+        if not title or not is_safe_http_url(link) or PROMO_RE.search(title):
             continue
         ts = parse_ts(entry)
         if ts > now_ts + 3600 or ts < now_ts - 48 * 3600:

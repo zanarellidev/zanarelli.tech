@@ -9,6 +9,8 @@
     <meta property="og:description" content="Edição diária com curadoria direta de fontes técnicas e jornalismo de tecnologia dos EUA e Europa.">
     <meta property="og:url" content="https://zanarelli.tech/">
     <meta name="color-scheme" content="light dark">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
     <link rel="canonical" href="https://zanarelli.tech/">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141413'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='36' fill='%23faf8f4'%3EZ.%3C/text%3E%3C/svg%3E">
     <title>zanarelli.tech | Tecnologia, Engenharia e Infraestrutura</title>
@@ -809,11 +811,21 @@
       const PAGE_LIMIT = 24;
 
       function esc(s) {
-        return (s || '')
+        return String(s || '')
           .replace(/&/g, '&amp;')
           .replace(/</g, '&lt;')
           .replace(/>/g, '&gt;')
-          .replace(/"/g, '&quot;');
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function safeUrl(u) {
+        try {
+          const parsed = new URL(String(u || ''));
+          return (parsed.protocol === 'https:' || parsed.protocol === 'http:') ? parsed.href : '#';
+        } catch {
+          return '#';
+        }
       }
 
       function cleanSummary(raw, title) {
@@ -913,7 +925,7 @@
           <div>
             <article class="lead-story">
               <div class="kicker">Destaque do Dia · ${esc(lead.source)}</div>
-              <h2><a href="${esc(lead.url)}" target="_blank" rel="noopener noreferrer">${esc(lead.headline)}</a></h2>
+              <h2><a href="${esc(safeUrl(lead.url))}" target="_blank" rel="noopener noreferrer">${esc(lead.headline)}</a></h2>
               <p class="lead-deck">${esc(lead.summary)}</p>
               ${lead.impact ? `<div class="impact-note"><strong>Por que importa:</strong> ${esc(lead.impact)}</div>` : ''}
             </article>
@@ -922,7 +934,7 @@
                 ${sub.map(h => `
                   <article class="sub-story">
                     <div class="kicker-muted">${esc(h.source)}</div>
-                    <h3><a href="${esc(h.url)}" target="_blank" rel="noopener noreferrer">${esc(h.headline)}</a></h3>
+                    <h3><a href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer">${esc(h.headline)}</a></h3>
                     <p>${esc(h.summary)}</p>
                     ${h.impact ? `<div class="sub-impact"><strong>Impacto:</strong> ${esc(h.impact)}</div>` : ''}
                   </article>
@@ -944,7 +956,7 @@
                   <span class="brief-num">0${i + 1}</span>
                   <div>
                     <div class="kicker-muted">${esc(h.source)}</div>
-                    <h3><a href="${esc(h.url)}" target="_blank" rel="noopener noreferrer">${esc(h.headline)}</a></h3>
+                    <h3><a href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer">${esc(h.headline)}</a></h3>
                     <p>${esc(h.summary)}</p>
                     ${h.impact ? `<div class="brief-impact">${esc(h.impact)}</div>` : ''}
                   </div>
@@ -975,7 +987,7 @@
               </div>
               <time class="wire-time" datetime="${esc(it.published_iso || '')}">${esc(formatTimeLabel(it))}</time>
             </div>
-            <h3><a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></h3>
+            <h3><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></h3>
             ${sum ? `<p>${esc(sum)}</p>` : ''}
             ${corrob}
           </li>
