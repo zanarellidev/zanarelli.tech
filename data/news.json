@@ -4,44 +4,44 @@
   "feeds_total": 21,
   "highlights": [
     {
-      "headline": "Shadow AI: risco crescente de seguranca e governanca",
-      "summary": "Uso nao autorizado de ferramentas de IA nas empresas amplia lacunas de controle de acesso e auditoria.",
-      "impact": "Exige politicas de governanca e gateways centralizados de IA.",
+      "headline": "Shadow AI amplia lacunas de segurança e governança corporativa",
+      "summary": "O uso não autorizado de ferramentas de IA dentro das empresas expõe fluxos críticos sem controle de acesso ou trilha de auditoria.",
+      "impact": "Pressiona times de plataforma a adotar gateways centralizados e políticas formais de IA.",
       "source": "The New Stack",
       "url": "https://thenewstack.io/shadow-ai-employee-retention/"
     },
     {
-      "headline": "AWS lanca Account Access Manager para IAM multi-conta",
-      "summary": "Novo gerenciador centraliza atribuicao de usuarios a papeis IAM mantendo politicas de confianca e ABAC.",
-      "impact": "Reduz erros de configuracao de permissao em larga escala.",
+      "headline": "AWS lança Account Access Manager para IAM multi-conta",
+      "summary": "Novo gerenciador centraliza a atribuição de usuários a papéis IAM mantendo políticas de confiança e controle baseado em atributos (ABAC).",
+      "impact": "Reduz erros de permissão e deriva de acesso em ambientes AWS em larga escala.",
       "source": "InfoQ",
       "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "headline": "Azure AI Gateway disponivel como servico independente",
-      "summary": "Gateway da Microsoft governa acesso a modelos de IA e servidores MCP com camada gratuita inicial.",
-      "impact": "Ajuda times a controlar custos, limites e seguranca de agentes.",
+      "headline": "Azure AI Gateway chega como serviço independente em GA",
+      "summary": "Gateway da Microsoft passa a governar tráfego de modelos e servidores MCP de forma desacoplada, com camada gratuita inicial.",
+      "impact": "Facilita controle de custos, rate limits e inspeção de prompts em agentes.",
       "source": "InfoQ",
       "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "headline": "Modelos GGUF com malware atingem 2.400 usuarios",
-      "summary": "Pacotes LLM distribuidos no Hugging Face continham codigo malicioso oculto em artefatos.",
-      "impact": "Reforca necessidade de verificacao de supply chain em modelos.",
+      "headline": "Modelos GGUF maliciosos no Hugging Face atingem 2.400 usuários",
+      "summary": "Artefatos LLM distribuídos publicamente escondiam código malicioso executado durante o carregamento de pesos e metadados.",
+      "impact": "Reforça a exigência de verificação de assinaturas e supply chain em modelos open-weights.",
       "source": "Hacker News",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
     },
     {
-      "headline": "AWS Nitro Sandboxes isola execucao de agentes de IA",
-      "summary": "Ambientes isolados baseados em Nitro permitem rodar scripts gerados por agentes sem expor o host.",
-      "impact": "Eleva a seguranca operacional para automacoes autonomas.",
+      "headline": "AWS Nitro Sandboxes isola execução de scripts por agentes de IA",
+      "summary": "Microambientes isolados via hardware Nitro permitem rodar código gerado por agentes sem expor credenciais ou sistema do host.",
+      "impact": "Eleva a barra operacional para execuções autônomas em produção.",
       "source": "The New Stack",
       "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/"
     },
     {
-      "headline": "Europa: criticas de privacidade na ePA e testes de seguranca em IA",
-      "summary": "Ex-autoridade alema cobra armazenamento federado no prontuario eletronico enquanto DeepSeek contrata auditoria externa.",
-      "impact": "Pressao regulatoria e auditorias independentes ganham peso na UE.",
+      "headline": "Europa: críticas de privacidade na ePA e auditorias externas de IA",
+      "summary": "Ex-autoridade alemã cobra armazenamento federado no prontuário eletrônico nacional enquanto grandes laboratórios ampliam auditorias independentes.",
+      "impact": "Pressão regulatória e escrutínio técnico ganham peso nas decisões de arquitetura na UE.",
       "source": "Heise Online / TNW",
       "url": "https://www.heise.de/news/Kritik-an-elektronischer-Patientenakte-Es-brennt-bei-der-ePA-11541550.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     }

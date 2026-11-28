@@ -95,6 +95,9 @@ def fetch_feed(meta: Dict[str, str]) -> List[Dict[str, Any]]:
         raw_sum = entry.get("summary") or entry.get("description") or ""
         if meta["name"] == "Hacker News" and "Comments URL:" in raw_sum:
             raw_sum = ""
+        cleaned_sum = strip_html(raw_sum, 300)
+        if cleaned_sum.lower() in {"comments", "comment"} or cleaned_sum == title:
+            cleaned_sum = ""
         out.append({
             "title": title,
             "url": link,
@@ -103,7 +106,7 @@ def fetch_feed(meta: Dict[str, str]) -> List[Dict[str, Any]]:
             "category": meta["category"],
             "published_ts": ts,
             "published_iso": datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-            "summary": strip_html(raw_sum, 300),
+            "summary": cleaned_sum,
             "hash": hashlib.sha256(link.split("?", 1)[0].rstrip("/").encode()).hexdigest()[:16],
         })
     return out
