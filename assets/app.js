@@ -17,7 +17,8 @@ const FILTER_LABEL = {
   software: 'Software & IA',
   cloud: 'Cloud & Infra',
   eua: 'América do Norte (EUA)',
-  europa: 'Europa'
+  europa: 'Europa',
+  global: 'Global / Multi-região'
 };
 
 let DATA = { items: [], highlights: [] };
@@ -97,6 +98,7 @@ function matchesFilter(item, filter) {
   const region = (item.region || '').toLowerCase();
   const cat = (item.category || '').toLowerCase();
   if (filter === 'all') return true;
+  if (filter === 'global') return region === 'global';
   if (filter === 'eua') return region.includes('eua');
   if (filter === 'europa') return region.includes('europa');
   if (filter === 'tech') return cat === 'tech';
@@ -105,34 +107,16 @@ function matchesFilter(item, filter) {
   return true;
 }
 
-function setTheme(theme) {
-  document.documentElement.setAttribute('data-theme', theme);
-  try {
-    localStorage.setItem('zt_theme', theme);
-  } catch { /* ignore */ }
-  $('themeBtn').textContent = theme === 'dark' ? 'Tema: Escuro' : 'Tema: Claro';
-}
-
-(function initTheme() {
-  let saved = null;
-  try { saved = localStorage.getItem('zt_theme'); } catch { /* ignore */ }
-  if (saved === 'dark' || saved === 'light') {
-    setTheme(saved);
-  } else {
-    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    setTheme(prefersDark ? 'dark' : 'light');
-  }
-})();
-
-$('themeBtn').addEventListener('click', () => {
-  const current = document.documentElement.getAttribute('data-theme');
-  setTheme(current === 'dark' ? 'light' : 'dark');
-});
-
 function renderFrontPage() {
   const section = $('frontPage');
   const query = ($('searchInput').value || '').trim();
-  const list = DATA.highlights || [];
+  // Curated highlights when present; otherwise the newest items lead the page.
+  const curated = (DATA.highlights || []).length > 0;
+  const list = curated ? DATA.highlights : [...(DATA.items || [])]
+    .sort((a, b) => parseUtcTs(b) - parseUtcTs(a))
+    .filter(it => cleanSummary(it.summary, it.title))
+    .slice(0, 6)
+    .map(it => ({ headline: it.title, summary: cleanSummary(it.summary, it.title), source: it.source, url: it.url }));
   const showFront = currentFilter === 'all' && !currentSource && !query && list.length > 0;
   section.hidden = !showFront;
   if (!showFront) return;
@@ -144,7 +128,7 @@ function renderFrontPage() {
   const leftHtml = `
     <div>
       <article class="lead-story">
-        <div class="kicker">Destaque do Dia · ${esc(lead.source)}</div>
+        <div class="kicker">${curated ? 'Destaque do Dia' : 'Mais recente'} · ${esc(lead.source)}</div>
         <h2><a href="${esc(safeUrl(lead.url))}" target="_blank" rel="noopener noreferrer">${esc(lead.headline)}</a></h2>
         <p class="lead-deck">${esc(lead.summary)}</p>
         ${lead.impact ? `<div class="impact-note"><strong>Por que importa:</strong> ${esc(lead.impact)}</div>` : ''}
@@ -168,12 +152,12 @@ function renderFrontPage() {
     <div>
       <div class="brief-head">
         <h2>Em Pauta na Edição</h2>
-        <span class="kicker-muted">${brief.length} notas</span>
+        <span class="kicker-muted">${brief.length} ${brief.length === 1 ? 'nota' : 'notas'}</span>
       </div>
       <ol class="brief-list">
         ${brief.map((h, i) => `
           <li class="brief-item">
-            <span class="brief-num">0${i + 1}</span>
+            <span class="brief-num">${String(i + 1).padStart(2, '0')}</span>
             <div>
               <div class="kicker-muted">${esc(h.source)}</div>
               <h3><a href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer">${esc(h.headline)}</a></h3>
@@ -186,7 +170,7 @@ function renderFrontPage() {
     </div>
   `;
 
-  $('frontGrid').innerHTML = `${leftHtml}<div class="v-rule" aria-hidden="true"></div>${rightHtml}`;
+  $('frontGrid').innerHTML = leftHtml + rightHtml;
 }
 
 function renderWireItem(it) {
@@ -303,14 +287,14 @@ function renderRail() {
   const distRows = [
     { key: 'eua', label: 'EUA & América do Norte', count: usCount, cls: '' },
     { key: 'europa', label: 'Europa', count: euCount, cls: 'eu' },
-    { key: 'all', label: 'Global / Multi-região', count: globalCount, cls: '' }
+    { key: 'global', label: 'Global / Multi-região', count: globalCount, cls: '' }
   ];
 
   $('regionDist').innerHTML = distRows.map(r => {
     const pct = Math.round((r.count / total) * 100);
     return `
       <li>
-        <button class="dist-btn ${r.cls}" data-jump-filter="${r.key}" type="button">
+        <button class="dist-btn ${r.cls}" data-jump-filter="${r.key}" aria-pressed="${currentFilter === r.key}" type="button">
           <div class="dist-row">
             <span>${esc(r.label)}</span>
             <span>${r.count} (${pct}%)</span>
@@ -329,7 +313,7 @@ function renderRail() {
 
   $('sourcesList').innerHTML = sortedSources.map(([name, count]) => `
     <li>
-      <button class="src-btn ${currentSource === name ? 'active' : ''}" data-source="${esc(name)}" type="button">
+      <button class="src-btn ${currentSource === name ? 'active' : ''}" data-source="${esc(name)}" aria-pressed="${currentSource === name}" type="button">
         <span class="src-name">${esc(name)}</span>
         <span class="src-meta">${count}</span>
       </button>
@@ -337,7 +321,16 @@ function renderRail() {
   `).join('');
 }
 
+function setPressed(selector, isOn) {
+  document.querySelectorAll(selector).forEach(b => {
+    const on = isOn(b);
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', String(on));
+  });
+}
+
 function syncAll() {
+  setPressed('#sectionTabs .sec-btn', b => b.dataset.filter === currentFilter);
   renderFrontPage();
   renderWire();
   renderRail();
@@ -346,7 +339,6 @@ function syncAll() {
 $('sectionTabs').addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-filter]');
   if (!btn) return;
-  document.querySelectorAll('#sectionTabs .sec-btn').forEach(b => b.classList.toggle('active', b === btn));
   currentFilter = btn.getAttribute('data-filter');
   showAll = false;
   syncAll();
@@ -355,7 +347,7 @@ $('sectionTabs').addEventListener('click', (e) => {
 $('viewModes').addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-mode]');
   if (!btn) return;
-  document.querySelectorAll('#viewModes .mode-btn').forEach(b => b.classList.toggle('active', b === btn));
+  setPressed('#viewModes .mode-btn', b => b === btn);
   viewMode = btn.getAttribute('data-mode');
   renderWire();
 });
@@ -367,7 +359,6 @@ $('regionDist').addEventListener('click', (e) => {
   currentFilter = target;
   currentSource = '';
   showAll = false;
-  document.querySelectorAll('#sectionTabs .sec-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-filter') === target));
   syncAll();
 });
 
@@ -392,7 +383,6 @@ function clearAllFilters() {
   $('searchInput').value = '';
   $('searchClear').hidden = true;
   $('searchHint').hidden = false;
-  document.querySelectorAll('#sectionTabs .sec-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-filter') === 'all'));
   syncAll();
 }
 
@@ -410,6 +400,7 @@ $('searchClear').addEventListener('click', () => {
   $('searchInput').value = '';
   $('searchClear').hidden = true;
   $('searchHint').hidden = false;
+  showAll = false;
   syncAll();
   $('searchInput').focus();
 });

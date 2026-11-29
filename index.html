@@ -15,18 +15,20 @@
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="stylesheet" href="/assets/style.css">
     <title>zanarelli.tech | Tecnologia, Engenharia e Infraestrutura</title>
+    <script src="/assets/theme.js"></script>
   </head>
   <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <div class="utility">
       <div class="wrap utility-inner">
         <div class="utility-left">
           <span id="editionDate"><span class="live-dot"></span>Edição diária</span>
-          <span id="statusLine">Sincronizando fontes...</span>
+          <span id="statusLine" role="status">Sincronizando fontes...</span>
         </div>
         <div class="utility-right">
           <a href="https://zanarelli.dev">zanarelli.dev</a>
           <a href="https://zanarellidev.github.io">Perfil</a>
-          <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema">Tema: Claro</button>
+          <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema"></button>
         </div>
       </div>
     </div>
@@ -47,12 +49,12 @@
     <nav class="nav-bar" aria-label="Seções">
       <div class="wrap nav-inner">
         <div class="sections" id="sectionTabs">
-          <button class="sec-btn active" data-filter="all" type="button">Primeira Página</button>
-          <button class="sec-btn" data-filter="tech" type="button">Mercado &amp; Big Tech</button>
-          <button class="sec-btn" data-filter="software" type="button">Software &amp; IA</button>
-          <button class="sec-btn" data-filter="cloud" type="button">Cloud &amp; Infra</button>
-          <button class="sec-btn" data-filter="eua" type="button">EUA</button>
-          <button class="sec-btn" data-filter="europa" type="button">Europa</button>
+          <button class="sec-btn active" aria-pressed="true" data-filter="all" type="button">Primeira Página</button>
+          <button class="sec-btn" aria-pressed="false" data-filter="tech" type="button">Mercado &amp; Big Tech</button>
+          <button class="sec-btn" aria-pressed="false" data-filter="software" type="button">Software &amp; IA</button>
+          <button class="sec-btn" aria-pressed="false" data-filter="cloud" type="button">Cloud &amp; Infra</button>
+          <button class="sec-btn" aria-pressed="false" data-filter="eua" type="button">EUA</button>
+          <button class="sec-btn" aria-pressed="false" data-filter="europa" type="button">Europa</button>
         </div>
         <div class="search-wrap">
           <input id="searchInput" class="search-input" type="search" placeholder="Filtrar títulos, empresas ou fontes" aria-label="Buscar notícias">
@@ -62,7 +64,7 @@
       </div>
     </nav>
 
-    <main class="wrap">
+    <main class="wrap" id="conteudo">
       <section class="front-page" id="frontPage" aria-label="Destaques da Edição">
         <div class="front-grid" id="frontGrid"></div>
       </section>
@@ -75,8 +77,8 @@
               <span class="wire-count" id="wireCount">0 publicações</span>
             </div>
             <div class="wire-controls" id="viewModes">
-              <button class="mode-btn active" data-mode="chrono" type="button">Cronológico</button>
-              <button class="mode-btn" data-mode="region" type="button">Por região</button>
+              <button class="mode-btn active" aria-pressed="true" data-mode="chrono" type="button">Cronológico</button>
+              <button class="mode-btn" aria-pressed="false" data-mode="region" type="button">Por região</button>
             </div>
           </div>
 
@@ -91,9 +93,7 @@
           </div>
         </section>
 
-        <div class="v-rule" aria-hidden="true"></div>
-
-        <aside aria-label="Painel editorial">
+                <aside aria-label="Painel editorial">
           <div class="rail-block">
             <h2 class="rail-head">Cobertura por Região</h2>
             <ul class="dist-list" id="regionDist"></ul>
