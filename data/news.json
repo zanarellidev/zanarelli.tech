@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-11-28 21:23 UTC",
+  "updated_at": "2026-11-29 23:47 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
+  "highlights_at": "2026-11-28 21:23 UTC",
   "highlights": [
     {
       "headline": "Shadow AI amplia lacunas de segurança e governança corporativa",
@@ -48,498 +49,433 @@
   ],
   "items": [
     {
-      "id": "N1",
-      "title": "Security updates for Friday",
-      "url": "https://lwn.net/Articles/1110189/",
+      "title": "Kernel prepatch 7.4-rc5",
+      "url": "https://lwn.net/Articles/1110302/",
       "source": "LWN.net",
       "region": "EUA/Europa",
       "category": "systems",
-      "published_iso": "2026-11-27 14:22 UTC",
-      "summary": "Security updates have been issued by AlmaLinux (gdm, ghostscript, gnome-remote-desktop, grafana, kernel, kernel-rt, mariadb10.11, and virt:rhel and virt-devel:rhel), Debian (exim4, kernel, node-dompurify, and pam), Fedora (chromium, cockpit, forgejo, haveged, jupyterlab, kernel, mariadb10.11, mariadb11.8, mkvtoolnix, mosquitto, mozilla-ublock-origin, node...",
-      "corroborated_by": [
-        "LWN.net"
-      ]
+      "published_ts": 1795995871.0,
+      "published_iso": "2026-11-29 23:44 UTC",
+      "summary": "The 7.4-rc5 kernel prepatch is out for testing. A little bit of everything, in other words. Or, to put it more accurately, not so much \"little\" bit. Nothing looks particularly strange - there's a *lot* if small fixes for error paths etc. Things those LLM's are so good at catching, and that seldom...",
+      "hash": "d07c533ea09494b5"
     },
     {
-      "id": "N2",
-      "title": "Knuth: Moratorium on Bug Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "title": "Gram 3.6.1 released",
+      "url": "https://gram-editor.com/posts/release-3.6.1/",
       "source": "Lobste.rs",
       "region": "Global",
       "category": "software",
-      "published_iso": "2026-11-28 21:55 UTC",
-      "summary": "Comments",
-      "corroborated_by": [
-        "Lobste.rs"
-      ]
+      "published_ts": 1795995570.0,
+      "published_iso": "2026-11-29 23:39 UTC",
+      "summary": "",
+      "hash": "69b58d3118ef1eaa"
     },
     {
-      "id": "N3",
-      "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
-      "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+      "title": "A `fork(2)` in the road",
+      "url": "https://brandur.org/fragments/fork-in-the-road",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1795995447.0,
+      "published_iso": "2026-11-29 23:37 UTC",
+      "summary": "",
+      "hash": "2e42eaf63dbc7cef"
+    },
+    {
+      "title": "I ported my Vulkan game engine to macOS in one day",
+      "url": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1795991811.0,
+      "published_iso": "2026-11-29 22:36 UTC",
+      "summary": "",
+      "hash": "5646bdc3bfc5b1b3"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795989297.0,
+      "published_iso": "2026-11-29 21:54 UTC",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "hash": "a3fee5fc8afbd731"
+    },
+    {
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1795988762.0,
+      "published_iso": "2026-11-29 21:46 UTC",
+      "summary": "",
+      "hash": "22889601925107a2"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795988628.0,
+      "published_iso": "2026-11-29 21:43 UTC",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, in...",
+      "hash": "512e6210ed674ab4"
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795987771.0,
+      "published_iso": "2026-11-29 21:29 UTC",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "hash": "8e4bba6cb4448b8e"
+    },
+    {
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795986061.0,
+      "published_iso": "2026-11-29 21:01 UTC",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+      "hash": "da90e15f94155c03"
+    },
+    {
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795983612.0,
+      "published_iso": "2026-11-29 20:20 UTC",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "hash": "9b86b03d58ad3358"
+    },
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1795983492.0,
+      "published_iso": "2026-11-29 20:18 UTC",
+      "summary": "",
+      "hash": "d08af9f81f26e42b"
+    },
+    {
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795982546.0,
+      "published_iso": "2026-11-29 20:02 UTC",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Ja...",
+      "hash": "48b45808ee9b13c5"
+    },
+    {
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795981619.0,
+      "published_iso": "2026-11-29 19:46 UTC",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "hash": "fd76986d435a75c7"
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1795976891.0,
+      "published_iso": "2026-11-29 18:28 UTC",
+      "summary": "",
+      "hash": "400c8653c5003f6b"
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1795973169.0,
+      "published_iso": "2026-11-29 17:26 UTC",
+      "summary": "",
+      "hash": "7a9742a2d62130aa"
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1795972322.0,
+      "published_iso": "2026-11-29 17:12 UTC",
+      "summary": "",
+      "hash": "e83e3f33e3f554d7"
+    },
+    {
+      "title": "UK streaming viewers would pay the BBC licence fee, Sunday Times reports",
+      "url": "https://thenextweb.com/news/uk-streaming-viewers-would-pay-the-bbc-licence-fee-sunday-times-reports",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1795968163.0,
+      "published_iso": "2026-11-29 16:02 UTC",
+      "summary": "UK viewers of streaming services such as Netflix and Amazon Prime Video would have to pay the BBC licence fee under government plans, the Sunday Times reported. Marcus Wright covered the report for Bloomberg. Culture Secretary Lisa Nandy will announce the overhaul before Christmas, according to t...",
+      "hash": "bc629af627fb5ba9"
+    },
+    {
+      "title": "Three AI agents share one IAM role. Which one ran up the bill?",
+      "url": "https://thenewstack.io/attribute-aws-ai-spend/",
       "source": "The New Stack",
       "region": "EUA",
       "category": "cloud",
-      "published_iso": "2026-11-28 20:51 UTC",
-      "summary": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack .",
-      "corroborated_by": [
-        "The New Stack"
-      ]
+      "published_ts": 1795968000.0,
+      "published_iso": "2026-11-29 16:00 UTC",
+      "summary": "Since April, AWS has been able to charge Bedrock inference to an IAM user or role, so Cost Explorer can The post Three AI agents share one IAM role. Which one ran up the bill? appeared first on The New Stack .",
+      "hash": "a1a3ae89114cbda5"
     },
     {
-      "id": "N4",
-      "title": "Native regions: a borrow-checked sublanguage inside Clojure",
-      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_iso": "2026-11-28 20:50 UTC",
-      "summary": "Comments",
-      "corroborated_by": [
-        "Lobste.rs"
-      ]
+      "title": "Musk says Google wants to rent more computing power from SpaceX",
+      "url": "https://thenextweb.com/news/musk-says-google-wants-to-rent-more-computing-power-from-spacex",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1795967426.0,
+      "published_iso": "2026-11-29 15:50 UTC",
+      "summary": "Google has shown interest in renting more computing power from SpaceX, Elon Musk said on X early on Saturday. He gave no further details, Valentine Baldassari reported for Bloomberg. Musk made the comment in reply to a user comparing Google and Anthropic, two of SpaceX’s compute customers. “Not s...",
+      "hash": "bb8e9a5831d7ae6f"
     },
     {
-      "id": "N5",
-      "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
-      "url": "https://yawn.net/blog/mte-for-mastodon/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_iso": "2026-11-28 19:57 UTC",
-      "summary": "Comments",
-      "corroborated_by": [
-        "Lobste.rs"
-      ]
+      "title": "EU countries reportedly drop a plan to name China as a cyber threat",
+      "url": "https://thenextweb.com/news/eu-countries-reportedly-drop-a-plan-to-name-china-as-a-cyber-threat",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1795966699.0,
+      "published_iso": "2026-11-29 15:38 UTC",
+      "summary": "EU governments have dropped a plan that would have let the bloc label a whole country as a cybersecurity threat, Sam Clark reported for POLITICO. The measure was part of the planned revamp of the EU’s Cybersecurity Act, known as CSA2. Any country could in theory have been named. However, the meas...",
+      "hash": "94c0156b10ec5393"
     },
     {
-      "id": "N6",
-      "title": "Moratorium",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_iso": "2026-11-28 17:53 UTC",
-      "summary": "",
-      "corroborated_by": [
-        "Hacker News"
-      ]
+      "title": "Google reportedly halts its Belgian data centre in a Wallonia permit row",
+      "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1795966483.0,
+      "published_iso": "2026-11-29 15:34 UTC",
+      "summary": "Google has stopped work on an AI data centre in Farciennes, Belgium, after local officials said it was building without the right permit. The company confirmed the halt to Antoaneta Roussi at POLITICO on Sunday. “We have halted works consistent with the direction from local authorities and pendin...",
+      "hash": "a9ee30a341fb3eec"
     },
     {
-      "id": "N7",
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_iso": "2026-11-28 17:12 UTC",
-      "summary": "",
-      "corroborated_by": [
-        "Hacker News"
-      ]
+      "title": "Why giving AI agents more data can actually make them less reliable",
+      "url": "https://thenewstack.io/ai-agent-data-reliability/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1795964400.0,
+      "published_iso": "2026-11-29 15:00 UTC",
+      "summary": "There’s a common assumption in agent design: If the model can read everything, give it everything. Load the wiki, the The post Why giving AI agents more data can actually make them less reliable appeared first on The New Stack .",
+      "hash": "23fa0f38c249b8b6"
     },
     {
-      "id": "N8",
       "title": "handyticket.de ausgefallen – zahlreiche Fahrkarten-Apps gestört",
       "url": "https://www.heise.de/news/handyticket-de-ausgefallen-zahlreiche-Fahrkarten-Apps-gestoert-11541650.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
       "source": "Heise Online",
       "region": "Europa (DE)",
       "category": "tech",
-      "published_iso": "2026-11-28 17:04 UTC",
+      "published_ts": 1795963740.0,
+      "published_iso": "2026-11-29 14:49 UTC",
       "summary": "Seit einigen Tagen zeigen viele Fahrkarten-Apps gebuchte Tickets nicht an. Dahinter steckt offenbar ein Ausfall bei handyticket.de.",
-      "corroborated_by": [
-        "Heise Online"
-      ]
+      "hash": "b3ae163cfbc50d48"
     },
     {
-      "id": "N9",
+      "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+      "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795953600.0,
+      "published_iso": "2026-11-29 12:00 UTC",
+      "summary": "The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again.",
+      "hash": "1723ce00a4468f80"
+    },
+    {
+      "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
+      "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795951800.0,
+      "published_iso": "2026-11-29 11:30 UTC",
+      "summary": "Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.",
+      "hash": "cfc537dcce7d74ba"
+    },
+    {
+      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795950000.0,
+      "published_iso": "2026-11-29 11:00 UTC",
+      "summary": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.",
+      "hash": "a930c53d7b5a6cc9"
+    },
+    {
+      "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
+      "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1795948200.0,
+      "published_iso": "2026-11-29 10:30 UTC",
+      "summary": "For two months I have been trying, with the help of Apple, to set up and test the new kid controls in iOS 27. It’s been an ordeal.",
+      "hash": "8627bde09ffe9912"
+    },
+    {
+      "title": "Bus display knows its name, but not when any services are arriving",
+      "url": "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1795947180.0,
+      "published_iso": "2026-11-29 10:13 UTC",
+      "summary": "The modern world is great: even bus stops can get stuck booting",
+      "hash": "8c7a0632ecd4df66"
+    },
+    {
+      "title": "BOFH: I've started, so I'll blame someone else",
+      "url": "https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1795943280.0,
+      "published_iso": "2026-11-29 09:08 UTC",
+      "summary": "Our unfriendly neighborhood sysadmin takes the hot seat for two minutes",
+      "hash": "ea3c393b1f2e50b2"
+    },
+    {
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1795939680.0,
+      "published_iso": "2026-11-29 08:08 UTC",
+      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval,...",
+      "hash": "89f93018787f925b"
+    },
+    {
+      "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+      "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1795899079.0,
+      "published_iso": "2026-11-28 20:51 UTC",
+      "summary": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack .",
+      "hash": "6949ad225f020e73"
+    },
+    {
       "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
       "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
       "source": "The New Stack",
       "region": "EUA",
       "category": "cloud",
+      "published_ts": 1795885200.0,
       "published_iso": "2026-11-28 17:00 UTC",
       "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA’s Known Exploited Vulnerabilities (KEV) Catalog. It’s The post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed? appeared first on The New Stack .",
-      "corroborated_by": [
-        "The New Stack"
-      ]
+      "hash": "c43853fe3ea96531"
     },
     {
-      "id": "N10",
-      "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
-      "url": "https://thenewstack.io/shadow-ai-employee-retention/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_iso": "2026-11-28 16:00 UTC",
-      "summary": "Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of The post Shadow AI is not just a tech problem; it’s a people problem, too appeared first on The New Stack .",
-      "corroborated_by": [
-        "The New Stack"
-      ]
-    },
-    {
-      "id": "N11",
       "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
       "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "region": "EUA/Global",
       "category": "software",
+      "published_ts": 1795881600.0,
       "published_iso": "2026-11-28 16:00 UTC",
-      "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
-      "corroborated_by": [
-        "InfoQ"
-      ]
+      "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio...",
+      "hash": "67ee5f8a79a370a0"
     },
     {
-      "id": "N12",
-      "title": "Silently degrading the model's capabilities IS sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_iso": "2026-11-28 15:55 UTC",
-      "summary": "",
-      "corroborated_by": [
-        "Hacker News"
-      ]
-    },
-    {
-      "id": "N13",
       "title": "Kritik an elektronischer Patientenakte: „Es brennt bei der ePA“",
       "url": "https://www.heise.de/news/Kritik-an-elektronischer-Patientenakte-Es-brennt-bei-der-ePA-11541550.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
       "source": "Heise Online",
       "region": "Europa (DE)",
       "category": "tech",
+      "published_ts": 1795877460.0,
       "published_iso": "2026-11-28 14:51 UTC",
-      "summary": "Ex-Datenschützer Ulrich Kelber sieht gravierende Mängel bei der elektronischen Patientenakte und fordert stattdessen föderale Datenhaltung.",
-      "corroborated_by": [
-        "Heise Online"
-      ]
+      "summary": "Der frühere Bundesdatenschutzbeauftragte sieht gravierende Mängel bei der elektronischen Patientenakte und fordert stattdessen föderale Datenhaltung.",
+      "hash": "afeb22e2b93d3fca"
     },
     {
-      "id": "N14",
-      "title": "DeepSeek pays for outside test of whether V4 Pro could escape human control",
-      "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_iso": "2026-11-28 13:37 UTC",
-      "summary": "DeepSeek has paid an outside firm to test whether its flagship AI model could escape human control, the South China Morning Post reported on Saturday. The evaluation of V4 Pro was carried out by Concordia AI, a Beijing-based AI safety consultancy, and published on Wednesday. Concordia found that the model showed limited ability to copy […] This story cont...",
-      "corroborated_by": [
-        "The Next Web"
-      ]
+      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1795874401.0,
+      "published_iso": "2026-11-28 14:00 UTC",
+      "summary": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offer...",
+      "hash": "ef4c6d9545597841"
     },
     {
-      "id": "N15",
-      "title": "US regulators shut United Fidelity Bank in biggest bank failure since 2024",
-      "url": "https://thenextweb.com/news/us-regulators-shut-united-fidelity-bank-in-biggest-bank-failure-since-2024",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_iso": "2026-11-28 13:27 UTC",
-      "summary": "US regulators closed United Fidelity Bank on Friday, the country’s largest bank failure in more than two years, Bloomberg reported. The Evansville, Indiana, lender had about $5.9bn in assets. The bank’s regulator, the OCC, shut it and put the Federal Deposit Insurance Corporation (FDIC) in charge. The FDIC said in a statement that First Citizens […] This...",
-      "corroborated_by": [
-        "The Next Web"
-      ]
-    },
-    {
-      "id": "N16",
-      "title": "About 40% of Instacart couriers also work for DoorDash, Gridwise data show",
-      "url": "https://thenextweb.com/news/about-40-of-instacart-couriers-also-work-for-doordash-gridwise-data-show",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_iso": "2026-11-28 13:03 UTC",
-      "summary": "About 40% of Instacart’s delivery workers also work for DoorDash, according to data from analytics company Gridwise. The figure, for the third quarter, was first reported by Business Insider on Saturday. DoorDash agreed in October to buy Instacart for about $17bn, or $65 a share. The deal still needs regulatory approval. The overlap matters because […] Th...",
-      "corroborated_by": [
-        "The Next Web"
-      ]
-    },
-    {
-      "id": "N17",
       "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
       "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "region": "EUA/Global",
       "category": "software",
+      "published_ts": 1795860480.0,
       "published_iso": "2026-11-28 10:08 UTC",
       "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
-      "corroborated_by": [
-        "InfoQ"
-      ]
+      "hash": "93d00131d0c409e5"
     },
     {
-      "id": "N18",
       "title": "Quantum: 'Five years, that's all we got…'",
       "url": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034",
       "source": "The Register",
       "region": "Europa (UK)",
       "category": "tech",
+      "published_ts": 1795857840.0,
       "published_iso": "2026-11-28 09:24 UTC",
       "summary": "Futuristic computing had a major presence in Chicago supercomputer show this year",
-      "corroborated_by": [
-        "The Register"
-      ]
+      "hash": "764e7d5d7a7f3318"
     },
     {
-      "id": "N19",
       "title": "Unkernel and Trynix just transported computing to 2035",
       "url": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
       "source": "The Register",
       "region": "Europa (UK)",
       "category": "tech",
+      "published_ts": 1795854840.0,
       "published_iso": "2026-11-28 08:34 UTC",
       "summary": "A fun demo has the potential to flip computing inside-out",
-      "corroborated_by": [
-        "The Register"
-      ]
+      "hash": "3d1afd9f3d732106"
     },
     {
-      "id": "N20",
       "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
       "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "region": "EUA/Global",
       "category": "software",
+      "published_ts": 1795852620.0,
       "published_iso": "2026-11-28 07:57 UTC",
       "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
-      "corroborated_by": [
-        "InfoQ"
-      ]
-    },
-    {
-      "id": "N21",
-      "title": "c't 3003 baut Fernseher mit KI-Agent um: Tizen wird zu „Apple TV“",
-      "url": "https://www.heise.de/news/c-t-3003-baut-Fernseher-mit-KI-Agent-um-Tizen-wird-zu-Apple-TV-11541121.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_iso": "2026-11-27 18:02 UTC",
-      "summary": "Schnell und einfach: Wir haben mit einem KI-Agenten die komplette Bedienoberfläche eines Samsung-TVs umgebaut – und Werbung und Tracker entfernt.",
-      "corroborated_by": [
-        "Heise Online"
-      ]
-    },
-    {
-      "id": "N22",
-      "title": "Smartphone shipments face another bleak year before modest 2028 comeback",
-      "url": "https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_iso": "2026-11-27 15:33 UTC",
-      "summary": "Counterpoint forecasts another 6% shipment drop in 2027, with volumes still below 2025 levels by decade's end",
-      "corroborated_by": [
-        "The Register"
-      ]
-    },
-    {
-      "id": "N23",
-      "title": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
-      "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_iso": "2026-11-27 12:37 UTC",
-      "summary": "nextesy, a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round to accelerate growth in Switzerland, advance the development of its AI agents, and expand internationally over the course of next year. The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fif...",
-      "corroborated_by": [
-        "EU-Startups"
-      ]
-    },
-    {
-      "id": "N24",
-      "title": "Welcome to venture feudalism",
-      "url": "https://sifted.eu/articles/welcome-to-venture-feudalism/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_iso": "2026-11-27 10:58 UTC",
-      "summary": "",
-      "corroborated_by": [
-        "Sifted"
-      ]
-    },
-    {
-      "id": "N25",
-      "title": "Can Europe’s neolabs live up to the hype?",
-      "url": "https://sifted.eu/articles/europe-neolab-live-up-to-hype/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_iso": "2026-11-27 10:50 UTC",
-      "summary": "",
-      "corroborated_by": [
-        "Sifted"
-      ]
-    },
-    {
-      "id": "N26",
-      "title": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
-      "url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_iso": "2026-11-27 10:18 UTC",
-      "summary": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation. The round brings together Tiresias Angels, BPIFrance and two private banks. TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds, while BPIFrance contributed...",
-      "corroborated_by": [
-        "EU-Startups"
-      ]
-    },
-    {
-      "id": "N27",
-      "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
-      "url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_iso": "2026-11-28 21:30 UTC",
-      "summary": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes.",
-      "corroborated_by": [
-        "Wired"
-      ]
-    },
-    {
-      "id": "N28",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_iso": "2026-11-28 21:15 UTC",
-      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
-      "corroborated_by": [
-        "The Verge"
-      ]
-    },
-    {
-      "id": "N29",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_iso": "2026-11-28 20:45 UTC",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "corroborated_by": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "N30",
-      "title": "People are pissed about Shrek 5’s new look",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_iso": "2026-11-28 20:04 UTC",
-      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
-      "corroborated_by": [
-        "The Verge"
-      ]
-    },
-    {
-      "id": "N31",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_iso": "2026-11-28 18:54 UTC",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-      "corroborated_by": [
-        "The Verge"
-      ]
-    },
-    {
-      "id": "N32",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_iso": "2026-11-28 17:46 UTC",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "corroborated_by": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "N33",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_iso": "2026-11-28 16:43 UTC",
-      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-      "corroborated_by": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "N34",
-      "title": "7 Pro Tips to Get More Out of the Google Health App",
-      "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_iso": "2026-11-28 12:00 UTC",
-      "summary": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
-      "corroborated_by": [
-        "Wired"
-      ]
-    },
-    {
-      "id": "N35",
-      "title": "Swift Saw the Secrets of Space Before Falling to Earth",
-      "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_iso": "2026-11-28 11:30 UTC",
-      "summary": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.",
-      "corroborated_by": [
-        "Wired"
-      ]
-    },
-    {
-      "id": "N36",
-      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-      "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_iso": "2026-11-27 14:00 UTC",
-      "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully...",
-      "corroborated_by": [
-        "IEEE Spectrum"
-      ]
-    },
-    {
-      "id": "N37",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_iso": "2026-11-27 13:00 UTC",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
-      "corroborated_by": [
-        "MIT Tech Review"
-      ]
-    },
-    {
-      "id": "N38",
-      "title": "Our 2027 Innovators Under 35 competition is now open",
-      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_iso": "2026-11-27 10:48 UTC",
-      "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations. We’re on the hunt for researchers and founders who are engineering solutions to some of…",
-      "corroborated_by": [
-        "MIT Tech Review"
-      ]
+      "hash": "df85135cc5103113"
     }
   ]
 }
