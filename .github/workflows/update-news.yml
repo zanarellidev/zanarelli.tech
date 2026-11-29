@@ -57,6 +57,8 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
+          # Branch tip, not github.sha: includes the feed commit pushed by update-feed.
+          ref: main
           persist-credentials: false
       - name: Stage public static site only
         run: |
