@@ -7,6 +7,7 @@
       "headline": "Shadow AI amplia lacunas de segurança e governança corporativa",
       "summary": "O uso não autorizado de ferramentas de IA dentro das empresas expõe fluxos críticos sem controle de acesso ou trilha de auditoria.",
       "impact": "Pressiona times de plataforma a adotar gateways centralizados e políticas formais de IA.",
+      "highlighted_at": "2026-11-28T21:23:00Z",
       "source": "The New Stack",
       "url": "https://thenewstack.io/shadow-ai-employee-retention/"
     },
@@ -14,6 +15,7 @@
       "headline": "AWS lança Account Access Manager para IAM multi-conta",
       "summary": "Novo gerenciador centraliza a atribuição de usuários a papéis IAM mantendo políticas de confiança e controle baseado em atributos (ABAC).",
       "impact": "Reduz erros de permissão e deriva de acesso em ambientes AWS em larga escala.",
+      "highlighted_at": "2026-11-28T21:23:00Z",
       "source": "InfoQ",
       "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
@@ -21,6 +23,7 @@
       "headline": "Azure AI Gateway chega como serviço independente em GA",
       "summary": "Gateway da Microsoft passa a governar tráfego de modelos e servidores MCP de forma desacoplada, com camada gratuita inicial.",
       "impact": "Facilita controle de custos, rate limits e inspeção de prompts em agentes.",
+      "highlighted_at": "2026-11-28T21:23:00Z",
       "source": "InfoQ",
       "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
@@ -28,6 +31,7 @@
       "headline": "Modelos GGUF maliciosos no Hugging Face atingem 2.400 usuários",
       "summary": "Artefatos LLM distribuídos publicamente escondiam código malicioso executado durante o carregamento de pesos e metadados.",
       "impact": "Reforça a exigência de verificação de assinaturas e supply chain em modelos open-weights.",
+      "highlighted_at": "2026-11-28T21:23:00Z",
       "source": "Hacker News",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
     },
@@ -35,6 +39,7 @@
       "headline": "AWS Nitro Sandboxes isola execução de scripts por agentes de IA",
       "summary": "Microambientes isolados via hardware Nitro permitem rodar código gerado por agentes sem expor credenciais ou sistema do host.",
       "impact": "Eleva a barra operacional para execuções autônomas em produção.",
+      "highlighted_at": "2026-11-28T21:23:00Z",
       "source": "The New Stack",
       "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/"
     },
@@ -42,6 +47,7 @@
       "headline": "Europa: críticas de privacidade na ePA e auditorias externas de IA",
       "summary": "Ex-autoridade alemã cobra armazenamento federado no prontuário eletrônico nacional enquanto grandes laboratórios ampliam auditorias independentes.",
       "impact": "Pressão regulatória e escrutínio técnico ganham peso nas decisões de arquitetura na UE.",
+      "highlighted_at": "2026-11-28T21:23:00Z",
       "source": "Heise Online / TNW",
       "url": "https://www.heise.de/news/Kritik-an-elektronischer-Patientenakte-Es-brennt-bei-der-ePA-11541550.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     }

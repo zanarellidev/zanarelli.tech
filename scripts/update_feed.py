@@ -11,6 +11,7 @@ import html
 import json
 import os
 import re
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -20,6 +21,7 @@ from typing import Any, Dict, List, Set
 import feedparser
 
 USER_AGENT = "ZanarelliTechPortal/1.0 (+https://zanarelli.tech)"
+HIGHLIGHT_TTL = datetime.timedelta(hours=48)
 
 FEEDS = [
     {"name": "Ars Technica", "region": "EUA", "category": "tech", "url": "https://feeds.arstechnica.com/arstechnica/technology-lab"},
@@ -87,6 +89,30 @@ def is_safe_http_url(url: str) -> bool:
         return False
 
 
+def current_highlights(highlights: Any, now: datetime.datetime) -> List[Dict[str, Any]]:
+    if not isinstance(highlights, list):
+        return []
+
+    now_utc = now.astimezone(datetime.timezone.utc)
+    current = []
+    for highlight in highlights:
+        if not isinstance(highlight, dict):
+            continue
+        highlighted_at = highlight.get("highlighted_at")
+        if not isinstance(highlighted_at, str):
+            continue
+        try:
+            timestamp = datetime.datetime.fromisoformat(highlighted_at.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if timestamp.tzinfo is None:
+            continue
+        age = now_utc - timestamp.astimezone(datetime.timezone.utc)
+        if datetime.timedelta(0) <= age <= HIGHLIGHT_TTL:
+            current.append(highlight)
+    return current
+
+
 def fetch_feed(meta: Dict[str, str]) -> List[Dict[str, Any]]:
     req = urllib.request.Request(meta["url"], headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=12) as resp:
@@ -122,7 +148,21 @@ def fetch_feed(meta: Dict[str, str]) -> List[Dict[str, Any]]:
     return out
 
 
-def main():
+def dedupe_items(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    seen: Set[str] = set()
+    deduped = []
+    per_source: Dict[str, int] = {}
+    for item in sorted(items, key=lambda entry: entry["published_ts"], reverse=True):
+        source = item["source"]
+        if item["hash"] in seen or per_source.get(source, 0) >= 4:
+            continue
+        seen.add(item["hash"])
+        per_source[source] = per_source.get(source, 0) + 1
+        deduped.append(item)
+    return deduped
+
+
+def main(out_path: Path | None = None):
     items: List[Dict[str, Any]] = []
     feeds_ok = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
@@ -131,20 +171,18 @@ def main():
             try:
                 items.extend(f.result())
                 feeds_ok += 1
-            except Exception:
-                pass
+            except Exception as exc:
+                print(f"Warning: {futs[f]['name']} feed failed: {exc}", file=sys.stderr)
 
-    seen: Set[str] = set()
-    deduped = []
-    per_source: Dict[str, int] = {}
-    for it in sorted(items, key=lambda x: x["published_ts"], reverse=True):
-        if it["hash"] in seen or per_source.get(it["source"], 0) >= 4:
-            continue
-        seen.add(it["hash"])
-        per_source[it["source"]] = per_source.get(it["source"], 0) + 1
-        deduped.append(it)
+    if feeds_ok == 0:
+        raise RuntimeError("All RSS sources failed; retaining the existing news feed.")
+    if not items:
+        raise RuntimeError("No usable RSS items were collected; retaining the existing news feed.")
 
-    out_path = Path(__file__).resolve().parent.parent / "data" / "news.json"
+    deduped = dedupe_items(items)
+
+    if out_path is None:
+        out_path = Path(__file__).resolve().parent.parent / "data" / "news.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     prev = {}
     if out_path.exists():
@@ -153,11 +191,13 @@ def main():
         except Exception:
             prev = {}
 
+    updated_at = datetime.datetime.now(datetime.timezone.utc)
+    highlights = current_highlights(prev.get("highlights", []), updated_at)
     payload = {
-        "updated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "updated_at": updated_at.strftime("%Y-%m-%d %H:%M UTC"),
         "feeds_ok": feeds_ok,
         "feeds_total": len(FEEDS),
-        "highlights": prev.get("highlights", []),
+        "highlights": highlights,
         "items": deduped[:48],
     }
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
