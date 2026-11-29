@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Fixture technology feed</title>
+    <item>
+      <title><![CDATA[<b>Valid</b> &amp; useful story]]></title>
+      <link>https://example.com/valid-story</link>
+      <description><![CDATA[<p>A &amp; B summary.</p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Best deals for this week</title>
+      <link>https://example.com/promotion</link>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Unsafe destination</title>
+      <link>javascript:alert(1)</link>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Outside the freshness window</title>
+      <link>https://example.com/old-story</link>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -17,8 +17,7 @@ const FILTER_LABEL = {
   software: 'Software & IA',
   cloud: 'Cloud & Infra',
   eua: 'América do Norte (EUA)',
-  europa: 'Europa',
-  global: 'Global / Multi-região'
+  europa: 'Europa'
 };
 
 let DATA = { items: [], highlights: [] };
@@ -27,6 +26,7 @@ let currentSource = '';
 let viewMode = 'chrono';
 let showAll = false;
 const PAGE_LIMIT = 24;
+const HIGHLIGHT_TTL_MS = 48 * 60 * 60 * 1000;
 
 function esc(s) {
   return String(s || '')
@@ -54,6 +54,13 @@ function cleanSummary(raw, title) {
     return '';
   }
   return s;
+}
+
+function isCurrentHighlight(highlight, now = Date.now()) {
+  if (!highlight || typeof highlight.highlighted_at !== 'string') return false;
+  const highlightedAt = Date.parse(highlight.highlighted_at);
+  const age = now - highlightedAt;
+  return Number.isFinite(highlightedAt) && age >= 0 && age <= HIGHLIGHT_TTL_MS;
 }
 
 function parseUtcTs(item) {
@@ -98,7 +105,6 @@ function matchesFilter(item, filter) {
   const region = (item.region || '').toLowerCase();
   const cat = (item.category || '').toLowerCase();
   if (filter === 'all') return true;
-  if (filter === 'global') return region === 'global';
   if (filter === 'eua') return region.includes('eua');
   if (filter === 'europa') return region.includes('europa');
   if (filter === 'tech') return cat === 'tech';
@@ -110,15 +116,9 @@ function matchesFilter(item, filter) {
 function renderFrontPage() {
   const section = $('frontPage');
   const query = ($('searchInput').value || '').trim();
-  // Curated highlights when present; otherwise the newest items lead the page.
-  const curated = (DATA.highlights || []).length > 0;
-  const list = curated ? DATA.highlights : [...(DATA.items || [])]
-    .sort((a, b) => parseUtcTs(b) - parseUtcTs(a))
-    .filter(it => cleanSummary(it.summary, it.title))
-    .slice(0, 6)
-    .map(it => ({ headline: it.title, summary: cleanSummary(it.summary, it.title), source: it.source, url: it.url }));
+  const list = (DATA.highlights || []).filter(highlight => isCurrentHighlight(highlight));
   const showFront = currentFilter === 'all' && !currentSource && !query && list.length > 0;
-  section.hidden = !showFront;
+  section.classList.toggle('is-hidden', !showFront);
   if (!showFront) return;
 
   const lead = list[0];
@@ -128,7 +128,7 @@ function renderFrontPage() {
   const leftHtml = `
     <div>
       <article class="lead-story">
-        <div class="kicker">${curated ? 'Destaque do Dia' : 'Mais recente'} · ${esc(lead.source)}</div>
+        <div class="kicker">Destaque do Dia · ${esc(lead.source)}</div>
         <h2><a href="${esc(safeUrl(lead.url))}" target="_blank" rel="noopener noreferrer">${esc(lead.headline)}</a></h2>
         <p class="lead-deck">${esc(lead.summary)}</p>
         ${lead.impact ? `<div class="impact-note"><strong>Por que importa:</strong> ${esc(lead.impact)}</div>` : ''}
@@ -152,12 +152,12 @@ function renderFrontPage() {
     <div>
       <div class="brief-head">
         <h2>Em Pauta na Edição</h2>
-        <span class="kicker-muted">${brief.length} ${brief.length === 1 ? 'nota' : 'notas'}</span>
+        <span class="kicker-muted">${brief.length} notas</span>
       </div>
       <ol class="brief-list">
         ${brief.map((h, i) => `
           <li class="brief-item">
-            <span class="brief-num">${String(i + 1).padStart(2, '0')}</span>
+            <span class="brief-num">0${i + 1}</span>
             <div>
               <div class="kicker-muted">${esc(h.source)}</div>
               <h3><a href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer">${esc(h.headline)}</a></h3>
@@ -170,7 +170,7 @@ function renderFrontPage() {
     </div>
   `;
 
-  $('frontGrid').innerHTML = leftHtml + rightHtml;
+  $('frontGrid').innerHTML = `${leftHtml}<div class="v-rule" aria-hidden="true"></div>${rightHtml}`;
 }
 
 function renderWireItem(it) {
@@ -243,14 +243,14 @@ function renderWire() {
 
   if (!filtered.length) {
     container.innerHTML = '<div class="empty-box">Nenhuma publicação encontrada com os filtros atuais.</div>';
-    moreWrap.hidden = true;
+    moreWrap.classList.add('is-hidden');
     return;
   }
 
   if (viewMode === 'region') {
-    moreWrap.hidden = true;
+    moreWrap.classList.add('is-hidden');
     const buckets = ['América do Norte (EUA)', 'Europa', 'Global & Transatlântico'];
-    container.innerHTML = buckets.map(bucket => {
+    const html = buckets.map(bucket => {
       const list = filtered.filter(it => regionBucket(it) === bucket);
       if (!list.length) return '';
       return `
@@ -261,6 +261,7 @@ function renderWire() {
         <ul class="wire-list">${list.map(renderWireItem).join('')}</ul>
       `;
     }).join('');
+    container.innerHTML = html;
     return;
   }
 
@@ -269,10 +270,10 @@ function renderWire() {
   container.innerHTML = `<ul class="wire-list">${visible.map(renderWireItem).join('')}</ul>`;
 
   if (filtered.length > PAGE_LIMIT && !showAll) {
-    moreWrap.hidden = false;
+    moreWrap.classList.remove('is-hidden');
     $('moreBtn').textContent = `Carregar todas (${filtered.length - limit} restantes)`;
   } else {
-    moreWrap.hidden = true;
+    moreWrap.classList.add('is-hidden');
   }
 }
 
@@ -287,19 +288,19 @@ function renderRail() {
   const distRows = [
     { key: 'eua', label: 'EUA & América do Norte', count: usCount, cls: '' },
     { key: 'europa', label: 'Europa', count: euCount, cls: 'eu' },
-    { key: 'global', label: 'Global / Multi-região', count: globalCount, cls: '' }
+    { key: 'all', label: 'Global / Multi-região', count: globalCount, cls: '' }
   ];
 
   $('regionDist').innerHTML = distRows.map(r => {
     const pct = Math.round((r.count / total) * 100);
     return `
       <li>
-        <button class="dist-btn ${r.cls}" data-jump-filter="${r.key}" aria-pressed="${currentFilter === r.key}" type="button">
+        <button class="dist-btn ${r.cls}" data-jump-filter="${r.key}" type="button" aria-pressed="${currentFilter === r.key}">
           <div class="dist-row">
             <span>${esc(r.label)}</span>
             <span>${r.count} (${pct}%)</span>
           </div>
-          <progress class="dist-bar" max="100" value="${pct}"></progress>
+          <div class="bar-track"><progress class="bar-fill" max="100" value="${pct}" aria-hidden="true"></progress></div>
         </button>
       </li>
     `;
@@ -313,7 +314,7 @@ function renderRail() {
 
   $('sourcesList').innerHTML = sortedSources.map(([name, count]) => `
     <li>
-      <button class="src-btn ${currentSource === name ? 'active' : ''}" data-source="${esc(name)}" aria-pressed="${currentSource === name}" type="button">
+      <button class="src-btn ${currentSource === name ? 'active' : ''}" data-source="${esc(name)}" type="button" aria-pressed="${currentSource === name}">
         <span class="src-name">${esc(name)}</span>
         <span class="src-meta">${count}</span>
       </button>
@@ -321,16 +322,7 @@ function renderRail() {
   `).join('');
 }
 
-function setPressed(selector, isOn) {
-  document.querySelectorAll(selector).forEach(b => {
-    const on = isOn(b);
-    b.classList.toggle('active', on);
-    b.setAttribute('aria-pressed', String(on));
-  });
-}
-
 function syncAll() {
-  setPressed('#sectionTabs .sec-btn', b => b.dataset.filter === currentFilter);
   renderFrontPage();
   renderWire();
   renderRail();
@@ -339,6 +331,11 @@ function syncAll() {
 $('sectionTabs').addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-filter]');
   if (!btn) return;
+  document.querySelectorAll('#sectionTabs .sec-btn').forEach(b => {
+    const active = b === btn;
+    b.classList.toggle('active', active);
+    b.setAttribute('aria-pressed', String(active));
+  });
   currentFilter = btn.getAttribute('data-filter');
   showAll = false;
   syncAll();
@@ -347,7 +344,11 @@ $('sectionTabs').addEventListener('click', (e) => {
 $('viewModes').addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-mode]');
   if (!btn) return;
-  setPressed('#viewModes .mode-btn', b => b === btn);
+  document.querySelectorAll('#viewModes .mode-btn').forEach(b => {
+    const active = b === btn;
+    b.classList.toggle('active', active);
+    b.setAttribute('aria-pressed', String(active));
+  });
   viewMode = btn.getAttribute('data-mode');
   renderWire();
 });
@@ -359,6 +360,11 @@ $('regionDist').addEventListener('click', (e) => {
   currentFilter = target;
   currentSource = '';
   showAll = false;
+  document.querySelectorAll('#sectionTabs .sec-btn').forEach(b => {
+    const active = b.getAttribute('data-filter') === target;
+    b.classList.toggle('active', active);
+    b.setAttribute('aria-pressed', String(active));
+  });
   syncAll();
 });
 
@@ -381,8 +387,13 @@ function clearAllFilters() {
   currentSource = '';
   showAll = false;
   $('searchInput').value = '';
-  $('searchClear').hidden = true;
-  $('searchHint').hidden = false;
+  $('searchClear').classList.add('is-hidden');
+  $('searchHint').classList.remove('is-hidden');
+  document.querySelectorAll('#sectionTabs .sec-btn').forEach(b => {
+    const active = b.getAttribute('data-filter') === 'all';
+    b.classList.toggle('active', active);
+    b.setAttribute('aria-pressed', String(active));
+  });
   syncAll();
 }
 
@@ -390,17 +401,16 @@ $('clearFiltersBtn').addEventListener('click', clearAllFilters);
 
 $('searchInput').addEventListener('input', () => {
   const hasVal = $('searchInput').value.length > 0;
-  $('searchClear').hidden = !hasVal;
-  $('searchHint').hidden = hasVal;
+  $('searchClear').classList.toggle('is-hidden', !hasVal);
+  $('searchHint').classList.toggle('is-hidden', hasVal);
   showAll = false;
   syncAll();
 });
 
 $('searchClear').addEventListener('click', () => {
   $('searchInput').value = '';
-  $('searchClear').hidden = true;
-  $('searchHint').hidden = false;
-  showAll = false;
+  $('searchClear').classList.add('is-hidden');
+  $('searchHint').classList.remove('is-hidden');
   syncAll();
   $('searchInput').focus();
 });
@@ -411,8 +421,8 @@ document.addEventListener('keydown', (e) => {
     $('searchInput').focus();
   } else if (e.key === 'Escape' && document.activeElement === $('searchInput')) {
     $('searchInput').value = '';
-    $('searchClear').hidden = true;
-    $('searchHint').hidden = false;
+    $('searchClear').classList.add('is-hidden');
+    $('searchHint').classList.remove('is-hidden');
     $('searchInput').blur();
     syncAll();
   }
@@ -435,5 +445,6 @@ fetch('/data/news.json', { cache: 'no-store' })
   })
   .catch(() => {
     $('statusLine').textContent = 'Falha ao carregar feed';
+    $('frontPage').classList.add('is-hidden');
     $('wireContainer').innerHTML = '<div class="empty-box">Não foi possível carregar /data/news.json no momento.</div>';
   });
