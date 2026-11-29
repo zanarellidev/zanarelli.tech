@@ -46,7 +46,7 @@ FEEDS = [
 ]
 
 PROMO_RE = re.compile(
-    r"\b(black friday|cyber monday|best deals?|save \$?\d+|% off|discount code|gift guide|sponsored|promo code|buying guide)\b",
+    r"\b(black friday|cyber monday|best deals?|save \$?\d+|% off|percent off|discount code|gift guide|sponsored|promo code|buying guide)\b",
     re.I,
 )
 
@@ -122,6 +122,18 @@ def fetch_feed(meta: Dict[str, str]) -> List[Dict[str, Any]]:
     return out
 
 
+def fresh_highlights(prev: Dict[str, Any], now: datetime.datetime):
+    """Keep hand-curated highlights for 48 h; the page falls back to the newest items after that."""
+    stamp = prev.get("highlights_at") or prev.get("updated_at") or ""
+    try:
+        since = datetime.datetime.strptime(stamp, "%Y-%m-%d %H:%M UTC").replace(tzinfo=datetime.timezone.utc)
+    except ValueError:
+        return [], ""
+    if now - since > datetime.timedelta(hours=48):
+        return [], stamp
+    return prev.get("highlights", []), stamp
+
+
 def main():
     items: List[Dict[str, Any]] = []
     feeds_ok = 0
@@ -153,11 +165,15 @@ def main():
         except Exception:
             prev = {}
 
+    now = datetime.datetime.now(datetime.timezone.utc)
+    highlights, highlights_at = fresh_highlights(prev, now)
+
     payload = {
-        "updated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "updated_at": now.strftime("%Y-%m-%d %H:%M UTC"),
         "feeds_ok": feeds_ok,
         "feeds_total": len(FEEDS),
-        "highlights": prev.get("highlights", []),
+        "highlights_at": highlights_at,
+        "highlights": highlights,
         "items": deduped[:48],
     }
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
