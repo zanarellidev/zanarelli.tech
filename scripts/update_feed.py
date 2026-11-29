@@ -48,7 +48,7 @@ FEEDS = [
 ]
 
 PROMO_RE = re.compile(
-    r"\b(black friday|cyber monday|best deals?|save \$?\d+|% off|discount code|gift guide|sponsored|promo code|buying guide)\b",
+    r"\b(black friday|cyber monday|best deals?|save \$?\d+|% off|percent off|discount code|gift guide|sponsored|promo code|buying guide)\b",
     re.I,
 )
 

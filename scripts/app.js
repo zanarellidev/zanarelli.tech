@@ -113,28 +113,6 @@ function matchesFilter(item, filter) {
   return true;
 }
 
-function setTheme(theme) {
-  document.documentElement.setAttribute('data-theme', theme);
-  localStorage.setItem('zt_theme', theme);
-  $('themeBtn').textContent = theme === 'dark' ? 'Tema: Escuro' : 'Tema: Claro';
-  $('themeBtn').setAttribute('aria-pressed', String(theme === 'dark'));
-}
-
-(function initTheme() {
-  const saved = localStorage.getItem('zt_theme');
-  if (saved === 'dark' || saved === 'light') {
-    setTheme(saved);
-  } else {
-    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    setTheme(prefersDark ? 'dark' : 'light');
-  }
-})();
-
-$('themeBtn').addEventListener('click', () => {
-  const current = document.documentElement.getAttribute('data-theme');
-  setTheme(current === 'dark' ? 'light' : 'dark');
-});
-
 function renderFrontPage() {
   const section = $('frontPage');
   const query = ($('searchInput').value || '').trim();

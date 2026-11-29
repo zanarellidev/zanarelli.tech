@@ -49,6 +49,7 @@ class HtmlValidationTests(unittest.TestCase):
         self.assertEqual(parser.open_elements, [])
         self.assertTrue((ROOT / "styles.css").is_file())
         self.assertTrue((ROOT / "scripts" / "app.js").is_file())
+        self.assertTrue((ROOT / "assets" / "theme.js").is_file())
 
 
 if __name__ == "__main__":

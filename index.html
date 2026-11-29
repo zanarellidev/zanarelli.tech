@@ -10,16 +10,15 @@
     <meta property="og:url" content="https://zanarelli.tech/">
     <meta name="color-scheme" content="light dark">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none';">
     <link rel="canonical" href="https://zanarelli.tech/">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141413'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='36' fill='%23faf8f4'%3EZ.%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <title>zanarelli.tech | Tecnologia, Engenharia e Infraestrutura</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+    <script src="/assets/theme.js"></script>
     <link rel="stylesheet" href="/styles.css">
   </head>
   <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <div class="utility">
       <div class="wrap utility-inner">
         <div class="utility-left">
@@ -65,7 +64,7 @@
       </div>
     </nav>
 
-    <main class="wrap">
+    <main class="wrap" id="conteudo">
       <section class="front-page" id="frontPage" aria-label="Destaques da Edição">
         <div class="front-grid" id="frontGrid">
           <div class="front-skeleton" aria-hidden="true">
@@ -154,9 +153,7 @@
           </div>
         </section>
 
-        <div class="v-rule" aria-hidden="true"></div>
-
-        <aside aria-label="Painel editorial">
+                <aside aria-label="Painel editorial">
           <div class="rail-block">
             <h2 class="rail-head">Cobertura por Região</h2>
             <ul class="dist-list" id="regionDist"></ul>

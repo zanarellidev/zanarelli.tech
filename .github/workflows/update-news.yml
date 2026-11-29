@@ -1,17 +1,26 @@
-name: Update Tech News Feed
+name: Update Feed and Deploy Pages
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     - cron: '10 18 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
-  update:
+  update-feed:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -32,3 +41,34 @@ jobs:
             git commit -m "chore: update daily tech news feed"
             git -c credential.helper='!f() { echo "username=x-access-token"; echo "password=${GH_PUSH_TOKEN}"; }; f' push
           fi
+
+  deploy:
+    needs: update-feed
+    if: always() && !cancelled() && (needs.update-feed.result == 'success' || needs.update-feed.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          # Branch tip, not github.sha: includes the feed commit pushed by update-feed.
+          ref: main
+          persist-credentials: false
+      - name: Stage public static site only
+        run: |
+          mkdir -p _site
+          cp -R index.html assets data scripts styles.css .well-known robots.txt sitemap.xml _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        with:
+          path: _site
+          include-hidden-files: true
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

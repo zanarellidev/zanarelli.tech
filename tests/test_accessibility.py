@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / "index.html").read_text(encoding="utf-8")
 CSS = (ROOT / "styles.css").read_text(encoding="utf-8")
 APP = (ROOT / "scripts" / "app.js").read_text(encoding="utf-8")
+THEME = (ROOT / "assets" / "theme.js").read_text(encoding="utf-8")
 
 
 def css_variables(selector):
@@ -50,7 +51,7 @@ class AccessibilityTests(unittest.TestCase):
         self.assertIn('id="wireCount" aria-live="polite" aria-atomic="true"', HTML)
         self.assertIn('id="themeBtn" type="button" aria-label="Alternar tema" aria-pressed="false"', HTML)
         self.assertIn("b.setAttribute('aria-pressed', String(active));", APP)
-        self.assertIn("$('themeBtn').setAttribute('aria-pressed', String(theme === 'dark'));", APP)
+        self.assertIn("b.setAttribute('aria-pressed', String(isDark));", THEME)
 
     def test_expired_editorial_highlights_are_not_rendered(self):
         self.assertIn("function isCurrentHighlight(highlight, now = Date.now())", APP)

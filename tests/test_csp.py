@@ -51,7 +51,9 @@ class ContentSecurityPolicyTests(unittest.TestCase):
         policy = match.group(1)
         self.assertNotIn("'unsafe-inline'", policy)
         self.assertIn("script-src 'self'", policy)
-        self.assertIn("style-src 'self' https://fonts.googleapis.com", policy)
+        self.assertIn("default-src 'none'", policy)
+        self.assertIn("style-src 'self'", policy)
+        self.assertNotIn("fonts.googleapis.com", INDEX)
 
 
 if __name__ == "__main__":
