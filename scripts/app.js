@@ -15,8 +15,12 @@ const SECTIONS = {
 };
 const REGIONS = ['eua', 'europa', 'global'];
 const LABELS = { tech: 'Mercado', software: 'Software e IA', cloud: 'Cloud e infra', saved: 'Salvos' };
-const FRONT_SIZE = 12;
-const MARKET_SIZE = 8;
+// Front page bands: how many stories each shows and which ones get a large cover.
+const BANDS = [
+  { section: 'software', size: 6, variant: (index) => (index < 2 ? 'big' : 'line') },
+  { section: 'cloud', size: 4, variant: () => 'card' },
+  { section: 'tech', size: 8, variant: () => 'line' },
+];
 const PAGE = 20;
 const SAVED_KEY = 'zt_saved';
 const SAVED_MAX = 200;
@@ -129,7 +133,20 @@ function age(date) {
   return hours < 48 ? `há ${hours} h` : `há ${Math.round(hours / 24)} dias`;
 }
 
-function renderItem(item, when) {
+// Covers are numbered per render so that neighbours differ in style.
+let covers = 0;
+function frame(url, section) {
+  const cover = link(url, '');
+  cover.className = 'frame';
+  cover.tabIndex = -1;
+  cover.setAttribute('aria-hidden', 'true');
+  cover.append(coverArt(url, section, covers++));
+  return cover;
+}
+const kicker = (section) =>
+  (section ? [el('span', { className: 'kicker', textContent: LABELS[section] })] : []);
+
+function renderItem(item, when, variant = 'line') {
   const time = when(publishedAt(item));
   const summary = cleanSummary(item);
   const save = el('button', { type: 'button', className: 'save', textContent: isSaved(item.url) ? 'Salvo' : 'Salvar' });
@@ -141,13 +158,15 @@ function renderItem(item, when) {
     [...document.querySelectorAll('.item')].find(a => a.dataset.url === item.url)?.querySelector('.save').focus();
   });
   const section = sectionOf(item);
-  const article = el('article', { className: 'item' },
-    ...(section ? [el('span', { className: 'kicker', textContent: LABELS[section] })] : []),
-    el('h3', {}, link(item.url, item.title)),
-    ...(summary ? [el('p', { textContent: summary })] : []),
-    el('div', { className: 'meta' },
-      el('span', { textContent: [item.source, time].filter(Boolean).join(' · ') }),
-      save));
+  const article = el('article', { className: `item ${variant} s-${section || 'software'}` },
+    frame(item.url, section),
+    el('div', { className: 'text' },
+      ...kicker(section),
+      el('h3', {}, link(item.url, item.title)),
+      ...(summary ? [el('p', { textContent: summary })] : []),
+      el('div', { className: 'meta' },
+        el('span', { textContent: [item.source, time].filter(Boolean).join(' · ') }),
+        save)));
   article.dataset.url = item.url;
   return article;
 }
@@ -174,35 +193,46 @@ function featured() {
   return (current.length ? current : autoHighlights(DATA.items || [])).slice(0, HIGHLIGHT_COUNT);
 }
 
+function renderHighlight(highlight, variant) {
+  const known = (DATA.items || []).find(item => item.url === highlight.url);
+  const section = known ? sectionOf(known) : '';
+  const impact = variant === 'lead' && highlight.impact
+    ? [el('p', { className: 'impact' }, el('strong', { textContent: 'Por que importa ' }), highlight.impact)]
+    : [];
+  return el('article', { className: `${variant} s-${section || 'software'}` },
+    frame(highlight.url, section),
+    el('div', { className: 'text' },
+      ...(variant === 'lead' ? kicker(section) : []),
+      el(variant === 'lead' ? 'h2' : 'h3', {}, link(highlight.url, highlight.headline)),
+      ...(variant === 'lead' ? [el('p', { textContent: highlight.summary || '' })] : []),
+      ...impact,
+      el('span', { className: 'origin', textContent: highlight.source })));
+}
+
 function renderHighlights(list) {
   $('highlights').hidden = !list.length;
   if (!list.length) return;
   const [lead, ...rest] = list;
-  const impact = lead.impact
-    ? [el('p', { className: 'impact' }, el('strong', { textContent: 'Por que importa: ' }), lead.impact)]
-    : [];
   $('highlights').replaceChildren(
-    el('p', { className: 'label', textContent: 'Destaques' }),
-    el('article', { className: 'lead' },
-      el('span', { textContent: lead.source }),
-      el('h2', {}, link(lead.url, lead.headline)),
-      el('p', { textContent: lead.summary || '' }),
-      ...impact),
-    el('div', { className: 'secondary' }, ...rest.map(h => el('article', {},
-      el('span', { textContent: h.source }),
-      el('h3', {}, link(h.url, h.headline))))));
+    el('p', { className: 'sr-only', textContent: 'Destaques' }),
+    renderHighlight(lead, 'lead'),
+    el('div', { className: 'secondary' }, ...rest.map(h => renderHighlight(h, 'card'))));
 }
 
-// Front page sidebar: the newest market stories, apart from the engineering list.
-function renderMarket(list) {
-  $('market').hidden = !list.length;
-  if (!list.length) return;
-  const more = el('button', { type: 'button', className: 'side-more', textContent: `Ver as ${list.length} de Mercado` });
-  more.dataset.section = 'tech';
-  $('market').replaceChildren(
-    el('h2', { textContent: LABELS.tech }),
-    ...list.slice(0, MARKET_SIZE).map(item => renderItem(item, age)),
-    more);
+// Front page: one band per section, the rest of each section one click away.
+function renderBands(list) {
+  return BANDS.flatMap(({ section, size, variant }) => {
+    // Unknown categories stay visible in the first band.
+    const items = list.filter(item => (sectionOf(item) || 'software') === section);
+    if (!items.length) return [];
+    const all = el('button', { type: 'button', className: 'band-all', textContent: `Ver tudo de ${LABELS[section]}` });
+    all.dataset.section = section;
+    return [el('section', { className: `band band-${section}` },
+      el('div', { className: 'wrap' },
+        el('div', { className: 'band-head' }, el('h2', { textContent: LABELS[section] }), all),
+        el('div', { className: 'grid' },
+          ...items.slice(0, size).map((item, index) => renderItem(item, age, variant(index))))))];
+  });
 }
 
 function renderSources() {
@@ -220,7 +250,7 @@ function renderSources() {
 }
 
 function listTitle(front) {
-  if (front) return 'Software, cloud e infra';
+  if (front) return 'Todas as editorias';
   if (state.q.trim()) return 'Resultados da busca';
   return LABELS[state.section] || state.source || 'Todas as notícias';
 }
@@ -233,19 +263,17 @@ function renderDays(list) {
     groups.get(day).push(item);
   }
   return Array.from(groups, ([day, items]) =>
-    el('section', { className: 'day' }, el('h2', { textContent: day }), ...items.map(item => renderItem(item, clock))));
+    el('section', { className: 'wrap day' }, el('h2', { textContent: day }), ...items.map(item => renderItem(item, clock))));
 }
 
 function renderFeed(featuredUrls) {
   const pool = state.section === 'saved' ? saved : DATA.items || [];
   const list = pool.filter(matches).sort((a, b) => (publishedAt(b) - publishedAt(a)) || 0);
   const front = !filtered() && list.length > 0;
-  const others = list.filter(item => !featuredUrls.has(item.url));
-  const engineering = others.filter(item => !inSection(item, 'tech'));
   $('feed').replaceChildren(...(front
-    ? engineering.slice(0, FRONT_SIZE).map(item => renderItem(item, age))
+    ? renderBands(list.filter(item => !featuredUrls.has(item.url)))
     : renderDays(list.slice(0, limit))));
-  renderMarket(front ? others.filter(item => inSection(item, 'tech')) : []);
+  $('summary').classList.toggle('front', front);
   renderSources();
   $('listTitle').textContent = listTitle(front);
 
@@ -256,7 +284,7 @@ function renderFeed(featuredUrls) {
     const message = state.section === 'saved' && !saved.length
       ? 'Nada salvo ainda. Use “Salvar” em uma notícia para ler depois; a lista fica neste navegador.'
       : 'Nenhuma publicação encontrada.';
-    $('feed').append(el('p', { className: 'empty', textContent: message }));
+    $('feed').append(el('p', { className: 'wrap empty', textContent: message }));
   }
   $('moreBtn').textContent = front ? 'Ver todas as notícias' : 'Mostrar mais';
   $('moreBtn').hidden = !front && list.length <= limit;
@@ -281,6 +309,7 @@ function render() {
   renderControls();
   // Saved items work without the feed.
   if (!loaded && state.section !== 'saved') return;
+  covers = 0;
   const highlights = featured();
   renderHighlights(highlights);
   renderFeed(new Set(highlights.map(h => h.url)));
@@ -314,12 +343,19 @@ $('sourceList').addEventListener('click', (e) => {
   const button = e.target.closest('button[data-source]');
   if (!button) return;
   const { source } = button.dataset;
-  update({ source: state.source === source ? '' : source });
+  const selected = state.source !== source;
+  update({ source: selected ? source : '' });
+  if (selected) {
+    // The filtered list starts at the top of the page.
+    window.scrollTo(0, 0);
+    $('clearBtn').focus({ preventScroll: true });
+    return;
+  }
   // The list was rebuilt; keep keyboard focus on the same source.
   [...$('sourceList').querySelectorAll('button')].find(b => b.dataset.source === source)?.focus();
 });
-$('market').addEventListener('click', (e) => {
-  const button = e.target.closest('.side-more');
+$('feed').addEventListener('click', (e) => {
+  const button = e.target.closest('.band-all');
   if (!button) return;
   const { section } = button.dataset;
   update({ section });

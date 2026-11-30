@@ -53,6 +53,7 @@ class ContentSecurityPolicyTests(unittest.TestCase):
         self.assertIn("script-src 'self'", policy)
         self.assertIn("default-src 'none'", policy)
         self.assertIn("style-src 'self'", policy)
+        self.assertIn("font-src 'self'", policy)
         self.assertNotIn("fonts.googleapis.com", INDEX)
 
 
