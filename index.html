@@ -23,21 +23,21 @@
   <header class="topbar">
     <div class="wrap">
       <a class="wordmark" href="/">zanarelli<span>.tech</span></a>
-      <p class="tagline">Tecnologia, engenharia e infraestrutura, direto das fontes</p>
-      <input id="searchInput" type="search" placeholder="Buscar" aria-label="Buscar notícias (atalho: /)">
-      <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema" aria-pressed="false"></button>
-    </div>
-  </header>
-
-  <nav class="filters" aria-label="Filtros">
-    <div class="wrap">
-      <div class="tabs" id="sectionTabs">
-        <button type="button" data-section="">Tudo</button>
+      <nav class="tabs" id="sectionTabs" aria-label="Seções">
+        <button type="button" data-section="">Início</button>
         <button type="button" data-section="tech">Mercado</button>
         <button type="button" data-section="software">Software e IA</button>
         <button type="button" data-section="cloud">Cloud e infra</button>
         <button type="button" data-section="saved">Salvos <span id="savedCount"></span></button>
-      </div>
+      </nav>
+      <input id="searchInput" type="search" placeholder="Buscar notícias" aria-label="Buscar notícias (atalho: /)">
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema" aria-pressed="false"></button>
+    </div>
+  </header>
+
+  <div class="subbar">
+    <div class="wrap">
+      <p id="updated" role="status" aria-live="polite">Tecnologia, engenharia e infraestrutura, direto das fontes</p>
       <div class="selects">
         <select id="regionSelect" aria-label="Região">
           <option value="">Todas as regiões</option>
@@ -50,21 +50,31 @@
         </select>
       </div>
     </div>
-  </nav>
+  </div>
 
-  <main class="wrap" id="conteudo">
+  <main class="wrap layout" id="conteudo">
     <h1 class="sr-only">Notícias de tecnologia, engenharia e infraestrutura</h1>
-    <noscript><p class="empty">Este site precisa de JavaScript para exibir as notícias.</p></noscript>
+    <div class="content">
+      <noscript><p class="empty">Este site precisa de JavaScript para exibir as notícias.</p></noscript>
 
-    <section class="highlights" id="highlights" aria-label="Destaques" hidden></section>
+      <section class="highlights" id="highlights" aria-label="Destaques" hidden></section>
 
-    <div class="summary">
-      <p id="wireCount" aria-live="polite" aria-atomic="true"></p>
-      <button type="button" id="clearBtn" hidden>Voltar à capa</button>
-      <p id="updated" role="status" aria-live="polite"></p>
+      <div class="summary">
+        <h2 id="listTitle">Notícias</h2>
+        <p id="wireCount" aria-live="polite" aria-atomic="true"></p>
+        <button type="button" id="clearBtn" hidden>Voltar ao início</button>
+      </div>
+      <div id="feed"></div>
+      <button class="more" id="moreBtn" type="button" hidden>Mostrar mais</button>
     </div>
-    <div id="feed"></div>
-    <button class="more" id="moreBtn" type="button" hidden>Mostrar mais</button>
+
+    <aside class="sidebar" id="sidebar" aria-label="Mercado e fontes">
+      <section class="side-block" id="market" hidden></section>
+      <section class="side-block">
+        <h2>Fontes</h2>
+        <ul class="sources" id="sourceList"></ul>
+      </section>
+    </aside>
   </main>
 
   <footer>
