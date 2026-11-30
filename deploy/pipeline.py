@@ -245,39 +245,45 @@ def verify(base: str, commit: str, timeout: float = 600, wait: float = 15) -> No
 
 # --- security ------------------------------------------------------------
 
+def sarif_rules(run: dict) -> dict:
+    tool = run.get("tool", {})
+    components = [tool.get("driver", {}), *tool.get("extensions", [])]
+    return {rule["id"]: rule for part in components for rule in part.get("rules", [])}
+
+
+def describe_finding(result: dict, rules: dict) -> str:
+    """One line for a result that must block, or an empty string."""
+    if result.get("suppressions"):
+        return ""
+    name = result.get("ruleId") or result.get("rule", {}).get("id", "unknown")
+    rule = rules.get(name, {})
+    level = result.get("level") or rule.get("defaultConfiguration", {}).get("level", "warning")
+    severity = float(rule.get("properties", {}).get("security-severity", 0))
+    if level != "error" and severity < 4.0:
+        return ""
+    location = (result.get("locations") or [{}])[0].get("physicalLocation", {})
+    path = location.get("artifactLocation", {}).get("uri", "?")
+    line = location.get("region", {}).get("startLine", "?")
+    return f"{name} ({severity or level}) {path}:{line}"
+
+
 def sarif_findings(directory: Path) -> list[str]:
     """Security results of medium severity or higher, plus anything reported as an error."""
     reports = sorted(directory.glob("*.sarif"))
     if not reports:
         raise PipelineError(f"no SARIF report in {directory}: the scan did not run")
-    findings = []
-    for report in reports:
-        for run in json.loads(report.read_text(encoding="utf-8"))["runs"]:
-            tool = run.get("tool", {})
-            components = [tool.get("driver", {}), *tool.get("extensions", [])]
-            rules = {rule["id"]: rule for part in components for rule in part.get("rules", [])}
-            for result in run.get("results", []):
-                if result.get("suppressions"):
-                    continue
-                name = result.get("ruleId") or result.get("rule", {}).get("id", "unknown")
-                rule = rules.get(name, {})
-                level = result.get("level") or rule.get("defaultConfiguration", {}).get("level", "warning")
-                severity = float(rule.get("properties", {}).get("security-severity", 0))
-                if level != "error" and severity < 4.0:
-                    continue
-                location = (result.get("locations") or [{}])[0].get("physicalLocation", {})
-                path = location.get("artifactLocation", {}).get("uri", "?")
-                line = location.get("region", {}).get("startLine", "?")
-                findings.append(f"{name} ({severity or level}) {path}:{line}")
-    return findings
+    runs = [run for report in reports for run in json.loads(report.read_text(encoding="utf-8"))["runs"]]
+    return [
+        finding
+        for run in runs
+        for result in run.get("results", [])
+        if (finding := describe_finding(result, sarif_rules(run)))
+    ]
 
 
 def security_txt_problems(text: str, now: datetime.datetime, margin_days: int = 30) -> list[str]:
-    fields = dict(
-        (key.strip().lower(), value.strip())
-        for key, _, value in (line.partition(":") for line in text.splitlines())
-        if value
-    )
+    pairs = (line.partition(":") for line in text.splitlines())
+    fields = {key.strip().lower(): value.strip() for key, _, value in pairs if value}
     problems = [] if fields.get("contact") else ["security.txt has no Contact"]
     try:
         expires = datetime.datetime.fromisoformat(fields["expires"].replace("Z", "+00:00"))
@@ -291,9 +297,10 @@ def security_txt_problems(text: str, now: datetime.datetime, margin_days: int = 
 def certificate_days_left(host: str) -> float:
     context = ssl.create_default_context()
     context.minimum_version = ssl.TLSVersion.TLSv1_2
-    with socket.create_connection((host, 443), timeout=20) as raw:
-        with context.wrap_socket(raw, server_hostname=host) as tls:
-            expires = ssl.cert_time_to_seconds(tls.getpeercert()["notAfter"])
+    with socket.create_connection((host, 443), timeout=20) as raw, context.wrap_socket(
+        raw, server_hostname=host
+    ) as tls:
+        expires = ssl.cert_time_to_seconds(tls.getpeercert()["notAfter"])
     return (expires - time.time()) / 86400
 
 
@@ -301,7 +308,8 @@ def audit(url: str) -> None:
     """Checks that only make sense against production."""
     host = urllib.parse.urlsplit(url).hostname
     problems = []
-    request = urllib.request.Request(f"http://{host}/", headers={"User-Agent": "site-pipeline"})
+    # Plain HTTP on purpose: the check is that it redirects.
+    request = urllib.request.Request(f"http://{host}/", headers={"User-Agent": "site-pipeline"})  # NOSONAR
     with urllib.request.urlopen(request, timeout=20) as response:
         if not response.geturl().startswith("https://"):
             problems.append("plain HTTP is not redirected to HTTPS")
@@ -360,46 +368,45 @@ def rollback(root: Path, tag: str) -> None:
         raise PipelineError(f"the site already matches {tag}")
 
 
+def require_valid_data() -> None:
+    rules = load_config(ROOT)["data"]
+    if problems := check_data(ROOT / rules["path"], rules):
+        raise PipelineError("\n".join(problems))
+
+
+def require_no_findings(directory: str) -> None:
+    if findings := sarif_findings(Path(directory)):
+        raise PipelineError("\n".join(findings))
+
+
+COMMANDS = {
+    "build": lambda args: build(ROOT, Path(args.out).resolve()),
+    "check": lambda args: check(ROOT, Path(args.out).resolve()),
+    "smoke": lambda args: smoke(ROOT, Path(args.out).resolve()),
+    "check-data": lambda args: require_valid_data(),
+    "verify": lambda args: verify(load_config(ROOT)["url"], args.commit),
+    "audit": lambda args: audit(load_config(ROOT)["url"]),
+    "sarif-gate": lambda args: require_no_findings(args.directory),
+    "next-version": lambda args: print(next_version(ROOT)),
+    "versions": lambda args: print("\n".join(versions(ROOT))),
+    "rollback": lambda args: rollback(ROOT, args.tag),
+}
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("build", "check", "smoke"):
         commands.add_parser(name).add_argument("out", nargs="?", default="_site")
-    commands.add_parser("check-data")
-    live = commands.add_parser("verify")
-    live.add_argument("commit")
-    live.add_argument("--url")
-    commands.add_parser("audit").add_argument("--url")
+    for name in ("check-data", "audit", "next-version", "versions"):
+        commands.add_parser(name)
+    commands.add_parser("verify").add_argument("commit")
     commands.add_parser("sarif-gate").add_argument("directory")
-    commands.add_parser("next-version")
-    commands.add_parser("versions")
     commands.add_parser("rollback").add_argument("tag")
     args = parser.parse_args(argv)
 
     try:
-        if args.command == "build":
-            build(ROOT, Path(args.out).resolve())
-        elif args.command == "check":
-            check(ROOT, Path(args.out).resolve())
-        elif args.command == "smoke":
-            smoke(ROOT, Path(args.out).resolve())
-        elif args.command == "check-data":
-            rules = load_config(ROOT)["data"]
-            if problems := check_data(ROOT / rules["path"], rules):
-                raise PipelineError("\n".join(problems))
-        elif args.command == "verify":
-            verify(args.url or load_config(ROOT)["url"], args.commit)
-        elif args.command == "audit":
-            audit(args.url or load_config(ROOT)["url"])
-        elif args.command == "sarif-gate":
-            if findings := sarif_findings(Path(args.directory)):
-                raise PipelineError("\n".join(findings))
-        elif args.command == "next-version":
-            print(next_version(ROOT))
-        elif args.command == "versions":
-            print("\n".join(versions(ROOT)))
-        else:
-            rollback(ROOT, args.tag)
+        COMMANDS[args.command](args)
     except (PipelineError, OSError, subprocess.TimeoutExpired) as error:
         print(f"error: {error}", file=sys.stderr)
         return 1

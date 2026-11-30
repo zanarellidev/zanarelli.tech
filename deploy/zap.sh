@@ -7,8 +7,8 @@ image="ghcr.io/zaproxy/zaproxy:2.17.1@sha256:d0fa70b1d435b883ed66ab97f8b50a5406d
 
 mkdir -p zap-report
 cp deploy/zap-rules.tsv zap-report/
-# The scanner runs as another user and writes its report here.
-chmod 0777 zap-report
+# The scanner runs as another user: let it write the report through our group.
+chmod g+rwx zap-report
 
-docker run --rm --network host -v "$PWD/zap-report:/zap/wrk:rw" "$image" \
+docker run --rm --network host --group-add "$(id -g)" -v "$PWD/zap-report:/zap/wrk:rw" "$image" \
   zap-baseline.py -t "$target" -c zap-rules.tsv -r report.html -J report.json

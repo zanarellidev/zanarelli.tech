@@ -6,10 +6,6 @@ on:
   pull_request:
   workflow_call:
     inputs:
-      ref:
-        description: Commit of main to scan
-        type: string
-        required: false
       report_only:
         description: Report findings without failing (used by rollback)
         type: boolean
@@ -32,8 +28,11 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ inputs.ref }}
+          # Pull requests scan their merge commit; deployments scan main.
+          ref: ${{ github.event_name != 'pull_request' && 'main' || '' }}
           persist-credentials: false
+      - id: head
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           languages: ${{ matrix.language }}
@@ -44,8 +43,8 @@ jobs:
           category: /language:${{ matrix.language }}
           output: sarif
           # A deployment may scan a commit newer than the one that started the run.
-          ref: ${{ inputs.ref && 'refs/heads/main' || '' }}
-          sha: ${{ inputs.ref }}
+          ref: ${{ github.event_name != 'pull_request' && 'refs/heads/main' || '' }}
+          sha: ${{ github.event_name != 'pull_request' && steps.head.outputs.sha || '' }}
       - name: Fail on security findings
         if: ${{ !inputs.report_only }}
         run: python3 deploy/pipeline.py sarif-gate sarif
@@ -72,7 +71,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ inputs.ref }}
+          # Pull requests scan their merge commit; deployments scan main.
+          ref: ${{ github.event_name != 'pull_request' && 'main' || '' }}
           persist-credentials: false
       - name: Serve the build
         run: |

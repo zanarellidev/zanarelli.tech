@@ -215,6 +215,16 @@ class RepositoryTests(unittest.TestCase):
                     with self.subTest(workflow=workflow.name, command=command):
                         self.assertNotIn(": ", command)
 
+    def test_workflows_never_check_out_a_caller_supplied_ref(self):
+        for workflow in (ROOT / ".github" / "workflows").glob("*.yml"):
+            with self.subTest(workflow=workflow.name):
+                self.assertNotIn("ref: ${{ inputs.", workflow.read_text(encoding="utf-8"))
+
+    def test_every_accepted_alert_has_a_reason(self):
+        for line in (ROOT / "deploy" / "zap-rules.tsv").read_text(encoding="utf-8").splitlines():
+            if line and not line.startswith("#"):
+                self.assertRegex(line, r"^\d+\tIGNORE\t\(.{10,}\)$")
+
     def test_scanner_image_is_pinned_by_version_and_digest(self):
         script = (ROOT / "deploy" / "zap.sh").read_text(encoding="utf-8")
         self.assertRegex(script, r"zaproxy:\d+\.\d+\.\d+@sha256:[0-9a-f]{64}")

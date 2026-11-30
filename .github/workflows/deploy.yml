@@ -1,5 +1,6 @@
 # Reconciles production with the tip of main:
 # test, scan, build, publish, verify what is served, then tag the version.
+# Nothing is published unless main still is the commit resolved before the gates.
 name: Deploy
 
 on:
@@ -38,8 +39,6 @@ jobs:
     permissions:
       contents: read
     uses: ./.github/workflows/ci.yml
-    with:
-      ref: ${{ needs.resolve.outputs.sha }}
 
   security:
     needs: resolve
@@ -49,7 +48,6 @@ jobs:
       security-events: write
     uses: ./.github/workflows/security.yml
     with:
-      ref: ${{ needs.resolve.outputs.sha }}
       report_only: ${{ inputs.report_only == true }}
 
   publish:
