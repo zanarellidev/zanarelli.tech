@@ -52,7 +52,9 @@ jobs:
     needs: update
     if: ${{ !cancelled() }}
     permissions:
+      actions: read
       contents: write
       pages: write
       id-token: write
+      security-events: write
     uses: ./.github/workflows/deploy.yml
