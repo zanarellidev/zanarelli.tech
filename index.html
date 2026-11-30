@@ -9,25 +9,27 @@
   <meta property="og:title" content="zanarelli.tech | Tecnologia, Engenharia e Infraestrutura">
   <meta property="og:description" content="Edição diária com curadoria direta de fontes técnicas e jornalismo de tecnologia dos EUA e Europa.">
   <meta property="og:url" content="https://zanarelli.tech/">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="light">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none';">
   <link rel="canonical" href="https://zanarelli.tech/">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter.woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <script src="/assets/theme.js"></script>
+  <script src="/assets/cover.js" defer></script>
   <script src="/scripts/app.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="topbar">
     <div class="wrap">
-      <a class="wordmark" href="/">zanarelli<span>.tech</span></a>
       <nav class="tabs" id="sectionTabs" aria-label="Seções">
         <button type="button" data-section="">Início</button>
-        <button type="button" data-section="tech">Mercado</button>
         <button type="button" data-section="software">Software e IA</button>
         <button type="button" data-section="cloud">Cloud e infra</button>
+        <button type="button" data-section="tech">Mercado</button>
         <button type="button" data-section="saved">Salvos <span id="savedCount"></span></button>
       </nav>
       <input id="searchInput" type="search" placeholder="Buscar notícias" aria-label="Buscar notícias (atalho: /)">
@@ -35,9 +37,11 @@
     </div>
   </header>
 
-  <div class="subbar">
-    <div class="wrap">
-      <p id="updated" role="status" aria-live="polite">Tecnologia, engenharia e infraestrutura, direto das fontes</p>
+  <div class="wrap mast">
+    <a class="wordmark" href="/">zanarelli<span>.</span>tech</a>
+    <div class="about">
+      <p class="tagline">Engenharia, nuvem e mercado.</p>
+      <p id="updated" role="status" aria-live="polite">Direto das fontes primárias</p>
       <div class="selects">
         <select id="regionSelect" aria-label="Região">
           <option value="">Todas as regiões</option>
@@ -52,29 +56,25 @@
     </div>
   </div>
 
-  <main class="wrap layout" id="conteudo">
+  <main id="conteudo">
     <h1 class="sr-only">Notícias de tecnologia, engenharia e infraestrutura</h1>
-    <div class="content">
-      <noscript><p class="empty">Este site precisa de JavaScript para exibir as notícias.</p></noscript>
+    <noscript><p class="wrap empty">Este site precisa de JavaScript para exibir as notícias.</p></noscript>
 
-      <section class="highlights" id="highlights" aria-label="Destaques" hidden></section>
+    <section class="wrap highlights" id="highlights" aria-label="Destaques" hidden></section>
 
-      <div class="summary">
-        <h2 id="listTitle">Notícias</h2>
-        <p id="wireCount" aria-live="polite" aria-atomic="true"></p>
-        <button type="button" id="clearBtn" hidden>Voltar ao início</button>
-      </div>
-      <div id="feed"></div>
-      <button class="more" id="moreBtn" type="button" hidden>Mostrar mais</button>
+    <div class="wrap summary" id="summary">
+      <h2 id="listTitle">Notícias</h2>
+      <p id="wireCount" aria-live="polite" aria-atomic="true"></p>
+      <button type="button" id="clearBtn" hidden>Voltar ao início</button>
     </div>
-
-    <aside class="sidebar" id="sidebar" aria-label="Mercado e fontes">
-      <section class="side-block" id="market" hidden></section>
-      <section class="side-block">
+    <div id="feed"></div>
+    <div class="wrap">
+      <button class="more" id="moreBtn" type="button" hidden>Mostrar mais</button>
+      <section class="outlets">
         <h2>Fontes</h2>
         <ul class="sources" id="sourceList"></ul>
       </section>
-    </aside>
+    </div>
   </main>
 
   <footer>

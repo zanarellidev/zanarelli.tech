@@ -17,7 +17,7 @@ python -m unittest discover -s tests -v
 
 Orçamento para a prévia local, medido com Lighthouse CLI 13.6.0: CLS até 0,1 em mobile e desktop; LCP até 2,5 s em mobile e 1,5 s em desktop; no máximo 10 requisições e 350 KiB transferidos. Para validar, sirva o diretório com `python3 -m http.server 8765 --bind 127.0.0.1`, execute três medições Lighthouse independentes por perfil e compare as medianas.
 
-A tipografia usa pilhas do sistema, sem downloads de fontes externas, mantendo a CSP restrita. A área principal ocupa a altura da janela para que o rodapé não se desloque durante a leitura do feed. O que é publicado está listado em `deploy/site.json`.
+A tipografia (Bricolage Grotesque e Inter, subconjunto latino, licença OFL) é servida pelo próprio site em `assets/fonts`, sem requisições a terceiros e com CSP restrita. As capas são desenhadas em SVG por `assets/cover.js` a partir do endereço de cada notícia; o site não usa imagens das fontes. O tema padrão é claro; o escuro vale quando o visitante o escolhe. A área principal ocupa a altura da janela para que o rodapé não se desloque durante a leitura do feed. O que é publicado está listado em `deploy/site.json`.
 
 ## Operação
 

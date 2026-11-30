@@ -21,7 +21,7 @@
     "item_keys": ["title", "url", "source", "category", "published_iso"]
   },
   "smoke": [
-    "class=\"item\"",
+    "class=\"item[ \"]",
     "id=\"wireCount\"[^>]*>\\d+ publica"
   ]
 }

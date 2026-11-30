@@ -2,7 +2,6 @@
 (() => {
   const KEY = 'z_theme';
   const root = document.documentElement;
-  const system = window.matchMedia('(prefers-color-scheme: dark)');
   const saved = () => {
     try {
       const t = localStorage.getItem(KEY);
@@ -18,10 +17,10 @@
       b.setAttribute('aria-pressed', String(isDark));
     }
   };
-  const resolve = () => apply(saved() || (system.matches ? 'dark' : 'light'));
+  // Light is the design's default; dark only after the visitor picks it.
+  const resolve = () => apply(saved() || 'light');
 
   resolve();
-  system.addEventListener('change', resolve);
   document.addEventListener('DOMContentLoaded', () => {
     resolve();
     document.getElementById('themeBtn').addEventListener('click', () => {
