@@ -14,6 +14,8 @@ const SECTIONS = {
   cloud: ['cloud', 'infra', 'systems']
 };
 const REGIONS = ['eua', 'europa', 'global'];
+const COLUMNS = [['tech', 'Mercado'], ['software', 'Software e IA'], ['cloud', 'Cloud e infra']];
+const COLUMN_SIZE = 6;
 const PAGE = 20;
 const SAVED_KEY = 'zt_saved';
 const SAVED_MAX = 200;
@@ -22,8 +24,9 @@ const HIGHLIGHT_TTL_MS = 48 * 60 * 60 * 1000;
 let DATA = { items: [], highlights: [] };
 let loaded = false;
 let limit = PAGE;
-const state = { section: '', region: '', source: '', q: '' };
-const PARAMS = { section: 'secao', region: 'regiao', source: 'fonte', q: 'q' };
+// view: '' is the front page, 'todas' the chronological list of everything.
+const state = { section: '', region: '', source: '', q: '', view: '' };
+const PARAMS = { section: 'secao', region: 'regiao', source: 'fonte', q: 'q', view: 'ver' };
 
 function safeUrl(url) {
   try {
@@ -88,6 +91,7 @@ function readUrl() {
   for (const [key, name] of Object.entries(PARAMS)) state[key] = params.get(name) || '';
   if (state.section !== 'saved' && !Object.hasOwn(SECTIONS, state.section)) state.section = '';
   if (!REGIONS.includes(state.region)) state.region = '';
+  if (state.view !== 'todas') state.view = '';
 }
 function writeUrl() {
   const params = new URLSearchParams();
@@ -96,20 +100,30 @@ function writeUrl() {
   history.replaceState(null, '', query ? '?' + query : location.pathname);
 }
 
+const inSection = (item, section) => SECTIONS[section].includes(String(item.category || '').toLowerCase());
+
 function matches(item) {
   const region = String(item.region || '').toLowerCase();
   const query = state.q.trim().toLowerCase();
-  if (SECTIONS[state.section] && !SECTIONS[state.section].includes(String(item.category || '').toLowerCase())) return false;
+  if (SECTIONS[state.section] && !inSection(item, state.section)) return false;
   if (state.region === 'global' && region !== 'global') return false;
   if (state.region && state.region !== 'global' && !region.includes(state.region)) return false;
   if (state.source && item.source !== state.source) return false;
   return !query || `${item.title} ${item.summary} ${item.source}`.toLowerCase().includes(query);
 }
-const filtered = () => Boolean(state.section || state.region || state.source || state.q.trim());
+const filtered = () => Boolean(state.section || state.region || state.source || state.q.trim() || state.view);
 
-function renderItem(item) {
-  const date = publishedAt(item);
-  const time = isNaN(date) ? '' : date.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+const clock = (date) => (isNaN(date) ? '' : date.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }));
+function age(date) {
+  if (isNaN(date)) return '';
+  const minutes = Math.max(0, Math.round((Date.now() - date) / 60000));
+  if (minutes < 60) return `há ${minutes} min`;
+  const hours = Math.round(minutes / 60);
+  return hours < 48 ? `há ${hours} h` : `há ${Math.round(hours / 24)} dias`;
+}
+
+function renderItem(item, when) {
+  const time = when(publishedAt(item));
   const summary = cleanSummary(item);
   const save = el('button', { type: 'button', className: 'save', textContent: isSaved(item.url) ? 'Salvo' : 'Salvar' });
   save.setAttribute('aria-pressed', String(isSaved(item.url)));
@@ -135,28 +149,49 @@ function renderHighlights() {
   $('highlights').hidden = !list.length;
   if (!list.length) return;
   const [lead, ...rest] = list;
+  const impact = lead.impact
+    ? [el('p', { className: 'impact' }, el('strong', { textContent: 'Por que importa: ' }), lead.impact)]
+    : [];
   $('highlights').replaceChildren(
     el('article', { className: 'lead' },
       el('span', { textContent: lead.source }),
       el('h2', {}, link(lead.url, lead.headline)),
-      el('p', { textContent: lead.summary || '' })),
+      el('p', { textContent: lead.summary || '' }),
+      ...impact),
     el('div', { className: 'secondary' }, ...rest.map(h => el('article', {},
       el('span', { textContent: h.source }),
       el('h3', {}, link(h.url, h.headline))))));
 }
 
-function renderFeed() {
-  const pool = state.section === 'saved' ? saved : DATA.items || [];
-  const list = pool.filter(matches).sort((a, b) => (publishedAt(b) - publishedAt(a)) || 0);
+// Front page: the newest items of each section, side by side.
+function renderBoard(list) {
+  return el('div', { className: 'board' }, ...COLUMNS.map(([section, label]) => {
+    const items = list.filter(item => inSection(item, section));
+    const more = el('button', { type: 'button', className: 'column-more', textContent: `Ver as ${items.length} de ${label}` });
+    more.dataset.section = section;
+    return el('section', { className: 'column' },
+      el('h2', { textContent: label }),
+      ...items.slice(0, COLUMN_SIZE).map(item => renderItem(item, age)),
+      ...(items.length > COLUMN_SIZE ? [more] : []));
+  }));
+}
 
+function renderDays(list) {
   const groups = new Map();
-  for (const item of list.slice(0, limit)) {
+  for (const item of list) {
     const day = dayLabel(publishedAt(item));
     if (!groups.has(day)) groups.set(day, []);
     groups.get(day).push(item);
   }
-  $('feed').replaceChildren(...Array.from(groups, ([day, items]) =>
-    el('section', { className: 'day' }, el('h2', { textContent: day }), ...items.map(renderItem))));
+  return Array.from(groups, ([day, items]) =>
+    el('section', { className: 'day' }, el('h2', { textContent: day }), ...items.map(item => renderItem(item, clock))));
+}
+
+function renderFeed() {
+  const pool = state.section === 'saved' ? saved : DATA.items || [];
+  const list = pool.filter(matches).sort((a, b) => (publishedAt(b) - publishedAt(a)) || 0);
+  const front = !filtered() && list.length > 0;
+  $('feed').replaceChildren(...(front ? [renderBoard(list)] : renderDays(list.slice(0, limit))));
 
   const count = `${list.length} ${list.length === 1 ? 'publicação' : 'publicações'}`;
   $('wireCount').textContent = count;
@@ -167,7 +202,8 @@ function renderFeed() {
       : 'Nenhuma publicação encontrada.';
     $('feed').append(el('p', { className: 'empty', textContent: message }));
   }
-  $('moreBtn').hidden = list.length <= limit;
+  $('moreBtn').textContent = front ? 'Ver tudo em ordem cronológica' : 'Mostrar mais';
+  $('moreBtn').hidden = !front && list.length <= limit;
 }
 
 function renderControls() {
@@ -202,13 +238,29 @@ function update(changes) {
 
 $('sectionTabs').addEventListener('click', (e) => {
   const button = e.target.closest('button[data-section]');
-  if (button) update({ section: button.dataset.section });
+  if (button) update({ section: button.dataset.section, view: '' });
 });
 $('regionSelect').addEventListener('change', (e) => update({ region: e.target.value }));
 $('sourceSelect').addEventListener('change', (e) => update({ source: e.target.value }));
 $('searchInput').addEventListener('input', (e) => update({ q: e.target.value }));
-$('clearBtn').addEventListener('click', () => update({ section: '', region: '', source: '', q: '' }));
-$('moreBtn').addEventListener('click', () => { limit += PAGE; render(); });
+$('clearBtn').addEventListener('click', () => update({ section: '', region: '', source: '', q: '', view: '' }));
+$('moreBtn').addEventListener('click', () => {
+  if (!filtered()) {
+    update({ view: 'todas' });
+    window.scrollTo(0, 0);
+    return;
+  }
+  limit += PAGE;
+  render();
+});
+$('feed').addEventListener('click', (e) => {
+  const button = e.target.closest('.column-more');
+  if (!button) return;
+  const { section } = button.dataset;
+  update({ section });
+  document.querySelector(`#sectionTabs button[data-section="${section}"]`).focus();
+  window.scrollTo(0, 0);
+});
 document.addEventListener('keydown', (e) => {
   const search = $('searchInput');
   const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName);

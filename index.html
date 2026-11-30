@@ -23,6 +23,7 @@
   <header class="topbar">
     <div class="wrap">
       <a class="wordmark" href="/">zanarelli<span>.tech</span></a>
+      <p class="tagline">Tecnologia, engenharia e infraestrutura, direto das fontes</p>
       <input id="searchInput" type="search" placeholder="Buscar" aria-label="Buscar notícias (atalho: /)">
       <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema" aria-pressed="false"></button>
     </div>
@@ -52,13 +53,15 @@
   </nav>
 
   <main class="wrap" id="conteudo">
+    <h1 class="sr-only">Notícias de tecnologia, engenharia e infraestrutura</h1>
     <noscript><p class="empty">Este site precisa de JavaScript para exibir as notícias.</p></noscript>
 
     <section class="highlights" id="highlights" aria-label="Destaques" hidden></section>
 
     <div class="summary">
       <p id="wireCount" aria-live="polite" aria-atomic="true"></p>
-      <button type="button" id="clearBtn" hidden>Limpar filtros</button>
+      <button type="button" id="clearBtn" hidden>Voltar à capa</button>
+      <p id="updated" role="status" aria-live="polite"></p>
     </div>
     <div id="feed"></div>
     <button class="more" id="moreBtn" type="button" hidden>Mostrar mais</button>
@@ -66,7 +69,7 @@
 
   <footer>
     <div class="wrap">
-      <span id="updated" role="status" aria-live="polite">&copy; 2026 Raphael Zanarelli</span>
+      <span>&copy; 2026 Raphael Zanarelli</span>
       <a href="https://zanarelli.dev">zanarelli.dev</a>
       <a href="https://zanarellidev.github.io">Perfil</a>
       <a href="https://github.com/zanarellidev/zanarelli.tech">Código</a>
