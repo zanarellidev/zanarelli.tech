@@ -14,8 +14,9 @@ const SECTIONS = {
   cloud: ['cloud', 'infra', 'systems']
 };
 const REGIONS = ['eua', 'europa', 'global'];
-const COLUMNS = [['tech', 'Mercado'], ['software', 'Software e IA'], ['cloud', 'Cloud e infra']];
-const COLUMN_SIZE = 6;
+const LABELS = { tech: 'Mercado', software: 'Software e IA', cloud: 'Cloud e infra', saved: 'Salvos' };
+const FRONT_SIZE = 12;
+const MARKET_SIZE = 8;
 const PAGE = 20;
 const SAVED_KEY = 'zt_saved';
 const SAVED_MAX = 200;
@@ -45,7 +46,10 @@ function publishedAt(item) {
   return new Date(String(item.published_iso || '').replace(' UTC', 'Z').replace(' ', 'T'));
 }
 function cleanSummary(item) {
-  const text = String(item.summary || '').trim();
+  let text = String(item.summary || '').trim();
+  // WordPress feeds append "The post <title> appeared first on <site>."
+  const footer = text.lastIndexOf('The post ');
+  if (footer >= 0 && text.includes('appeared first on', footer)) text = text.slice(0, footer).trim();
   const lower = text.toLowerCase();
   const empty = ['comments', 'comment', 'read more', String(item.title || '').trim().toLowerCase()];
   return empty.includes(lower) ? '' : text;
@@ -103,6 +107,7 @@ function writeUrl() {
 }
 
 const inSection = (item, section) => SECTIONS[section].includes(String(item.category || '').toLowerCase());
+const sectionOf = (item) => Object.keys(SECTIONS).find(key => inSection(item, key)) || '';
 
 function matches(item) {
   const region = String(item.region || '').toLowerCase();
@@ -135,14 +140,15 @@ function renderItem(item, when) {
     // The list was rebuilt; keep keyboard focus on the same item.
     [...document.querySelectorAll('.item')].find(a => a.dataset.url === item.url)?.querySelector('.save').focus();
   });
+  const section = sectionOf(item);
   const article = el('article', { className: 'item' },
+    ...(section ? [el('span', { className: 'kicker', textContent: LABELS[section] })] : []),
+    el('h3', {}, link(item.url, item.title)),
+    ...(summary ? [el('p', { textContent: summary })] : []),
     el('div', { className: 'meta' },
       el('span', { textContent: [item.source, time].filter(Boolean).join(' · ') }),
-      save),
-    el('h3', {}, link(item.url, item.title)),
-    ...(summary ? [el('p', { textContent: summary })] : []));
+      save));
   article.dataset.url = item.url;
-  article.dataset.topic = Object.keys(SECTIONS).find(key => inSection(item, key)) || '';
   return article;
 }
 
@@ -176,6 +182,7 @@ function renderHighlights(list) {
     ? [el('p', { className: 'impact' }, el('strong', { textContent: 'Por que importa: ' }), lead.impact)]
     : [];
   $('highlights').replaceChildren(
+    el('p', { className: 'label', textContent: 'Destaques' }),
     el('article', { className: 'lead' },
       el('span', { textContent: lead.source }),
       el('h2', {}, link(lead.url, lead.headline)),
@@ -186,22 +193,36 @@ function renderHighlights(list) {
       el('h3', {}, link(h.url, h.headline))))));
 }
 
-// Front page: the newest items of each section, side by side, skipping the
-// ones already featured above.
-function renderBoard(list, featuredUrls) {
-  return el('div', { className: 'board' }, ...COLUMNS.map(([section, label]) => {
-    const items = list.filter(item => inSection(item, section));
-    const others = items.filter(item => !featuredUrls.has(item.url));
-    const shown = others.slice(0, COLUMN_SIZE);
-    const more = el('button', { type: 'button', className: 'column-more', textContent: `Ver as ${items.length} de ${label} →` });
-    more.dataset.section = section;
-    const column = el('section', { className: 'column' },
-      el('h2', { textContent: label }),
-      ...shown.map(item => renderItem(item, age)),
-      ...(others.length > shown.length || !shown.length && items.length ? [more] : []));
-    column.dataset.topic = section;
-    return column;
+// Front page sidebar: the newest market stories, apart from the engineering list.
+function renderMarket(list) {
+  $('market').hidden = !list.length;
+  if (!list.length) return;
+  const more = el('button', { type: 'button', className: 'side-more', textContent: `Ver as ${list.length} de Mercado` });
+  more.dataset.section = 'tech';
+  $('market').replaceChildren(
+    el('h2', { textContent: LABELS.tech }),
+    ...list.slice(0, MARKET_SIZE).map(item => renderItem(item, age)),
+    more);
+}
+
+function renderSources() {
+  const counts = new Map();
+  for (const item of DATA.items || []) counts.set(item.source, (counts.get(item.source) || 0) + 1);
+  const sorted = [...counts].sort(([a, x], [b, y]) => y - x || a.localeCompare(b));
+  $('sourceList').replaceChildren(...sorted.map(([source, count]) => {
+    const button = el('button', { type: 'button' },
+      el('span', { textContent: source }),
+      el('span', { textContent: count }));
+    button.dataset.source = source;
+    button.setAttribute('aria-pressed', String(source === state.source));
+    return el('li', {}, button);
   }));
+}
+
+function listTitle(front) {
+  if (front) return 'Software, cloud e infra';
+  if (state.q.trim()) return 'Resultados da busca';
+  return LABELS[state.section] || state.source || 'Todas as notícias';
 }
 
 function renderDays(list) {
@@ -219,7 +240,14 @@ function renderFeed(featuredUrls) {
   const pool = state.section === 'saved' ? saved : DATA.items || [];
   const list = pool.filter(matches).sort((a, b) => (publishedAt(b) - publishedAt(a)) || 0);
   const front = !filtered() && list.length > 0;
-  $('feed').replaceChildren(...(front ? [renderBoard(list, featuredUrls)] : renderDays(list.slice(0, limit))));
+  const others = list.filter(item => !featuredUrls.has(item.url));
+  const engineering = others.filter(item => !inSection(item, 'tech'));
+  $('feed').replaceChildren(...(front
+    ? engineering.slice(0, FRONT_SIZE).map(item => renderItem(item, age))
+    : renderDays(list.slice(0, limit))));
+  renderMarket(front ? others.filter(item => inSection(item, 'tech')) : []);
+  renderSources();
+  $('listTitle').textContent = listTitle(front);
 
   const count = `${list.length} ${list.length === 1 ? 'publicação' : 'publicações'}`;
   $('wireCount').textContent = count;
@@ -230,7 +258,7 @@ function renderFeed(featuredUrls) {
       : 'Nenhuma publicação encontrada.';
     $('feed').append(el('p', { className: 'empty', textContent: message }));
   }
-  $('moreBtn').textContent = front ? 'Ver tudo em ordem cronológica' : 'Mostrar mais';
+  $('moreBtn').textContent = front ? 'Ver todas as notícias' : 'Mostrar mais';
   $('moreBtn').hidden = !front && list.length <= limit;
 }
 
@@ -282,8 +310,16 @@ $('moreBtn').addEventListener('click', () => {
   limit += PAGE;
   render();
 });
-$('feed').addEventListener('click', (e) => {
-  const button = e.target.closest('.column-more');
+$('sourceList').addEventListener('click', (e) => {
+  const button = e.target.closest('button[data-source]');
+  if (!button) return;
+  const { source } = button.dataset;
+  update({ source: state.source === source ? '' : source });
+  // The list was rebuilt; keep keyboard focus on the same source.
+  [...$('sourceList').querySelectorAll('button')].find(b => b.dataset.source === source)?.focus();
+});
+$('market').addEventListener('click', (e) => {
+  const button = e.target.closest('.side-more');
   if (!button) return;
   const { section } = button.dataset;
   update({ section });
