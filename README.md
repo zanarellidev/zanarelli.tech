@@ -17,4 +17,8 @@ python -m unittest discover -s tests -v
 
 Orçamento para a prévia local, medido com Lighthouse CLI 13.6.0: CLS até 0,1 em mobile e desktop; LCP até 2,5 s em mobile e 1,5 s em desktop; no máximo 10 requisições e 350 KiB transferidos. Para validar, sirva o diretório com `python3 -m http.server 8765 --bind 127.0.0.1`, execute três medições Lighthouse independentes por perfil e compare as medianas.
 
-A tipografia usa pilhas do sistema, sem downloads de fontes externas, mantendo a CSP restrita. A área principal ocupa a altura da janela para que o rodapé não se desloque durante a leitura do feed. O deploy do GitHub Pages é acionado por push em `main`; o workflow publica também `scripts/` e `styles.css`.
+A tipografia usa pilhas do sistema, sem downloads de fontes externas, mantendo a CSP restrita. A área principal ocupa a altura da janela para que o rodapé não se desloque durante a leitura do feed. O que é publicado está listado em `deploy/site.json`.
+
+## Operação
+
+Deploy, versões e rollback: [docs/PIPELINE.md](docs/PIPELINE.md).

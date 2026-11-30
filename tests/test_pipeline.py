@@ -1,0 +1,195 @@
+import datetime
+import json
+import shutil
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+from deploy import pipeline
+
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGE = (
+    '<!doctype html><meta http-equiv="Content-Security-Policy" '
+    "content=\"default-src 'none'; script-src 'self'\">"
+    '<script src="/app.js"></script><p>{}</p>'
+)
+
+
+class SiteRepository(unittest.TestCase):
+    """A throwaway repository with the smallest valid site."""
+
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name) / "repo"
+        self.out = Path(directory.name) / "site"
+        self.root.mkdir()
+        self.run_git("init", "-q", "-b", "main")
+        self.run_git("config", "user.name", "test")
+        self.run_git("config", "user.email", "test@example.invalid")
+        self.config = {
+            "url": "https://example.invalid",
+            "publish": ["index.html", "app.js"],
+            "data": {"path": "data/feed.json", "min_items": 1, "item_keys": ["title", "url"]},
+            "smoke": [],
+        }
+        self.write("deploy/site.json", json.dumps(self.config))
+        self.write("index.html", PAGE.format("one"))
+        self.write("app.js", "// one\n")
+        self.write_data("first")
+        self.commit("one")
+
+    def run_git(self, *args):
+        return subprocess.run(["git", *args], cwd=self.root, check=True, capture_output=True, text=True).stdout
+
+    def write(self, name, text):
+        path = self.root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+
+    def write_data(self, title):
+        self.write("data/feed.json", json.dumps({"items": [{"title": title, "url": "https://example.invalid"}]}))
+
+    def commit(self, message):
+        self.run_git("add", "-A")
+        self.run_git("commit", "-q", "-m", message)
+
+    def release(self, tag):
+        self.run_git("tag", tag)
+
+
+class BuildAndCheckTests(SiteRepository):
+    def test_build_publishes_only_the_manifest_and_data(self):
+        self.write("secret.txt", "not public")
+        self.commit("private file")
+
+        manifest = pipeline.build(self.root, self.out)
+
+        self.assertEqual(sorted(manifest["files"]), ["app.js", "data/feed.json", "index.html"])
+        self.assertFalse((self.out / "secret.txt").exists())
+        self.assertEqual(json.loads((self.out / "version.json").read_text())["commit"], manifest["commit"])
+        pipeline.check(self.root, self.out)
+
+    def test_check_rejects_inline_code_missing_files_and_bad_data(self):
+        self.write("index.html", PAGE.format('<a href="/gone.css" onclick="x()">x</a><script>1</script>'))
+        self.write("data/feed.json", '{"items": [{"title": "x", "url": "javascript:alert(1)"}]}')
+        pipeline.build(self.root, self.out)
+
+        with self.assertRaises(pipeline.PipelineError) as caught:
+            pipeline.check(self.root, self.out)
+
+        for expected in ("onclick", "inline <script>", "/gone.css", "non-HTTP url"):
+            self.assertIn(expected, str(caught.exception))
+
+    def test_empty_data_is_rejected(self):
+        self.write("data/feed.json", '{"items": []}')
+        problems = pipeline.check_data(self.root / "data/feed.json", self.config["data"])
+        self.assertEqual(len(problems), 1)
+
+    def test_manifest_cannot_reach_protected_paths(self):
+        for path in ("../x", "/etc/passwd", ".github/workflows", "data", "deploy/site.json", "-rf", ":(top)"):
+            with self.subTest(path=path), self.assertRaises(pipeline.PipelineError):
+                pipeline.safe_path(path)
+
+
+class VersionTests(SiteRepository):
+    today = datetime.date(2026, 1, 2)
+
+    def test_code_changes_get_a_new_version_and_data_changes_do_not(self):
+        self.assertEqual(pipeline.next_version(self.root, self.today), "v2026.01.02.1")
+        self.release("v2026.01.02.1")
+        self.write_data("second")
+        self.commit("feed")
+        self.assertEqual(pipeline.next_version(self.root, self.today), "")
+        self.write("app.js", "// two\n")
+        self.commit("two")
+        self.assertEqual(pipeline.next_version(self.root, self.today), "v2026.01.02.2")
+
+    def test_versions_sort_numerically(self):
+        for tag in ("v2026.01.02.2", "v2026.01.02.10", "v2025.12.31.1", "vnext"):
+            self.release(tag)
+        self.assertEqual(
+            pipeline.versions(self.root), ["v2026.01.02.10", "v2026.01.02.2", "v2025.12.31.1"]
+        )
+
+
+class RollbackTests(SiteRepository):
+    def setUp(self):
+        super().setUp()
+        self.release("v2026.01.02.1")
+        self.config["publish"].append("extra.css")
+        self.write("deploy/site.json", json.dumps(self.config))
+        self.write("extra.css", "p{}")
+        self.write("app.js", "// two\n")
+        self.write("deploy/pipeline-marker", "new pipeline")
+        self.write_data("newer")
+        self.commit("two")
+
+    def test_restores_site_files_and_keeps_data_and_pipeline(self):
+        pipeline.rollback(self.root, "v2026.01.02.1")
+        self.commit("rollback")
+
+        self.assertEqual((self.root / "app.js").read_text(), "// one\n")
+        self.assertFalse((self.root / "extra.css").exists())
+        self.assertIn("newer", (self.root / "data/feed.json").read_text())
+        self.assertTrue((self.root / "deploy/pipeline-marker").exists())
+        pipeline.build(self.root, self.out)
+        pipeline.check(self.root, self.out)
+
+    def test_rejects_invalid_unknown_and_current_versions(self):
+        self.release("v2026.01.02.2")
+        for tag in ("main", "v1;rm -rf /", "v2020.01.01.1", "v2026.01.02.2"):
+            with self.subTest(tag=tag), self.assertRaises(pipeline.PipelineError):
+                pipeline.rollback(self.root, tag)
+        self.assertEqual(self.run_git("status", "--porcelain"), "")
+
+    def test_refuses_a_dirty_tree(self):
+        self.write("app.js", "// local edit\n")
+        with self.assertRaisesRegex(pipeline.PipelineError, "not clean"):
+            pipeline.rollback(self.root, "v2026.01.02.1")
+        self.assertEqual((self.root / "app.js").read_text(), "// local edit\n")
+
+
+class VerifyTests(SiteRepository):
+    def test_accepts_the_deployed_build_and_rejects_a_different_one(self):
+        manifest = pipeline.build(self.root, self.out)
+        with pipeline.serve(self.out) as url:
+            pipeline.verify(url, manifest["commit"], timeout=0, wait=0)
+            with self.assertRaisesRegex(pipeline.PipelineError, "expected"):
+                pipeline.verify(url, "0" * 40, timeout=0, wait=0)
+            (self.out / "app.js").write_text("// tampered\n")
+            with self.assertRaisesRegex(pipeline.PipelineError, "app.js differs"):
+                pipeline.verify(url, manifest["commit"], timeout=0, wait=0)
+
+
+class RepositoryTests(unittest.TestCase):
+    """The real site must always be buildable by its own manifest."""
+
+    def test_site_builds_and_passes_static_checks(self):
+        with tempfile.TemporaryDirectory() as directory:
+            out = Path(directory) / "site"
+            pipeline.build(ROOT, out)
+            pipeline.check(ROOT, out)
+
+    def test_one_line_commands_are_valid_yaml(self):
+        # A ": " inside an unquoted one-line command makes GitHub reject the workflow.
+        for workflow in (ROOT / ".github" / "workflows").glob("*.yml"):
+            for line in workflow.read_text(encoding="utf-8").splitlines():
+                command = line.split("run:", 1)[1].strip() if line.strip().startswith(("run:", "- run:")) else ""
+                if command and command[0] not in "|>\"'":
+                    with self.subTest(workflow=workflow.name, command=command):
+                        self.assertNotIn(": ", command)
+
+    def test_actions_are_pinned_to_commit_hashes(self):
+        for workflow in (ROOT / ".github" / "workflows").glob("*.yml"):
+            for line in workflow.read_text(encoding="utf-8").splitlines():
+                reference = line.split("uses:", 1)[1].split("#")[0].strip() if "uses:" in line else ""
+                if reference and not reference.startswith("./"):
+                    with self.subTest(workflow=workflow.name, action=reference):
+                        self.assertRegex(reference, r"@[0-9a-f]{40}$")
+
+
+if __name__ == "__main__":
+    unittest.main()

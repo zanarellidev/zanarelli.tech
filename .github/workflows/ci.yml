@@ -1,0 +1,39 @@
+# Gate for every change. Called by deploy.yml for main.
+name: CI
+
+on:
+  pull_request:
+  workflow_call:
+    inputs:
+      ref:
+        description: Commit to check
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: >-
+          pip install --no-cache-dir --require-hashes
+          --only-binary :all: -r requirements.txt
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: JavaScript syntax
+        run: git ls-files -z '*.js' | xargs -0 -n1 node --check
+      - name: Build, check and load in a browser
+        run: |
+          python deploy/pipeline.py build
+          python deploy/pipeline.py check
+          python deploy/pipeline.py smoke

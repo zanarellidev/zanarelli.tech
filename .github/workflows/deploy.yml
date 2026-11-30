@@ -1,0 +1,117 @@
+# Reconciles production with the tip of main:
+# test, build, publish, verify what is served, then tag the version.
+name: Deploy
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  workflow_call:
+
+permissions: {}
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: read
+    outputs:
+      sha: ${{ steps.head.outputs.sha }}
+    steps:
+      # The tip of main, not github.sha: a caller may have just pushed a commit.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - id: head
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  ci:
+    needs: resolve
+    permissions:
+      contents: read
+    uses: ./.github/workflows/ci.yml
+    with:
+      ref: ${{ needs.resolve.outputs.sha }}
+
+  publish:
+    needs: [resolve, ci]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    outputs:
+      published: ${{ steps.tip.outputs.current }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.resolve.outputs.sha }}
+          persist-credentials: false
+      # A slower, older run must never overwrite a newer one. Whoever moved main
+      # also started its own deployment.
+      - id: tip
+        env:
+          SHA: ${{ needs.resolve.outputs.sha }}
+        run: |
+          if [ "$(git ls-remote origin refs/heads/main | cut -f1)" = "$SHA" ]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Superseded by a newer commit on main: nothing published." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - if: steps.tip.outputs.current
+        run: python3 deploy/pipeline.py build
+      - if: steps.tip.outputs.current
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+      - if: steps.tip.outputs.current
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        with:
+          path: _site
+          include-hidden-files: true
+      - id: deployment
+        if: steps.tip.outputs.current
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+      - name: Verify what production serves
+        if: steps.tip.outputs.current
+        env:
+          SHA: ${{ needs.resolve.outputs.sha }}
+        run: python3 deploy/pipeline.py verify "$SHA"
+
+  release:
+    # Only verified deployments become versions.
+    needs: [resolve, publish]
+    if: needs.publish.outputs.published
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: release
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.resolve.outputs.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Tag the version when the site changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ needs.resolve.outputs.sha }}
+        run: |
+          version="$(python3 deploy/pipeline.py next-version)"
+          if [ -z "$version" ]; then
+            echo "Only data changed: no new version."
+            exit 0
+          fi
+          gh release create "$version" --target "$SHA" --title "$version" --generate-notes
+          echo "Released $version" >> "$GITHUB_STEP_SUMMARY"
