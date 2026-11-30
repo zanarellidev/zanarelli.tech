@@ -1,4 +1,5 @@
 # Accepted ZAP alerts: <rule id><TAB>IGNORE<TAB>(reason). Keep a reason for every line.
+10015	IGNORE	(GitHub Pages sets Cache-Control and every resource is public)
 10020	IGNORE	(GitHub Pages cannot send X-Frame-Options and a meta CSP ignores frame-ancestors)
 10021	IGNORE	(GitHub Pages controls response headers)
 10027	IGNORE	(comments are ordinary words in source that is public in this repository)

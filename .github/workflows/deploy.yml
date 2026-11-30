@@ -65,7 +65,7 @@ jobs:
       published: ${{ steps.tip.outputs.current }}
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -93,6 +93,11 @@ jobs:
           include-hidden-files: true
       - id: deployment
         if: steps.tip.outputs.current
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+      # The Pages API fails transiently now and then: try once more before giving up.
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
       - name: Verify what production serves
         if: steps.tip.outputs.current
