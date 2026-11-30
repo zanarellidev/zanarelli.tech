@@ -142,6 +142,7 @@ function renderItem(item, when) {
     el('h3', {}, link(item.url, item.title)),
     ...(summary ? [el('p', { textContent: summary })] : []));
   article.dataset.url = item.url;
+  article.dataset.topic = Object.keys(SECTIONS).find(key => inSection(item, key)) || '';
   return article;
 }
 
@@ -192,12 +193,14 @@ function renderBoard(list, featuredUrls) {
     const items = list.filter(item => inSection(item, section));
     const others = items.filter(item => !featuredUrls.has(item.url));
     const shown = others.slice(0, COLUMN_SIZE);
-    const more = el('button', { type: 'button', className: 'column-more', textContent: `Ver as ${items.length} de ${label}` });
+    const more = el('button', { type: 'button', className: 'column-more', textContent: `Ver as ${items.length} de ${label} →` });
     more.dataset.section = section;
-    return el('section', { className: 'column' },
+    const column = el('section', { className: 'column' },
       el('h2', { textContent: label }),
       ...shown.map(item => renderItem(item, age)),
       ...(others.length > shown.length || !shown.length && items.length ? [more] : []));
+    column.dataset.topic = section;
+    return column;
   }));
 }
 
