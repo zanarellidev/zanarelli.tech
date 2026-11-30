@@ -173,6 +173,15 @@ class RepositoryTests(unittest.TestCase):
             pipeline.build(ROOT, out)
             pipeline.check(ROOT, out)
 
+    def test_one_line_commands_are_valid_yaml(self):
+        # A ": " inside an unquoted one-line command makes GitHub reject the workflow.
+        for workflow in (ROOT / ".github" / "workflows").glob("*.yml"):
+            for line in workflow.read_text(encoding="utf-8").splitlines():
+                command = line.split("run:", 1)[1].strip() if line.strip().startswith(("run:", "- run:")) else ""
+                if command and command[0] not in "|>\"'":
+                    with self.subTest(workflow=workflow.name, command=command):
+                        self.assertNotIn(": ", command)
+
     def test_actions_are_pinned_to_commit_hashes(self):
         for workflow in (ROOT / ".github" / "workflows").glob("*.yml"):
             for line in workflow.read_text(encoding="utf-8").splitlines():
