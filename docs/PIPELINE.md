@@ -20,6 +20,7 @@ Este arquivo, `deploy/pipeline.py` e os workflows são iguais em `zanarelli.dev`
 - Nada é publicado se o CI ou a segurança falharem. Exceção: no rollback a segurança só reporta.
 - Feed vazio ou inválido não é commitado.
 - Um deploy atrasado não sobrescreve um mais novo.
+- Uma falha transitória da API do Pages é repetida uma vez.
 - Depois de publicar, cada arquivo no ar é comparado por SHA-256 com o build.
 - O feed diário também republica `main`, o que corrige divergências em até um dia.
 
