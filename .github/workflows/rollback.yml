@@ -1,0 +1,66 @@
+# Restores the site files of a released version with a new commit on main.
+name: Rollback
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Released version to restore (vYYYY.MM.DD.N)
+        type: string
+        required: true
+      reason:
+        description: Why
+        type: string
+        required: true
+
+permissions: {}
+
+jobs:
+  revert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: write-main
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: pip install --no-cache-dir -r requirements.txt
+      - name: Restore the version
+        env:
+          VERSION: ${{ inputs.version }}
+        run: python deploy/pipeline.py rollback "$VERSION"
+      - name: Test the restored site before it reaches main
+        run: |
+          python -m unittest discover -s tests
+          python deploy/pipeline.py build
+          python deploy/pipeline.py check
+          python deploy/pipeline.py smoke
+      - name: Commit and push
+        env:
+          GH_PUSH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+          REASON: ${{ inputs.reason }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "revert(deploy): roll back site to $VERSION" -m "$REASON" -m "Requested by $ACTOR."
+          auth='!f() { echo "username=x-access-token"; echo "password=${GH_PUSH_TOKEN}"; }; f'
+          git -c credential.helper="$auth" push
+
+  deploy:
+    needs: revert
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

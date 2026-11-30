@@ -1,0 +1,323 @@
+#!/usr/bin/env python3
+"""Build, check, verify, version and roll back this static site.
+
+Standard library only. The site is described by deploy/site.json; this file is
+the same in zanarelli.dev and zanarelli.tech.
+"""
+from __future__ import annotations
+
+import argparse
+import contextlib
+import datetime
+import functools
+import hashlib
+import http.server
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import threading
+import time
+import urllib.request
+from html.parser import HTMLParser
+from pathlib import Path, PurePosixPath
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = "deploy/site.json"
+TAG = re.compile(r"^v\d{4}\.\d{2}\.\d{2}\.\d+$")
+# Never published from the manifest and never touched by a rollback.
+PROTECTED = {".git", ".github", "data", "deploy"}
+CHROME = (
+    "google-chrome",
+    "chromium",
+    "chromium-browser",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+)
+
+
+class PipelineError(Exception):
+    pass
+
+
+def git(root: Path, *args: str) -> str:
+    result = subprocess.run(["git", *args], cwd=root, capture_output=True, text=True)
+    if result.returncode:
+        raise PipelineError(f"git {' '.join(args)}: {result.stderr.strip()}")
+    return result.stdout.strip()
+
+
+def safe_path(path: str) -> str:
+    parts = PurePosixPath(path).parts
+    if not parts or path.startswith(("/", "-", ":")) or ".." in parts or parts[0] in PROTECTED:
+        raise PipelineError(f"{CONFIG}: path not allowed: {path!r}")
+    return path
+
+
+def parse_config(text: str) -> dict:
+    config = json.loads(text)
+    for key in ("publish", "restore_also"):
+        config[key] = [safe_path(path) for path in config.get(key, [])]
+    if not config["publish"]:
+        raise PipelineError(f"{CONFIG}: publish is empty")
+    return config
+
+
+def load_config(root: Path) -> dict:
+    return parse_config((root / CONFIG).read_text(encoding="utf-8"))
+
+
+# --- build ---------------------------------------------------------------
+
+def build(root: Path, out: Path) -> dict:
+    """Stage exactly what goes public and describe it in version.json."""
+    config = load_config(root)
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    for name in [*config["publish"], config["data"]["path"]]:
+        source, target = root / name, out / name
+        if not source.exists():
+            raise PipelineError(f"missing site file: {name}")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if source.is_dir():
+            shutil.copytree(source, target)
+        else:
+            shutil.copy2(source, target)
+    if (root / "CNAME").is_file():
+        shutil.copy2(root / "CNAME", out / "CNAME")
+
+    files = {
+        path.relative_to(out).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+        for path in sorted(out.rglob("*"))
+        if path.is_file()
+    }
+    manifest = {
+        "commit": git(root, "rev-parse", "HEAD"),
+        "built_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "files": files,
+    }
+    (out / "version.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    (out / ".nojekyll").touch()
+    return manifest
+
+
+# --- static checks -------------------------------------------------------
+
+class PageScanner(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.local_refs: list[str] = []
+        self.problems: list[str] = []
+        self.policy = ""
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "script" and not attributes.get("src"):
+            self.problems.append("inline <script>")
+        if tag == "style" or "style" in attributes:
+            self.problems.append(f"inline style on <{tag}>")
+        self.problems.extend(f"event handler {name} on <{tag}>" for name, _ in attrs if name.startswith("on"))
+        if tag == "meta" and attributes.get("http-equiv") == "Content-Security-Policy":
+            self.policy = attributes.get("content") or ""
+        for name in ("src", "href"):
+            value = attributes.get(name) or ""
+            if value.startswith("/") and not value.startswith("//"):
+                self.local_refs.append(value.split("?")[0].split("#")[0])
+
+
+def check_data(path: Path, rules: dict) -> list[str]:
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        items = payload["items"]
+        if not isinstance(items, list):
+            return [f"{path.name}: items is not a list"]
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        return [f"{path.name}: unreadable ({error!r})"]
+    problems = []
+    if len(items) < rules.get("min_items", 1):
+        problems.append(f"{path.name}: {len(items)} items, expected at least {rules.get('min_items', 1)}")
+    for index, item in enumerate(items):
+        missing = [key for key in rules.get("item_keys", []) if not (isinstance(item, dict) and item.get(key))]
+        if missing:
+            problems.append(f"{path.name}: item {index} lacks {', '.join(missing)}")
+        elif not str(item.get("url", "")).startswith(("https://", "http://")):
+            problems.append(f"{path.name}: item {index} has a non-HTTP url")
+    return problems
+
+
+def check(root: Path, site: Path) -> None:
+    config = load_config(root)
+    scanner = PageScanner()
+    scanner.feed((site / "index.html").read_text(encoding="utf-8"))
+    problems = scanner.problems
+    if "default-src 'none'" not in scanner.policy or "unsafe-" in scanner.policy:
+        problems.append("Content-Security-Policy is missing or permissive")
+    problems += [
+        f"index.html references a file that is not published: {ref}"
+        for ref in scanner.local_refs
+        if ref != "/" and not (site / ref.lstrip("/")).is_file()
+    ]
+    problems += check_data(site / config["data"]["path"], config["data"])
+    if problems:
+        raise PipelineError("\n".join(problems))
+
+
+# --- browser smoke test --------------------------------------------------
+
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+@contextlib.contextmanager
+def serve(directory: Path):
+    handler = functools.partial(QuietHandler, directory=str(directory))
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        yield f"http://127.0.0.1:{server.server_address[1]}/"
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def smoke(root: Path, site: Path) -> None:
+    """Load the built page in headless Chrome and require that it rendered."""
+    patterns = load_config(root)["smoke"]
+    chrome = next((found for name in CHROME if (found := shutil.which(name))), None)
+    if not chrome:
+        raise PipelineError("no Chrome or Chromium found for the smoke test")
+    with serve(site) as url, tempfile.TemporaryDirectory() as profile:
+        result = subprocess.run(
+            [chrome, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={profile}",
+             "--enable-logging=stderr", "--virtual-time-budget=5000", "--dump-dom", url],
+            capture_output=True, text=True, timeout=90,
+        )
+    problems = [f"page did not render: /{p}/ not found" for p in patterns if not re.search(p, result.stdout)]
+    problems += [
+        line.strip() for line in result.stderr.splitlines()
+        if "CONSOLE" in line and re.search(r"Uncaught|Content Security Policy|Refused to", line)
+    ]
+    if problems:
+        raise PipelineError("\n".join(problems))
+
+
+# --- production verification ---------------------------------------------
+
+def fetch(url: str) -> bytes:
+    request = urllib.request.Request(url, headers={"User-Agent": "site-pipeline", "Cache-Control": "no-cache"})
+    with urllib.request.urlopen(request, timeout=20) as response:
+        return response.read()
+
+
+def verify(base: str, commit: str, timeout: float = 600, wait: float = 15) -> None:
+    """Wait until production serves this commit, byte for byte."""
+    base = base.rstrip("/")
+    deadline = time.monotonic() + timeout
+    attempt = 0
+    while True:
+        attempt += 1
+        bust = f"?v={commit[:12]}-{attempt}"
+        try:
+            manifest = json.loads(fetch(f"{base}/version.json{bust}"))
+            if manifest["commit"] != commit:
+                raise PipelineError(f"production serves {manifest['commit'][:7]}, expected {commit[:7]}")
+            for name, digest in manifest["files"].items():
+                # GitHub Pages consumes CNAME and does not serve it.
+                if name == "CNAME":
+                    continue
+                if hashlib.sha256(fetch(f"{base}/{name}{bust}")).hexdigest() != digest:
+                    raise PipelineError(f"{name} differs from the build")
+            return
+        except (OSError, ValueError, KeyError, PipelineError) as error:
+            if time.monotonic() >= deadline:
+                raise PipelineError(f"verification failed: {error}") from error
+            time.sleep(wait)
+
+
+# --- versions and rollback -----------------------------------------------
+
+def versions(root: Path) -> list[str]:
+    tags = [tag for tag in git(root, "tag", "--list", "v*").splitlines() if TAG.match(tag)]
+    return sorted(tags, key=lambda tag: [int(n) for n in tag[1:].split(".")], reverse=True)
+
+
+def next_version(root: Path, today: datetime.date | None = None) -> str:
+    """Tag for HEAD, or an empty string when only data changed since the last one."""
+    existing = versions(root)
+    if existing:
+        changed = git(root, "diff", "--name-only", existing[0], "HEAD", "--", ".", ":(exclude)data")
+        if not changed:
+            return ""
+    today = today or datetime.datetime.now(datetime.timezone.utc).date()
+    prefix = f"v{today:%Y.%m.%d}."
+    last = max((int(tag.removeprefix(prefix)) for tag in existing if tag.startswith(prefix)), default=0)
+    return f"{prefix}{last + 1}"
+
+
+def rollback(root: Path, tag: str) -> None:
+    """Stage the site files of a released version. Data and pipeline stay current."""
+    if not TAG.match(tag):
+        raise PipelineError(f"not a version: {tag!r} (expected vYYYY.MM.DD.N)")
+    if git(root, "status", "--porcelain"):
+        raise PipelineError("working tree is not clean")
+    ref = f"refs/tags/{tag}"
+    git(root, "rev-parse", "--verify", f"{ref}^{{commit}}")
+    current = load_config(root)
+    target_text = git(root, "show", f"{ref}:{CONFIG}")
+    target = parse_config(target_text)
+    wanted = [*target["publish"], *target["restore_also"]]
+    # Fail before touching anything if the version is incomplete.
+    for path in wanted:
+        git(root, "cat-file", "-e", f"{ref}:{path}")
+    stale = sorted({*current["publish"], *current["restore_also"], *wanted})
+    git(root, "rm", "-r", "-q", "--ignore-unmatch", "--", *stale)
+    git(root, "checkout", ref, "--", *wanted, CONFIG)
+    if not git(root, "diff", "--cached", "--name-only"):
+        raise PipelineError(f"the site already matches {tag}")
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    commands = parser.add_subparsers(dest="command", required=True)
+    for name in ("build", "check", "smoke"):
+        commands.add_parser(name).add_argument("out", nargs="?", default="_site")
+    commands.add_parser("check-data")
+    live = commands.add_parser("verify")
+    live.add_argument("commit")
+    live.add_argument("--url")
+    commands.add_parser("next-version")
+    commands.add_parser("versions")
+    commands.add_parser("rollback").add_argument("tag")
+    args = parser.parse_args(argv)
+
+    try:
+        if args.command == "build":
+            build(ROOT, Path(args.out).resolve())
+        elif args.command == "check":
+            check(ROOT, Path(args.out).resolve())
+        elif args.command == "smoke":
+            smoke(ROOT, Path(args.out).resolve())
+        elif args.command == "check-data":
+            rules = load_config(ROOT)["data"]
+            if problems := check_data(ROOT / rules["path"], rules):
+                raise PipelineError("\n".join(problems))
+        elif args.command == "verify":
+            verify(args.url or load_config(ROOT)["url"], args.commit)
+        elif args.command == "next-version":
+            print(next_version(ROOT))
+        elif args.command == "versions":
+            print("\n".join(versions(ROOT)))
+        else:
+            rollback(ROOT, args.tag)
+    except (PipelineError, subprocess.TimeoutExpired) as error:
+        print(f"error: {error}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,27 @@
+{
+  "url": "https://zanarelli.tech",
+  "feed": "scripts/update_feed.py",
+  "publish": [
+    "index.html",
+    "styles.css",
+    "scripts/app.js",
+    "assets",
+    ".well-known",
+    "robots.txt",
+    "sitemap.xml"
+  ],
+  "restore_also": [
+    "tests/test_accessibility.py",
+    "tests/test_csp.py",
+    "tests/test_html.py"
+  ],
+  "data": {
+    "path": "data/news.json",
+    "min_items": 5,
+    "item_keys": ["title", "url", "source", "category", "published_iso"]
+  },
+  "smoke": [
+    "class=\"item\"",
+    "id=\"wireCount\"[^>]*>\\d+ publica"
+  ]
+}
