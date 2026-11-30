@@ -164,6 +164,39 @@ class VerifyTests(SiteRepository):
                 pipeline.verify(url, manifest["commit"], timeout=0, wait=0)
 
 
+class SecurityTests(unittest.TestCase):
+    def sarif(self, *results):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        rules = [
+            {"id": "high", "properties": {"security-severity": "8.1"}},
+            {"id": "low", "properties": {"security-severity": "2.0"}},
+            {"id": "broken", "defaultConfiguration": {"level": "error"}},
+        ]
+        report = {"runs": [{"tool": {"driver": {}, "extensions": [{"rules": rules}]}, "results": list(results)}]}
+        (Path(directory.name) / "scan.sarif").write_text(json.dumps(report))
+        return Path(directory.name)
+
+    def test_gate_reports_medium_or_higher_and_errors_only(self):
+        reports = self.sarif(
+            {"ruleId": "high"}, {"ruleId": "low"}, {"ruleId": "broken"},
+            {"ruleId": "high", "suppressions": [{"kind": "inSource"}]},
+        )
+        findings = pipeline.sarif_findings(reports)
+        self.assertEqual([finding.split()[0] for finding in findings], ["high", "broken"])
+
+    def test_gate_fails_when_no_scan_ran(self):
+        with tempfile.TemporaryDirectory() as directory, self.assertRaises(pipeline.PipelineError):
+            pipeline.sarif_findings(Path(directory))
+
+    def test_security_txt_must_have_a_contact_and_not_be_expiring(self):
+        now = datetime.datetime(2026, 1, 1, tzinfo=datetime.timezone.utc)
+        good = "Contact: mailto:a@example.invalid\nExpires: 2027-01-01T00:00:00Z\n"
+        self.assertEqual(pipeline.security_txt_problems(good, now), [])
+        self.assertEqual(len(pipeline.security_txt_problems("Expires: 2026-01-10T00:00:00Z\n", now)), 2)
+        self.assertEqual(len(pipeline.security_txt_problems("Contact: x\nExpires: soon\n", now)), 1)
+
+
 class RepositoryTests(unittest.TestCase):
     """The real site must always be buildable by its own manifest."""
 
@@ -181,6 +214,10 @@ class RepositoryTests(unittest.TestCase):
                 if command and command[0] not in "|>\"'":
                     with self.subTest(workflow=workflow.name, command=command):
                         self.assertNotIn(": ", command)
+
+    def test_scanner_image_is_pinned_by_version_and_digest(self):
+        script = (ROOT / "deploy" / "zap.sh").read_text(encoding="utf-8")
+        self.assertRegex(script, r"zaproxy:\d+\.\d+\.\d+@sha256:[0-9a-f]{64}")
 
     def test_actions_are_pinned_to_commit_hashes(self):
         for workflow in (ROOT / ".github" / "workflows").glob("*.yml"):

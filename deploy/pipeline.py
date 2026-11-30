@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build, check, verify, version and roll back this static site.
+"""Build, check, verify, audit, version and roll back this static site.
 
 Standard library only. The site is described by deploy/site.json; this file is
 the same in zanarelli.dev and zanarelli.tech.
@@ -15,11 +15,14 @@ import http.server
 import json
 import re
 import shutil
+import socket
+import ssl
 import subprocess
 import sys
 import tempfile
 import threading
 import time
+import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path, PurePosixPath
@@ -240,6 +243,81 @@ def verify(base: str, commit: str, timeout: float = 600, wait: float = 15) -> No
             time.sleep(wait)
 
 
+# --- security ------------------------------------------------------------
+
+def sarif_findings(directory: Path) -> list[str]:
+    """Security results of medium severity or higher, plus anything reported as an error."""
+    reports = sorted(directory.glob("*.sarif"))
+    if not reports:
+        raise PipelineError(f"no SARIF report in {directory}: the scan did not run")
+    findings = []
+    for report in reports:
+        for run in json.loads(report.read_text(encoding="utf-8"))["runs"]:
+            tool = run.get("tool", {})
+            components = [tool.get("driver", {}), *tool.get("extensions", [])]
+            rules = {rule["id"]: rule for part in components for rule in part.get("rules", [])}
+            for result in run.get("results", []):
+                if result.get("suppressions"):
+                    continue
+                name = result.get("ruleId") or result.get("rule", {}).get("id", "unknown")
+                rule = rules.get(name, {})
+                level = result.get("level") or rule.get("defaultConfiguration", {}).get("level", "warning")
+                severity = float(rule.get("properties", {}).get("security-severity", 0))
+                if level != "error" and severity < 4.0:
+                    continue
+                location = (result.get("locations") or [{}])[0].get("physicalLocation", {})
+                path = location.get("artifactLocation", {}).get("uri", "?")
+                line = location.get("region", {}).get("startLine", "?")
+                findings.append(f"{name} ({severity or level}) {path}:{line}")
+    return findings
+
+
+def security_txt_problems(text: str, now: datetime.datetime, margin_days: int = 30) -> list[str]:
+    fields = dict(
+        (key.strip().lower(), value.strip())
+        for key, _, value in (line.partition(":") for line in text.splitlines())
+        if value
+    )
+    problems = [] if fields.get("contact") else ["security.txt has no Contact"]
+    try:
+        expires = datetime.datetime.fromisoformat(fields["expires"].replace("Z", "+00:00"))
+        if expires - now < datetime.timedelta(days=margin_days):
+            problems.append(f"security.txt expires within {margin_days} days")
+    except (KeyError, ValueError, TypeError):
+        problems.append("security.txt has no valid Expires")
+    return problems
+
+
+def certificate_days_left(host: str) -> float:
+    context = ssl.create_default_context()
+    context.minimum_version = ssl.TLSVersion.TLSv1_2
+    with socket.create_connection((host, 443), timeout=20) as raw:
+        with context.wrap_socket(raw, server_hostname=host) as tls:
+            expires = ssl.cert_time_to_seconds(tls.getpeercert()["notAfter"])
+    return (expires - time.time()) / 86400
+
+
+def audit(url: str) -> None:
+    """Checks that only make sense against production."""
+    host = urllib.parse.urlsplit(url).hostname
+    problems = []
+    request = urllib.request.Request(f"http://{host}/", headers={"User-Agent": "site-pipeline"})
+    with urllib.request.urlopen(request, timeout=20) as response:
+        if not response.geturl().startswith("https://"):
+            problems.append("plain HTTP is not redirected to HTTPS")
+    if (days := certificate_days_left(host)) < 14:
+        problems.append(f"certificate expires in {days:.0f} days")
+    scanner = PageScanner()
+    scanner.feed(fetch(f"https://{host}/").decode("utf-8"))
+    problems += scanner.problems
+    if "default-src 'none'" not in scanner.policy or "unsafe-" in scanner.policy:
+        problems.append("Content-Security-Policy is missing or permissive")
+    text = fetch(f"https://{host}/.well-known/security.txt").decode("utf-8")
+    problems += security_txt_problems(text, datetime.datetime.now(datetime.timezone.utc))
+    if problems:
+        raise PipelineError("\n".join(problems))
+
+
 # --- versions and rollback -----------------------------------------------
 
 def versions(root: Path) -> list[str]:
@@ -291,6 +369,8 @@ def main(argv: list[str] | None = None) -> int:
     live = commands.add_parser("verify")
     live.add_argument("commit")
     live.add_argument("--url")
+    commands.add_parser("audit").add_argument("--url")
+    commands.add_parser("sarif-gate").add_argument("directory")
     commands.add_parser("next-version")
     commands.add_parser("versions")
     commands.add_parser("rollback").add_argument("tag")
@@ -309,13 +389,18 @@ def main(argv: list[str] | None = None) -> int:
                 raise PipelineError("\n".join(problems))
         elif args.command == "verify":
             verify(args.url or load_config(ROOT)["url"], args.commit)
+        elif args.command == "audit":
+            audit(args.url or load_config(ROOT)["url"])
+        elif args.command == "sarif-gate":
+            if findings := sarif_findings(Path(args.directory)):
+                raise PipelineError("\n".join(findings))
         elif args.command == "next-version":
             print(next_version(ROOT))
         elif args.command == "versions":
             print("\n".join(versions(ROOT)))
         else:
             rollback(ROOT, args.tag)
-    except (PipelineError, subprocess.TimeoutExpired) as error:
+    except (PipelineError, OSError, subprocess.TimeoutExpired) as error:
         print(f"error: {error}", file=sys.stderr)
         return 1
     return 0

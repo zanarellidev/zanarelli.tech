@@ -62,7 +62,11 @@ jobs:
   deploy:
     needs: revert
     permissions:
+      actions: read
       contents: write
       pages: write
       id-token: write
+      security-events: write
     uses: ./.github/workflows/deploy.yml
+    with:
+      report_only: true

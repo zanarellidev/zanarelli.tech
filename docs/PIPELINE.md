@@ -8,14 +8,16 @@ Este arquivo, `deploy/pipeline.py` e os workflows são iguais em `zanarelli.dev`
 
 | Workflow | Quando roda | O que faz |
 |---|---|---|
+| `security.yml` | pull request; chamado pelo deploy | CodeQL, revisão de dependências (PR), OWASP ZAP no build |
+| `monitor.yml` | semanal (segunda, 06:30 UTC); manual | audita e varre a produção |
 | `ci.yml` | pull request; chamado pelo deploy | testes, sintaxe JavaScript, build, checagens estáticas, carga em Chrome headless |
-| `deploy.yml` | push em `main`; manual | CI, build, publicação no GitHub Pages, verificação do que está no ar, versão |
+| `deploy.yml` | push em `main`; manual | CI, segurança, build, publicação no GitHub Pages, verificação do que está no ar, versão |
 | `feed.yml` | diário (18:10 UTC); manual | coleta, valida e commita os dados; depois chama o deploy |
 | `rollback.yml` | manual | restaura uma versão com um novo commit, testa e chama o deploy |
 
 ## Garantias
 
-- Nada é publicado se o CI falhar.
+- Nada é publicado se o CI ou a segurança falharem. Exceção: no rollback a segurança só reporta.
 - Feed vazio ou inválido não é commitado.
 - Um deploy atrasado não sobrescreve um mais novo.
 - Depois de publicar, cada arquivo no ar é comparado por SHA-256 com o build.
@@ -59,6 +61,22 @@ python deploy/pipeline.py build
 python deploy/pipeline.py check
 python deploy/pipeline.py smoke
 ```
+
+## Segurança
+
+| Controle | Onde | Bloqueia |
+|---|---|---|
+| SAST: CodeQL `security-extended` em JavaScript, Python e Actions | `security.yml` | achado de severidade média ou maior, ou nível `error` |
+| Dependências | `security.yml` em PR; alertas do Dependabot | vulnerabilidade moderada ou maior |
+| DAST: OWASP ZAP baseline (passivo) no build | `security.yml` | qualquer alerta não aceito em `deploy/zap-rules.tsv` |
+| Produção: HTTPS, certificado, CSP, `security.txt`, ZAP | `monitor.yml` | falha o workflow e notifica |
+| CSP restrita com Trusted Types | `index.html` | no navegador |
+| Segredos | secret scanning com push protection do GitHub | push |
+| Cadeia de suprimentos | actions por SHA, dependências por hash, imagem do ZAP por versão e digest | CI |
+
+Falso positivo do CodeQL: corrija o código ou suprima com justificativa; descartar o alerta na interface não libera o deploy. Alerta aceito do ZAP: acrescente a linha com o motivo. A imagem do ZAP é atualizada à mão em `deploy/zap.sh`.
+
+Fora do alcance do GitHub Pages, que não permite definir cabeçalhos HTTP: `frame-ancestors` (clickjacking), `X-Content-Type-Options` e `Permissions-Policy`. `Strict-Transport-Security` não é enviado; o TLD `.dev` já é HTTPS obrigatório nos navegadores, o `.tech` não. Resolver exige um proxy ou CDN na frente do site. Registros CAA e DNSSEC dependem do provedor de DNS.
 
 ## Dependências
 

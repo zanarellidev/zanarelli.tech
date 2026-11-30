@@ -1,5 +1,5 @@
 # Reconciles production with the tip of main:
-# test, build, publish, verify what is served, then tag the version.
+# test, scan, build, publish, verify what is served, then tag the version.
 name: Deploy
 
 on:
@@ -8,6 +8,11 @@ on:
       - main
   workflow_dispatch:
   workflow_call:
+    inputs:
+      report_only:
+        description: Do not block on security findings (used by rollback)
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -36,8 +41,19 @@ jobs:
     with:
       ref: ${{ needs.resolve.outputs.sha }}
 
+  security:
+    needs: resolve
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+    uses: ./.github/workflows/security.yml
+    with:
+      ref: ${{ needs.resolve.outputs.sha }}
+      report_only: ${{ inputs.report_only == true }}
+
   publish:
-    needs: [resolve, ci]
+    needs: [resolve, ci, security]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency:
