@@ -53,12 +53,16 @@ Requer Python 3.13, Node.js e Chrome ou Chromium.
 
 ```sh
 python3 -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt
+pip install --require-hashes --only-binary :all: -r requirements.txt
 python -m unittest discover -s tests -v
 python deploy/pipeline.py build
 python deploy/pipeline.py check
 python deploy/pipeline.py smoke
 ```
+
+## Dependências
+
+`requirements.txt` fixa versões e hashes, e o CI instala somente wheels. Para atualizar, aceite o pull request do Dependabot ou troque versão e `sha256` juntos, incluindo dependências transitivas.
 
 ## Proteção do repositório
 

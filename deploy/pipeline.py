@@ -168,7 +168,7 @@ def check(root: Path, site: Path) -> None:
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):
-        pass
+        """Silence the per-request log."""
 
 
 @contextlib.contextmanager
@@ -213,24 +213,26 @@ def fetch(url: str) -> bytes:
         return response.read()
 
 
+def compare(base: str, commit: str, bust: str) -> None:
+    """Fail unless production serves the build of this commit, byte for byte."""
+    manifest = json.loads(fetch(f"{base}/version.json{bust}"))
+    if manifest["commit"] != commit:
+        raise PipelineError(f"production serves {manifest['commit'][:7]}, expected {commit[:7]}")
+    for name, digest in manifest["files"].items():
+        # GitHub Pages consumes CNAME and does not serve it.
+        if name != "CNAME" and hashlib.sha256(fetch(f"{base}/{name}{bust}")).hexdigest() != digest:
+            raise PipelineError(f"{name} differs from the build")
+
+
 def verify(base: str, commit: str, timeout: float = 600, wait: float = 15) -> None:
-    """Wait until production serves this commit, byte for byte."""
+    """Retry the comparison while the CDN catches up."""
     base = base.rstrip("/")
     deadline = time.monotonic() + timeout
     attempt = 0
     while True:
         attempt += 1
-        bust = f"?v={commit[:12]}-{attempt}"
         try:
-            manifest = json.loads(fetch(f"{base}/version.json{bust}"))
-            if manifest["commit"] != commit:
-                raise PipelineError(f"production serves {manifest['commit'][:7]}, expected {commit[:7]}")
-            for name, digest in manifest["files"].items():
-                # GitHub Pages consumes CNAME and does not serve it.
-                if name == "CNAME":
-                    continue
-                if hashlib.sha256(fetch(f"{base}/{name}{bust}")).hexdigest() != digest:
-                    raise PipelineError(f"{name} differs from the build")
+            compare(base, commit, f"?v={commit[:12]}-{attempt}")
             return
         except (OSError, ValueError, KeyError, PipelineError) as error:
             if time.monotonic() >= deadline:
