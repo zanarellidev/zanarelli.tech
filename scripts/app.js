@@ -20,6 +20,8 @@ const PAGE = 20;
 const SAVED_KEY = 'zt_saved';
 const SAVED_MAX = 200;
 const HIGHLIGHT_TTL_MS = 48 * 60 * 60 * 1000;
+const HIGHLIGHT_COUNT = 5;
+const AUTO_SUMMARY_MIN = 60;
 
 let DATA = { items: [], highlights: [] };
 let loaded = false;
@@ -143,9 +145,29 @@ function renderItem(item, when) {
   return article;
 }
 
-function renderHighlights() {
+// Without current curation, promote the newest summarized stories: one per
+// source, technical sections before market news, German sources left out.
+function autoHighlights(items) {
+  const technical = (item) => Number(inSection(item, 'software') || inSection(item, 'cloud'));
+  const candidates = items
+    .filter(item => cleanSummary(item).length >= AUTO_SUMMARY_MIN && !String(item.region).includes('(DE)'))
+    .sort((a, b) => technical(b) - technical(a) || (publishedAt(b) - publishedAt(a)) || 0);
+  const bySource = new Map();
+  for (const item of candidates) {
+    if (!bySource.has(item.source)) bySource.set(item.source, item);
+  }
+  return [...bySource.values()].map(item =>
+    ({ source: item.source, url: item.url, headline: item.title, summary: cleanSummary(item) }));
+}
+
+// What the front page features; nothing while a filter or list view is active.
+function featured() {
+  if (filtered()) return [];
   const current = (DATA.highlights || []).filter(highlight => isCurrentHighlight(highlight));
-  const list = filtered() ? [] : current.slice(0, 5);
+  return (current.length ? current : autoHighlights(DATA.items || [])).slice(0, HIGHLIGHT_COUNT);
+}
+
+function renderHighlights(list) {
   $('highlights').hidden = !list.length;
   if (!list.length) return;
   const [lead, ...rest] = list;
@@ -163,16 +185,19 @@ function renderHighlights() {
       el('h3', {}, link(h.url, h.headline))))));
 }
 
-// Front page: the newest items of each section, side by side.
-function renderBoard(list) {
+// Front page: the newest items of each section, side by side, skipping the
+// ones already featured above.
+function renderBoard(list, featuredUrls) {
   return el('div', { className: 'board' }, ...COLUMNS.map(([section, label]) => {
     const items = list.filter(item => inSection(item, section));
+    const others = items.filter(item => !featuredUrls.has(item.url));
+    const shown = others.slice(0, COLUMN_SIZE);
     const more = el('button', { type: 'button', className: 'column-more', textContent: `Ver as ${items.length} de ${label}` });
     more.dataset.section = section;
     return el('section', { className: 'column' },
       el('h2', { textContent: label }),
-      ...items.slice(0, COLUMN_SIZE).map(item => renderItem(item, age)),
-      ...(items.length > COLUMN_SIZE ? [more] : []));
+      ...shown.map(item => renderItem(item, age)),
+      ...(others.length > shown.length || !shown.length && items.length ? [more] : []));
   }));
 }
 
@@ -187,11 +212,11 @@ function renderDays(list) {
     el('section', { className: 'day' }, el('h2', { textContent: day }), ...items.map(item => renderItem(item, clock))));
 }
 
-function renderFeed() {
+function renderFeed(featuredUrls) {
   const pool = state.section === 'saved' ? saved : DATA.items || [];
   const list = pool.filter(matches).sort((a, b) => (publishedAt(b) - publishedAt(a)) || 0);
   const front = !filtered() && list.length > 0;
-  $('feed').replaceChildren(...(front ? [renderBoard(list)] : renderDays(list.slice(0, limit))));
+  $('feed').replaceChildren(...(front ? [renderBoard(list, featuredUrls)] : renderDays(list.slice(0, limit))));
 
   const count = `${list.length} ${list.length === 1 ? 'publicação' : 'publicações'}`;
   $('wireCount').textContent = count;
@@ -225,8 +250,9 @@ function render() {
   renderControls();
   // Saved items work without the feed.
   if (!loaded && state.section !== 'saved') return;
-  renderHighlights();
-  renderFeed();
+  const highlights = featured();
+  renderHighlights(highlights);
+  renderFeed(new Set(highlights.map(h => h.url)));
 }
 
 function update(changes) {

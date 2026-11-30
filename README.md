@@ -2,7 +2,7 @@
 
 Portal de tecnologia com curadoria diária verificada dos principais portais dos EUA e da Europa (`https://zanarelli.tech`), publicado via GitHub Pages com atualização automática via GitHub Actions.
 
-Destaques editoriais permanecem válidos por até 48 horas a partir de `highlighted_at` (ISO 8601 com fuso). Datas ausentes, inválidas ou futuras não são exibidas, e destaques vencidos são removidos do JSON na próxima atualização do feed.
+Destaques editoriais permanecem válidos por até 48 horas a partir de `highlighted_at` (ISO 8601 com fuso). Datas ausentes, inválidas ou futuras não são exibidas, e destaques vencidos são removidos do JSON na próxima atualização do feed. Sem destaque vigente, a capa promove as publicações mais recentes com resumo: uma por fonte, software e cloud antes de mercado, fontes em alemão de fora.
 
 Para validar localmente, use Python 3.13 em um ambiente virtual e instale as dependências versionadas:
 
