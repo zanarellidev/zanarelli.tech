@@ -1,208 +1,76 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="zanarelli.tech | Radar editorial de tecnologia, engenharia de software, infraestrutura e cibersegurança a partir de fontes primárias dos EUA e Europa.">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="zanarelli.tech | Tecnologia, Engenharia e Infraestrutura">
-    <meta property="og:description" content="Edição diária com curadoria direta de fontes técnicas e jornalismo de tecnologia dos EUA e Europa.">
-    <meta property="og:url" content="https://zanarelli.tech/">
-    <meta name="color-scheme" content="light dark">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none';">
-    <link rel="canonical" href="https://zanarelli.tech/">
-    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-    <title>zanarelli.tech | Tecnologia, Engenharia e Infraestrutura</title>
-    <script src="/assets/theme.js"></script>
-    <link rel="stylesheet" href="/styles.css">
-  </head>
-  <body>
-    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-    <div class="utility">
-      <div class="wrap utility-inner">
-        <div class="utility-left">
-          <span id="editionDate"><span class="live-dot"></span>Edição diária</span>
-          <span id="statusLine" role="status" aria-live="polite">Sincronizando fontes...</span>
-        </div>
-        <div class="utility-right">
-          <a href="https://zanarelli.dev">zanarelli.dev</a>
-          <a href="https://zanarellidev.github.io">Perfil</a>
-          <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema" aria-pressed="false">Tema: Claro</button>
-        </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>zanarelli.tech | Tecnologia, Engenharia e Infraestrutura</title>
+  <meta name="description" content="zanarelli.tech | Radar editorial de tecnologia, engenharia de software, infraestrutura e cibersegurança a partir de fontes primárias dos EUA e Europa.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="zanarelli.tech | Tecnologia, Engenharia e Infraestrutura">
+  <meta property="og:description" content="Edição diária com curadoria direta de fontes técnicas e jornalismo de tecnologia dos EUA e Europa.">
+  <meta property="og:url" content="https://zanarelli.tech/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none';">
+  <link rel="canonical" href="https://zanarelli.tech/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/assets/theme.js"></script>
+  <script src="/scripts/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="wordmark" href="/">zanarelli<span>.tech</span></a>
+      <input id="searchInput" type="search" placeholder="Buscar" aria-label="Buscar notícias (atalho: /)">
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema" aria-pressed="false"></button>
+    </div>
+  </header>
+
+  <nav class="filters" aria-label="Filtros">
+    <div class="wrap">
+      <div class="tabs" id="sectionTabs">
+        <button type="button" data-section="">Tudo</button>
+        <button type="button" data-section="tech">Mercado</button>
+        <button type="button" data-section="software">Software e IA</button>
+        <button type="button" data-section="cloud">Cloud e infra</button>
+        <button type="button" data-section="saved">Salvos <span id="savedCount"></span></button>
+      </div>
+      <div class="selects">
+        <select id="regionSelect" aria-label="Região">
+          <option value="">Todas as regiões</option>
+          <option value="eua">EUA</option>
+          <option value="europa">Europa</option>
+          <option value="global">Global</option>
+        </select>
+        <select id="sourceSelect" aria-label="Fonte">
+          <option value="">Todas as fontes</option>
+        </select>
       </div>
     </div>
+  </nav>
 
-    <header class="masthead">
-      <div class="wrap masthead-grid">
-        <div>
-          <h1 class="wordmark"><a href="/">zanarelli<span>.</span>tech</a></h1>
-          <p class="masthead-sub">Tecnologia, engenharia de software, infraestrutura e mercado. Cobertura primária dos EUA e Europa.</p>
-        </div>
-        <div class="edition-box">
-          <strong>Radar Editorial</strong>
-          <span id="editionStamp">Atualização contínua</span>
-        </div>
-      </div>
-    </header>
+  <main class="wrap" id="conteudo">
+    <noscript><p class="empty">Este site precisa de JavaScript para exibir as notícias.</p></noscript>
 
-    <nav class="nav-bar" aria-label="Seções">
-      <div class="wrap nav-inner">
-        <div class="sections" id="sectionTabs" role="group" aria-label="Filtrar por seção">
-          <button class="sec-btn active" data-filter="all" type="button" aria-pressed="true">Primeira Página</button>
-          <button class="sec-btn" data-filter="tech" type="button" aria-pressed="false">Mercado &amp; Big Tech</button>
-          <button class="sec-btn" data-filter="software" type="button" aria-pressed="false">Software &amp; IA</button>
-          <button class="sec-btn" data-filter="cloud" type="button" aria-pressed="false">Cloud &amp; Infra</button>
-          <button class="sec-btn" data-filter="eua" type="button" aria-pressed="false">EUA</button>
-          <button class="sec-btn" data-filter="europa" type="button" aria-pressed="false">Europa</button>
-        </div>
-        <div class="search-wrap">
-          <input id="searchInput" class="search-input" type="search" placeholder="Filtrar títulos, empresas ou fontes" aria-label="Buscar notícias">
-          <span class="search-hint" id="searchHint">/</span>
-          <button class="search-clear is-hidden" id="searchClear" type="button" aria-label="Limpar busca">&times;</button>
-        </div>
-      </div>
-    </nav>
+    <section class="highlights" id="highlights" aria-label="Destaques" hidden></section>
 
-    <main class="wrap" id="conteudo">
-      <section class="front-page" id="frontPage" aria-label="Destaques da Edição">
-        <div class="front-grid" id="frontGrid">
-          <div class="front-skeleton" aria-hidden="true">
-            <div class="front-skeleton-primary">
-              <span class="skeleton-line skeleton-kicker"></span>
-              <div class="skeleton-lines skeleton-headline">
-                <span></span><span></span><span></span>
-              </div>
-              <div class="skeleton-lines skeleton-deck">
-                <span></span><span></span><span></span>
-              </div>
-              <div class="skeleton-lines skeleton-impact">
-                <span></span><span></span>
-              </div>
-              <div class="front-skeleton-sub-stories">
-                <div>
-                  <span class="skeleton-line skeleton-kicker"></span>
-                  <div class="skeleton-lines skeleton-sub-headline"><span></span><span></span></div>
-                  <div class="skeleton-lines skeleton-sub-deck"><span></span><span></span></div>
-                </div>
-                <div>
-                  <span class="skeleton-line skeleton-kicker"></span>
-                  <div class="skeleton-lines skeleton-sub-headline"><span></span><span></span></div>
-                  <div class="skeleton-lines skeleton-sub-deck"><span></span><span></span></div>
-                </div>
-              </div>
-            </div>
-            <div class="v-rule" aria-hidden="true"></div>
-            <div class="front-skeleton-brief">
-              <div class="skeleton-line skeleton-brief-heading"></div>
-              <ol>
-                <li>
-                  <span class="skeleton-line skeleton-brief-number"></span>
-                  <div>
-                    <span class="skeleton-line skeleton-kicker"></span>
-                    <div class="skeleton-lines skeleton-brief-title"><span></span><span></span><span></span></div>
-                    <div class="skeleton-lines skeleton-brief-deck"><span></span><span></span><span></span></div>
-                    <div class="skeleton-lines skeleton-brief-impact"><span></span><span></span></div>
-                  </div>
-                </li>
-                <li>
-                  <span class="skeleton-line skeleton-brief-number"></span>
-                  <div>
-                    <span class="skeleton-line skeleton-kicker"></span>
-                    <div class="skeleton-lines skeleton-brief-title"><span></span><span></span><span></span></div>
-                    <div class="skeleton-lines skeleton-brief-deck"><span></span><span></span><span></span></div>
-                    <div class="skeleton-lines skeleton-brief-impact"><span></span><span></span></div>
-                  </div>
-                </li>
-                <li>
-                  <span class="skeleton-line skeleton-brief-number"></span>
-                  <div>
-                    <span class="skeleton-line skeleton-kicker"></span>
-                    <div class="skeleton-lines skeleton-brief-title"><span></span><span></span><span></span></div>
-                    <div class="skeleton-lines skeleton-brief-deck"><span></span><span></span><span></span></div>
-                    <div class="skeleton-lines skeleton-brief-impact"><span></span><span></span></div>
-                  </div>
-                </li>
-              </ol>
-            </div>
-          </div>
-        </div>
-      </section>
+    <div class="summary">
+      <p id="wireCount" aria-live="polite" aria-atomic="true"></p>
+      <button type="button" id="clearBtn" hidden>Limpar filtros</button>
+    </div>
+    <div id="feed"></div>
+    <button class="more" id="moreBtn" type="button" hidden>Mostrar mais</button>
+  </main>
 
-      <div class="main-grid">
-        <section aria-label="Radar completo das fontes">
-          <div class="wire-bar">
-            <div class="wire-title-group">
-              <h2 id="wireHeading">Radar das Fontes</h2>
-              <span class="wire-count" id="wireCount" aria-live="polite" aria-atomic="true">0 publicações</span>
-            </div>
-            <div class="wire-controls" id="viewModes">
-              <button class="mode-btn active" data-mode="chrono" type="button" aria-pressed="true">Cronológico</button>
-              <button class="mode-btn" data-mode="region" type="button" aria-pressed="false">Por região</button>
-            </div>
-          </div>
-
-          <div class="active-filter-bar" id="activeFilterBar">
-            <span id="activeFilterText"></span>
-            <button class="clear-filter" id="clearFiltersBtn" type="button">Limpar filtro</button>
-          </div>
-
-          <div id="wireContainer"></div>
-          <div class="more-wrap is-hidden" id="moreWrap">
-            <button class="btn-more" id="moreBtn" type="button"></button>
-          </div>
-        </section>
-
-                <aside aria-label="Painel editorial">
-          <div class="rail-block">
-            <h2 class="rail-head">Cobertura por Região</h2>
-            <ul class="dist-list" id="regionDist"></ul>
-          </div>
-
-          <div class="rail-block">
-            <h2 class="rail-head">Fontes na Edição</h2>
-            <ul class="sources-list" id="sourcesList"></ul>
-          </div>
-
-          <div class="rail-block">
-            <h2 class="rail-head">Ecossistema</h2>
-            <ul class="dir-list">
-              <li>
-                <a href="https://zanarelli.dev">
-                  <strong>zanarelli.dev</strong>
-                  <span>Utilitários client-side, leituras técnicas e referência rápida.</span>
-                </a>
-              </li>
-              <li>
-                <a href="https://zanarellidev.github.io">
-                  <strong>zanarellidev.github.io</strong>
-                  <span>Perfil profissional e histórico de engenharia.</span>
-                </a>
-              </li>
-              <li>
-                <a href="https://github.com/zanarellidev/zanarelli.tech">
-                  <strong>Código e pipeline RSS</strong>
-                  <span>Coleta automática via GitHub Actions sobre 21 portais primários.</span>
-                </a>
-              </li>
-            </ul>
-          </div>
-        </aside>
-      </div>
-    </main>
-
-    <footer class="site-footer">
-      <div class="wrap footer-inner">
-        <span>zanarelli.tech · Monitoramento direto de fontes técnicas dos EUA e Europa</span>
-        <div class="footer-links">
-          <a href="https://zanarelli.dev">zanarelli.dev</a>
-          <a href="/data/news.json">news.json</a>
-          <a href="/.well-known/security.txt">security.txt</a>
-          <a href="https://github.com/zanarellidev/zanarelli.tech">GitHub</a>
-        </div>
-      </div>
-    </footer>
-
-    <script src="/scripts/app.js" defer></script>
-  </body>
+  <footer>
+    <div class="wrap">
+      <span id="updated" role="status" aria-live="polite">&copy; 2026 Raphael Zanarelli</span>
+      <a href="https://zanarelli.dev">zanarelli.dev</a>
+      <a href="https://zanarellidev.github.io">Perfil</a>
+      <a href="https://github.com/zanarellidev/zanarelli.tech">Código</a>
+    </div>
+  </footer>
+</body>
 </html>

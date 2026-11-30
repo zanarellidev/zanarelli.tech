@@ -1,450 +1,247 @@
+'use strict';
+
 const $ = (id) => document.getElementById(id);
 
-const CAT_LABEL = {
-  tech: 'Mercado & Tech',
-  software: 'Software',
-  research: 'Pesquisa',
-  engineering: 'Engenharia',
-  architecture: 'Arquitetura',
-  cloud: 'Cloud',
-  infra: 'Infraestrutura',
-  systems: 'Sistemas'
-};
+function el(tag, props, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
 
-const FILTER_LABEL = {
-  all: 'Primeira Página',
-  tech: 'Mercado & Big Tech',
-  software: 'Software & IA',
-  cloud: 'Cloud & Infra',
-  eua: 'América do Norte (EUA)',
-  europa: 'Europa'
+const SECTIONS = {
+  tech: ['tech'],
+  software: ['software', 'research', 'architecture', 'engineering'],
+  cloud: ['cloud', 'infra', 'systems']
 };
-
-let DATA = { items: [], highlights: [] };
-let currentFilter = 'all';
-let currentSource = '';
-let viewMode = 'chrono';
-let showAll = false;
-const PAGE_LIMIT = 24;
+const REGIONS = ['eua', 'europa', 'global'];
+const PAGE = 20;
+const SAVED_KEY = 'zt_saved';
+const SAVED_MAX = 200;
 const HIGHLIGHT_TTL_MS = 48 * 60 * 60 * 1000;
 
-function esc(s) {
-  return String(s || '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
+let DATA = { items: [], highlights: [] };
+let loaded = false;
+let limit = PAGE;
+const state = { section: '', region: '', source: '', q: '' };
+const PARAMS = { section: 'secao', region: 'regiao', source: 'fonte', q: 'q' };
 
-function safeUrl(u) {
+function safeUrl(url) {
   try {
-    const parsed = new URL(String(u || ''));
-    return (parsed.protocol === 'https:' || parsed.protocol === 'http:') ? parsed.href : '#';
-  } catch {
-    return '#';
-  }
+    const parsed = new URL(String(url || ''));
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.href : '#';
+  } catch { return '#'; }
 }
+const link = (url, text) =>
+  el('a', { href: safeUrl(url), target: '_blank', rel: 'noopener noreferrer', textContent: text });
 
-function cleanSummary(raw, title) {
-  const s = (raw || '').trim();
-  if (!s) return '';
-  const low = s.toLowerCase();
-  if (low === 'comments' || low === 'comment' || low === 'read more' || low === (title || '').trim().toLowerCase()) {
-    return '';
-  }
-  return s;
+// published_ts when present, else "YYYY-MM-DD HH:MM UTC".
+function publishedAt(item) {
+  if (Number.isFinite(item.published_ts)) return new Date(item.published_ts * 1000);
+  return new Date(String(item.published_iso || '').replace(' UTC', 'Z').replace(' ', 'T'));
 }
-
+function cleanSummary(item) {
+  const text = String(item.summary || '').trim();
+  const lower = text.toLowerCase();
+  const empty = ['comments', 'comment', 'read more', String(item.title || '').trim().toLowerCase()];
+  return empty.includes(lower) ? '' : text;
+}
+// Curated highlights expire 48 h after highlighted_at.
 function isCurrentHighlight(highlight, now = Date.now()) {
   if (!highlight || typeof highlight.highlighted_at !== 'string') return false;
   const highlightedAt = Date.parse(highlight.highlighted_at);
   const age = now - highlightedAt;
   return Number.isFinite(highlightedAt) && age >= 0 && age <= HIGHLIGHT_TTL_MS;
 }
-
-function parseUtcTs(item) {
-  if (typeof item.published_ts === 'number' && !Number.isNaN(item.published_ts)) {
-    return item.published_ts * 1000;
-  }
-  const iso = (item.published_iso || '').trim();
-  if (!iso) return 0;
-  const m = iso.match(/^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})/);
-  if (m) {
-    const parsed = Date.parse(`${m[1]}T${m[2]}:00Z`);
-    return Number.isNaN(parsed) ? 0 : parsed;
-  }
-  const parsed = Date.parse(iso);
-  return Number.isNaN(parsed) ? 0 : parsed;
+function dayLabel(date) {
+  if (isNaN(date)) return 'Sem data';
+  const midnight = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  const days = Math.round((midnight(new Date()) - midnight(date)) / 864e5);
+  if (days === 0) return 'Hoje';
+  if (days === 1) return 'Ontem';
+  return date.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
 }
 
-function formatTimeLabel(item) {
-  const ms = parseUtcTs(item);
-  if (!ms) return item.published_iso || '';
-  const d = new Date(ms);
-  const diffMin = Math.round((Date.now() - ms) / 60000);
-  const dateStr = d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', timeZone: 'UTC' }).replace('.', '');
-  const timeStr = d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', timeZone: 'UTC' });
-  if (diffMin >= 0 && diffMin < 60) return `há ${Math.max(1, diffMin)} min · ${timeStr} UTC`;
-  if (diffMin >= 60 && diffMin < 24 * 60) return `há ${Math.floor(diffMin / 60)}h · ${timeStr} UTC`;
-  return `${dateStr} · ${timeStr} UTC`;
+/* Saved items live only in this browser. */
+function loadSaved() {
+  try {
+    const list = JSON.parse(localStorage.getItem(SAVED_KEY) || '[]');
+    return Array.isArray(list) ? list.filter(it => it && typeof it.url === 'string' && typeof it.title === 'string') : [];
+  } catch { return []; }
 }
+let saved = loadSaved();
+const isSaved = (url) => saved.some(it => it.url === url);
 
-function formatEditionDate() {
-  const now = new Date();
-  const txt = now.toLocaleDateString('pt-BR', {
-    weekday: 'long',
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric'
-  });
-  return txt.charAt(0).toUpperCase() + txt.slice(1);
-}
-
-function matchesFilter(item, filter) {
-  const region = (item.region || '').toLowerCase();
-  const cat = (item.category || '').toLowerCase();
-  if (filter === 'all') return true;
-  if (filter === 'eua') return region.includes('eua');
-  if (filter === 'europa') return region.includes('europa');
-  if (filter === 'tech') return cat === 'tech';
-  if (filter === 'software') return ['software', 'research', 'architecture', 'engineering'].includes(cat);
-  if (filter === 'cloud') return ['cloud', 'infra', 'systems'].includes(cat);
-  return true;
-}
-
-function renderFrontPage() {
-  const section = $('frontPage');
-  const query = ($('searchInput').value || '').trim();
-  const list = (DATA.highlights || []).filter(highlight => isCurrentHighlight(highlight));
-  const showFront = currentFilter === 'all' && !currentSource && !query && list.length > 0;
-  section.classList.toggle('is-hidden', !showFront);
-  if (!showFront) return;
-
-  const lead = list[0];
-  const sub = list.slice(1, 3);
-  const brief = list.slice(3);
-
-  const leftHtml = `
-    <div>
-      <article class="lead-story">
-        <div class="kicker">Destaque do Dia · ${esc(lead.source)}</div>
-        <h2><a href="${esc(safeUrl(lead.url))}" target="_blank" rel="noopener noreferrer">${esc(lead.headline)}</a></h2>
-        <p class="lead-deck">${esc(lead.summary)}</p>
-        ${lead.impact ? `<div class="impact-note"><strong>Por que importa:</strong> ${esc(lead.impact)}</div>` : ''}
-      </article>
-      ${sub.length ? `
-        <div class="sub-stories">
-          ${sub.map(h => `
-            <article class="sub-story">
-              <div class="kicker-muted">${esc(h.source)}</div>
-              <h3><a href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer">${esc(h.headline)}</a></h3>
-              <p>${esc(h.summary)}</p>
-              ${h.impact ? `<div class="sub-impact"><strong>Impacto:</strong> ${esc(h.impact)}</div>` : ''}
-            </article>
-          `).join('')}
-        </div>
-      ` : ''}
-    </div>
-  `;
-
-  const rightHtml = `
-    <div>
-      <div class="brief-head">
-        <h2>Em Pauta na Edição</h2>
-        <span class="kicker-muted">${brief.length} notas</span>
-      </div>
-      <ol class="brief-list">
-        ${brief.map((h, i) => `
-          <li class="brief-item">
-            <span class="brief-num">0${i + 1}</span>
-            <div>
-              <div class="kicker-muted">${esc(h.source)}</div>
-              <h3><a href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer">${esc(h.headline)}</a></h3>
-              <p>${esc(h.summary)}</p>
-              ${h.impact ? `<div class="brief-impact">${esc(h.impact)}</div>` : ''}
-            </div>
-          </li>
-        `).join('')}
-      </ol>
-    </div>
-  `;
-
-  $('frontGrid').innerHTML = `${leftHtml}<div class="v-rule" aria-hidden="true"></div>${rightHtml}`;
-}
-
-function renderWireItem(it) {
-  const sum = cleanSummary(it.summary, it.title);
-  const cat = CAT_LABEL[(it.category || '').toLowerCase()] || it.category || 'Tech';
-  const corrob = Array.isArray(it.corroborated_by) && it.corroborated_by.length > 1
-    ? `<div class="wire-corrob">Corroborado também por: ${esc(it.corroborated_by.filter(s => s !== it.source).join(', '))}</div>`
-    : '';
-  return `
-    <li class="wire-item">
-      <div class="wire-meta">
-        <div>
-          <span class="wire-src">${esc(it.source)}</span>
-          <span class="wire-sep">/</span>
-          <span>${esc(it.region)}</span>
-          <span class="wire-sep">/</span>
-          <span>${esc(cat)}</span>
-        </div>
-        <time class="wire-time" datetime="${esc(it.published_iso || '')}">${esc(formatTimeLabel(it))}</time>
-      </div>
-      <h3><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></h3>
-      ${sum ? `<p>${esc(sum)}</p>` : ''}
-      ${corrob}
-    </li>
-  `;
-}
-
-function regionBucket(item) {
-  const r = (item.region || '').toLowerCase();
-  if (r.includes('europa') && !r.includes('eua')) return 'Europa';
-  if (r.includes('eua') && !r.includes('europa')) return 'América do Norte (EUA)';
-  return 'Global & Transatlântico';
-}
-
-function renderWire() {
-  const q = ($('searchInput').value || '').trim().toLowerCase();
-  const items = [...(DATA.items || [])].sort((a, b) => parseUtcTs(b) - parseUtcTs(a));
-
-  const filtered = items.filter(it => {
-    if (!matchesFilter(it, currentFilter)) return false;
-    if (currentSource && it.source !== currentSource) return false;
-    if (!q) return true;
-    return (
-      (it.title || '').toLowerCase().includes(q) ||
-      (it.summary || '').toLowerCase().includes(q) ||
-      (it.source || '').toLowerCase().includes(q) ||
-      (it.region || '').toLowerCase().includes(q) ||
-      (it.category || '').toLowerCase().includes(q)
-    );
-  });
-
-  $('wireHeading').textContent = currentFilter === 'all' ? 'Radar das Fontes' : FILTER_LABEL[currentFilter];
-  $('wireCount').textContent = `${filtered.length} ${filtered.length === 1 ? 'publicação' : 'publicações'}`;
-
-  const activeParts = [];
-  if (currentFilter !== 'all') activeParts.push(`Seção: ${FILTER_LABEL[currentFilter]}`);
-  if (currentSource) activeParts.push(`Fonte: ${currentSource}`);
-  if (q) activeParts.push(`Busca: "${($('searchInput').value || '').trim()}"`);
-
-  const filterBar = $('activeFilterBar');
-  if (activeParts.length) {
-    $('activeFilterText').textContent = activeParts.join(' · ');
-    filterBar.classList.add('show');
+function toggleSaved(item) {
+  if (isSaved(item.url)) {
+    saved = saved.filter(it => it.url !== item.url);
   } else {
-    filterBar.classList.remove('show');
+    // Keep a copy: the daily feed drops old items.
+    const { title, url, source, region, category, summary, published_ts, published_iso } = item;
+    saved = [{ title, url, source, region, category, summary, published_ts, published_iso }, ...saved].slice(0, SAVED_MAX);
   }
-
-  const container = $('wireContainer');
-  const moreWrap = $('moreWrap');
-
-  if (!filtered.length) {
-    container.innerHTML = '<div class="empty-box">Nenhuma publicação encontrada com os filtros atuais.</div>';
-    moreWrap.classList.add('is-hidden');
-    return;
-  }
-
-  if (viewMode === 'region') {
-    moreWrap.classList.add('is-hidden');
-    const buckets = ['América do Norte (EUA)', 'Europa', 'Global & Transatlântico'];
-    const html = buckets.map(bucket => {
-      const list = filtered.filter(it => regionBucket(it) === bucket);
-      if (!list.length) return '';
-      return `
-        <div class="wire-group-head">
-          <span>${esc(bucket)}</span>
-          <span class="wire-count">${list.length}</span>
-        </div>
-        <ul class="wire-list">${list.map(renderWireItem).join('')}</ul>
-      `;
-    }).join('');
-    container.innerHTML = html;
-    return;
-  }
-
-  const limit = showAll ? filtered.length : Math.min(PAGE_LIMIT, filtered.length);
-  const visible = filtered.slice(0, limit);
-  container.innerHTML = `<ul class="wire-list">${visible.map(renderWireItem).join('')}</ul>`;
-
-  if (filtered.length > PAGE_LIMIT && !showAll) {
-    moreWrap.classList.remove('is-hidden');
-    $('moreBtn').textContent = `Carregar todas (${filtered.length - limit} restantes)`;
-  } else {
-    moreWrap.classList.add('is-hidden');
-  }
+  try { localStorage.setItem(SAVED_KEY, JSON.stringify(saved)); } catch { /* private mode: kept until reload */ }
 }
 
-function renderRail() {
-  const items = DATA.items || [];
-  const total = items.length || 1;
+/* Filters are mirrored in the query string so a view can be shared. */
+function readUrl() {
+  const params = new URLSearchParams(location.search);
+  for (const [key, name] of Object.entries(PARAMS)) state[key] = params.get(name) || '';
+  if (state.section !== 'saved' && !Object.hasOwn(SECTIONS, state.section)) state.section = '';
+  if (!REGIONS.includes(state.region)) state.region = '';
+}
+function writeUrl() {
+  const params = new URLSearchParams();
+  for (const [key, name] of Object.entries(PARAMS)) if (state[key]) params.set(name, state[key]);
+  const query = params.toString();
+  history.replaceState(null, '', query ? '?' + query : location.pathname);
+}
 
-  const euCount = items.filter(i => (i.region || '').toLowerCase().includes('europa')).length;
-  const usCount = items.filter(i => (i.region || '').toLowerCase().includes('eua')).length;
-  const globalCount = items.filter(i => (i.region || '').toLowerCase() === 'global').length;
+function matches(item) {
+  const region = String(item.region || '').toLowerCase();
+  const query = state.q.trim().toLowerCase();
+  if (SECTIONS[state.section] && !SECTIONS[state.section].includes(String(item.category || '').toLowerCase())) return false;
+  if (state.region === 'global' && region !== 'global') return false;
+  if (state.region && state.region !== 'global' && !region.includes(state.region)) return false;
+  if (state.source && item.source !== state.source) return false;
+  return !query || `${item.title} ${item.summary} ${item.source}`.toLowerCase().includes(query);
+}
+const filtered = () => Boolean(state.section || state.region || state.source || state.q.trim());
 
-  const distRows = [
-    { key: 'eua', label: 'EUA & América do Norte', count: usCount, cls: '' },
-    { key: 'europa', label: 'Europa', count: euCount, cls: 'eu' },
-    { key: 'all', label: 'Global / Multi-região', count: globalCount, cls: '' }
-  ];
-
-  $('regionDist').innerHTML = distRows.map(r => {
-    const pct = Math.round((r.count / total) * 100);
-    return `
-      <li>
-        <button class="dist-btn ${r.cls}" data-jump-filter="${r.key}" type="button" aria-pressed="${currentFilter === r.key}">
-          <div class="dist-row">
-            <span>${esc(r.label)}</span>
-            <span>${r.count} (${pct}%)</span>
-          </div>
-          <div class="bar-track"><progress class="bar-fill" max="100" value="${pct}" aria-hidden="true"></progress></div>
-        </button>
-      </li>
-    `;
-  }).join('');
-
-  const srcCounts = {};
-  items.forEach(it => {
-    srcCounts[it.source] = (srcCounts[it.source] || 0) + 1;
+function renderItem(item) {
+  const date = publishedAt(item);
+  const time = isNaN(date) ? '' : date.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+  const summary = cleanSummary(item);
+  const save = el('button', { type: 'button', className: 'save', textContent: isSaved(item.url) ? 'Salvo' : 'Salvar' });
+  save.setAttribute('aria-pressed', String(isSaved(item.url)));
+  save.addEventListener('click', () => {
+    toggleSaved(item);
+    render();
+    // The list was rebuilt; keep keyboard focus on the same item.
+    [...document.querySelectorAll('.item')].find(a => a.dataset.url === item.url)?.querySelector('.save').focus();
   });
-  const sortedSources = Object.entries(srcCounts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-
-  $('sourcesList').innerHTML = sortedSources.map(([name, count]) => `
-    <li>
-      <button class="src-btn ${currentSource === name ? 'active' : ''}" data-source="${esc(name)}" type="button" aria-pressed="${currentSource === name}">
-        <span class="src-name">${esc(name)}</span>
-        <span class="src-meta">${count}</span>
-      </button>
-    </li>
-  `).join('');
+  const article = el('article', { className: 'item' },
+    el('div', { className: 'meta' },
+      el('span', { textContent: [item.source, time].filter(Boolean).join(' · ') }),
+      save),
+    el('h3', {}, link(item.url, item.title)),
+    ...(summary ? [el('p', { textContent: summary })] : []));
+  article.dataset.url = item.url;
+  return article;
 }
 
-function syncAll() {
-  renderFrontPage();
-  renderWire();
-  renderRail();
+function renderHighlights() {
+  const current = (DATA.highlights || []).filter(highlight => isCurrentHighlight(highlight));
+  const list = filtered() ? [] : current.slice(0, 5);
+  $('highlights').hidden = !list.length;
+  if (!list.length) return;
+  const [lead, ...rest] = list;
+  $('highlights').replaceChildren(
+    el('article', { className: 'lead' },
+      el('span', { textContent: lead.source }),
+      el('h2', {}, link(lead.url, lead.headline)),
+      el('p', { textContent: lead.summary || '' })),
+    el('div', { className: 'secondary' }, ...rest.map(h => el('article', {},
+      el('span', { textContent: h.source }),
+      el('h3', {}, link(h.url, h.headline))))));
+}
+
+function renderFeed() {
+  const pool = state.section === 'saved' ? saved : DATA.items || [];
+  const list = pool.filter(matches).sort((a, b) => (publishedAt(b) - publishedAt(a)) || 0);
+
+  const groups = new Map();
+  for (const item of list.slice(0, limit)) {
+    const day = dayLabel(publishedAt(item));
+    if (!groups.has(day)) groups.set(day, []);
+    groups.get(day).push(item);
+  }
+  $('feed').replaceChildren(...Array.from(groups, ([day, items]) =>
+    el('section', { className: 'day' }, el('h2', { textContent: day }), ...items.map(renderItem))));
+
+  const count = `${list.length} ${list.length === 1 ? 'publicação' : 'publicações'}`;
+  $('wireCount').textContent = count;
+  $('clearBtn').hidden = !filtered();
+  if (!list.length) {
+    const message = state.section === 'saved' && !saved.length
+      ? 'Nada salvo ainda. Use “Salvar” em uma notícia para ler depois; a lista fica neste navegador.'
+      : 'Nenhuma publicação encontrada.';
+    $('feed').append(el('p', { className: 'empty', textContent: message }));
+  }
+  $('moreBtn').hidden = list.length <= limit;
+}
+
+function renderControls() {
+  document.querySelectorAll('#sectionTabs button').forEach(b => {
+    const active = b.dataset.section === state.section;
+    b.setAttribute('aria-pressed', String(active));
+  });
+  $('savedCount').textContent = saved.length || '';
+  const sources = [...new Set([...(DATA.items || []), ...saved].map(it => it.source).concat(state.source))]
+    .filter(Boolean).sort((a, b) => a.localeCompare(b));
+  $('sourceSelect').replaceChildren(
+    new Option('Todas as fontes', ''), ...sources.map(s => new Option(s, s)));
+  $('sourceSelect').value = state.source;
+  $('regionSelect').value = state.region;
+  if ($('searchInput').value !== state.q) $('searchInput').value = state.q;
+}
+
+function render() {
+  renderControls();
+  // Saved items work without the feed.
+  if (!loaded && state.section !== 'saved') return;
+  renderHighlights();
+  renderFeed();
+}
+
+function update(changes) {
+  Object.assign(state, changes);
+  limit = PAGE;
+  writeUrl();
+  render();
 }
 
 $('sectionTabs').addEventListener('click', (e) => {
-  const btn = e.target.closest('button[data-filter]');
-  if (!btn) return;
-  document.querySelectorAll('#sectionTabs .sec-btn').forEach(b => {
-    const active = b === btn;
-    b.classList.toggle('active', active);
-    b.setAttribute('aria-pressed', String(active));
-  });
-  currentFilter = btn.getAttribute('data-filter');
-  showAll = false;
-  syncAll();
+  const button = e.target.closest('button[data-section]');
+  if (button) update({ section: button.dataset.section });
 });
-
-$('viewModes').addEventListener('click', (e) => {
-  const btn = e.target.closest('button[data-mode]');
-  if (!btn) return;
-  document.querySelectorAll('#viewModes .mode-btn').forEach(b => {
-    const active = b === btn;
-    b.classList.toggle('active', active);
-    b.setAttribute('aria-pressed', String(active));
-  });
-  viewMode = btn.getAttribute('data-mode');
-  renderWire();
-});
-
-$('regionDist').addEventListener('click', (e) => {
-  const btn = e.target.closest('button[data-jump-filter]');
-  if (!btn) return;
-  const target = btn.getAttribute('data-jump-filter');
-  currentFilter = target;
-  currentSource = '';
-  showAll = false;
-  document.querySelectorAll('#sectionTabs .sec-btn').forEach(b => {
-    const active = b.getAttribute('data-filter') === target;
-    b.classList.toggle('active', active);
-    b.setAttribute('aria-pressed', String(active));
-  });
-  syncAll();
-});
-
-$('sourcesList').addEventListener('click', (e) => {
-  const btn = e.target.closest('button[data-source]');
-  if (!btn) return;
-  const src = btn.getAttribute('data-source');
-  currentSource = currentSource === src ? '' : src;
-  showAll = false;
-  syncAll();
-});
-
-$('moreBtn').addEventListener('click', () => {
-  showAll = true;
-  renderWire();
-});
-
-function clearAllFilters() {
-  currentFilter = 'all';
-  currentSource = '';
-  showAll = false;
-  $('searchInput').value = '';
-  $('searchClear').classList.add('is-hidden');
-  $('searchHint').classList.remove('is-hidden');
-  document.querySelectorAll('#sectionTabs .sec-btn').forEach(b => {
-    const active = b.getAttribute('data-filter') === 'all';
-    b.classList.toggle('active', active);
-    b.setAttribute('aria-pressed', String(active));
-  });
-  syncAll();
-}
-
-$('clearFiltersBtn').addEventListener('click', clearAllFilters);
-
-$('searchInput').addEventListener('input', () => {
-  const hasVal = $('searchInput').value.length > 0;
-  $('searchClear').classList.toggle('is-hidden', !hasVal);
-  $('searchHint').classList.toggle('is-hidden', hasVal);
-  showAll = false;
-  syncAll();
-});
-
-$('searchClear').addEventListener('click', () => {
-  $('searchInput').value = '';
-  $('searchClear').classList.add('is-hidden');
-  $('searchHint').classList.remove('is-hidden');
-  syncAll();
-  $('searchInput').focus();
-});
-
+$('regionSelect').addEventListener('change', (e) => update({ region: e.target.value }));
+$('sourceSelect').addEventListener('change', (e) => update({ source: e.target.value }));
+$('searchInput').addEventListener('input', (e) => update({ q: e.target.value }));
+$('clearBtn').addEventListener('click', () => update({ section: '', region: '', source: '', q: '' }));
+$('moreBtn').addEventListener('click', () => { limit += PAGE; render(); });
 document.addEventListener('keydown', (e) => {
-  if (e.key === '/' && document.activeElement !== $('searchInput') && !e.metaKey && !e.ctrlKey) {
+  const search = $('searchInput');
+  const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName);
+  if (e.key === '/' && !typing && !e.metaKey && !e.ctrlKey) {
     e.preventDefault();
-    $('searchInput').focus();
-  } else if (e.key === 'Escape' && document.activeElement === $('searchInput')) {
-    $('searchInput').value = '';
-    $('searchClear').classList.add('is-hidden');
-    $('searchHint').classList.remove('is-hidden');
-    $('searchInput').blur();
-    syncAll();
+    search.focus();
+  } else if (e.key === 'Escape' && document.activeElement === search) {
+    update({ q: '' });
+    search.blur();
   }
 });
+// Another tab changed the saved list.
+window.addEventListener('storage', (e) => {
+  if (e.key === SAVED_KEY) { saved = loadSaved(); render(); }
+});
 
-$('editionDate').innerHTML = `<span class="live-dot"></span>${esc(formatEditionDate())}`;
+async function load() {
+  try {
+    const response = await fetch('/data/news.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    DATA = await response.json();
+    loaded = true;
+    const updated = publishedAt({ published_iso: DATA.updated_at });
+    if (!isNaN(updated)) {
+      const when = updated.toLocaleString('pt-BR', { dateStyle: 'long', timeStyle: 'short' });
+      $('updated').textContent = `Atualizado em ${when} · ${DATA.feeds_ok} de ${DATA.feeds_total} fontes`;
+    }
+    render();
+  } catch {
+    if (state.section !== 'saved') $('wireCount').textContent = 'Não foi possível carregar as notícias. Recarregue a página.';
+  }
+}
 
-fetch('/data/news.json', { cache: 'no-store' })
-  .then(r => {
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    return r.json();
-  })
-  .then(json => {
-    DATA = json || { items: [], highlights: [] };
-    const ok = json.feeds_ok || 0;
-    const total = json.feeds_total || 21;
-    $('statusLine').textContent = `${ok}/${total} fontes ativas`;
-    $('editionStamp').textContent = `Edição · ${json.updated_at || 'recente'}`;
-    syncAll();
-  })
-  .catch(() => {
-    $('statusLine').textContent = 'Falha ao carregar feed';
-    $('frontPage').classList.add('is-hidden');
-    $('wireContainer').innerHTML = '<div class="empty-box">Não foi possível carregar /data/news.json no momento.</div>';
-  });
+readUrl();
+render();
+load();

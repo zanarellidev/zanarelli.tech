@@ -16,7 +16,6 @@
       const isDark = t === 'dark';
       b.setAttribute('aria-label', isDark ? 'Ativar tema claro' : 'Ativar tema escuro');
       b.setAttribute('aria-pressed', String(isDark));
-      b.textContent = isDark ? 'Tema: Escuro' : 'Tema: Claro';
     }
   };
   const resolve = () => apply(saved() || (system.matches ? 'dark' : 'light'));
