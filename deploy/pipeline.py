@@ -73,6 +73,15 @@ def load_config(root: Path) -> dict:
 
 # --- build ---------------------------------------------------------------
 
+def stamp_sitemap(path: Path, today: datetime.date) -> None:
+    """The home page changes with every build; other pages keep their own date."""
+    if not path.is_file():
+        return
+    text = path.read_text(encoding="utf-8")
+    home = re.compile(r"(<loc>https://[^/<]+/</loc>\s*<lastmod>)[^<]*(</lastmod>)")
+    path.write_text(home.sub(rf"\g<1>{today.isoformat()}\g<2>", text), encoding="utf-8")
+
+
 def build(root: Path, out: Path) -> dict:
     """Stage exactly what goes public and describe it in version.json."""
     config = load_config(root)
@@ -90,6 +99,7 @@ def build(root: Path, out: Path) -> dict:
             shutil.copy2(source, target)
     if (root / "CNAME").is_file():
         shutil.copy2(root / "CNAME", out / "CNAME")
+    stamp_sitemap(out / "sitemap.xml", datetime.datetime.now(datetime.timezone.utc).date())
 
     files = {
         path.relative_to(out).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
@@ -117,7 +127,7 @@ class PageScanner(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
-        if tag == "script" and not attributes.get("src"):
+        if tag == "script" and not attributes.get("src") and attributes.get("type") != "application/ld+json":
             self.problems.append("inline <script>")
         if tag == "style" or "style" in attributes:
             self.problems.append(f"inline style on <{tag}>")

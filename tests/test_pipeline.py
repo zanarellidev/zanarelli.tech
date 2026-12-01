@@ -238,5 +238,25 @@ class RepositoryTests(unittest.TestCase):
                         self.assertRegex(reference, r"@[0-9a-f]{40}$")
 
 
+class SeoTests(unittest.TestCase):
+    def test_sitemap_home_gets_build_day_and_other_pages_keep_theirs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "sitemap.xml"
+            path.write_text(
+                "<urlset><url><loc>https://example.com/</loc><lastmod>2020-01-01</lastmod></url>"
+                "<url><loc>https://example.com/about/</loc><lastmod>2021-02-03</lastmod></url></urlset>",
+                encoding="utf-8",
+            )
+            pipeline.stamp_sitemap(path, datetime.date(2026, 12, 1))
+            text = path.read_text(encoding="utf-8")
+        self.assertIn("<loc>https://example.com/</loc><lastmod>2026-12-01</lastmod>", text)
+        self.assertIn("<lastmod>2021-02-03</lastmod>", text)
+
+    def test_structured_data_block_is_not_reported_as_inline_script(self):
+        scanner = pipeline.PageScanner()
+        scanner.feed('<script type="application/ld+json">{"@type":"WebSite"}</script><script>x()</script>')
+        self.assertEqual(scanner.problems, ["inline <script>"])
+
+
 if __name__ == "__main__":
     unittest.main()
