@@ -153,6 +153,14 @@ html[data-theme="dark"] .band-cloud { --paper: #000000; }
 .sources button[aria-pressed="true"] { border-color: var(--text); background: var(--text); color: var(--paper); }
 .sources button[aria-pressed="true"] span:last-child { color: inherit; }
 
+/* privacy page */
+.legal { max-width: 720px; padding-block: 24px 56px; }
+.legal h1 { font: 800 clamp(34px, 6vw, 56px)/1 var(--display); letter-spacing: -.04em; margin-bottom: 8px; }
+.legal h2 { margin: 32px 0 8px; font-size: 20px; }
+.legal p, .legal li { line-height: 1.6; }
+.legal ul { padding-left: 20px; }
+.legal a { text-decoration: underline; }
+
 footer { background: #0f0f10; color: #bdbab2; padding: 28px 0 36px; font-size: 13px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 footer span { margin-right: auto; }

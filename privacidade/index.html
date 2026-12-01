@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidade | zanarelli.tech</title>
+  <meta name="description" content="Quais dados o zanarelli.tech guarda: nenhum no servidor; preferências e sessão de login ficam só no seu navegador.">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none';">
+  <link rel="canonical" href="https://zanarelli.tech/privacidade/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="wrap mast">
+    <a class="wordmark" href="/">zanarelli<span>.</span>tech</a>
+  </div>
+
+  <main class="wrap legal" id="conteudo">
+    <h1>Privacidade</h1>
+    <p>Atualizado em 1 de dezembro de 2026.</p>
+
+    <h2>O que o site não faz</h2>
+    <p>Não usa cookies, rastreadores, anúncios nem ferramentas de análise. Não tem servidor próprio nem banco de dados: o site é estático e fica no GitHub Pages.</p>
+
+    <h2>O que fica no seu navegador</h2>
+    <ul>
+      <li><code>z_theme</code>: o tema claro ou escuro que você escolheu.</li>
+      <li><code>zt_saved</code>: as notícias que você salvou.</li>
+      <li><code>z_user</code>: seu nome e o identificador da conta Google, se você entrar. Vale por 30 dias ou até você clicar em Sair.</li>
+    </ul>
+    <p>Esses dados não saem do seu dispositivo. Limpar os dados do site no navegador apaga tudo.</p>
+
+    <h2>Entrar com Google</h2>
+    <p>O login é opcional e usa OpenID Connect. Você pede o acesso ao Google, que pede sua confirmação e devolve um token. O navegador confere o token com as chaves públicas do Google e o descarta; guarda só o nome e o identificador (<code>sub</code>). O site não recebe nem guarda e-mail, foto, senha ou token. Os dados tratados pelo Google seguem a política de privacidade do Google.</p>
+
+    <h2>Hospedagem</h2>
+    <p>O GitHub Pages pode registrar o endereço IP e dados técnicos das visitas, conforme a política do GitHub. O autor do site não tem acesso a esses registros.</p>
+
+    <h2>Contato</h2>
+    <p>Dúvidas ou pedidos: abra uma conversa em <a href="https://github.com/zanarellidev/zanarelli.tech/issues">github.com/zanarellidev/zanarelli.tech/issues</a>.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Raphael Zanarelli</span>
+      <a href="/">Início</a>
+    </div>
+  </footer>
+</body>
+</html>
