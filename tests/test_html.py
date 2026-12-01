@@ -52,6 +52,7 @@ class HtmlValidationTests(unittest.TestCase):
         self.assertTrue((ROOT / "assets" / "theme.js").is_file())
         self.assertTrue((ROOT / "assets" / "cover.js").is_file())
         self.assertTrue((ROOT / "assets" / "auth.js").is_file())
+        self.assertTrue((ROOT / "privacidade" / "index.html").is_file())
         for font in ("bricolage-grotesque", "inter"):
             self.assertTrue((ROOT / "assets" / "fonts" / f"{font}.woff2").is_file())
             self.assertTrue((ROOT / "assets" / "fonts" / f"{font}.LICENSE.txt").is_file())

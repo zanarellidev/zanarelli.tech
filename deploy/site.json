@@ -3,6 +3,7 @@
   "feed": "scripts/update_feed.py",
   "publish": [
     "index.html",
+    "privacidade",
     "styles.css",
     "scripts/app.js",
     "assets",

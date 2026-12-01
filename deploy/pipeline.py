@@ -160,7 +160,7 @@ def check(root: Path, site: Path) -> None:
     problems += [
         f"index.html references a file that is not published: {ref}"
         for ref in scanner.local_refs
-        if ref != "/" and not (site / ref.lstrip("/")).is_file()
+        if ref != "/" and not (site / ref.lstrip("/") / ("index.html" if ref.endswith("/") else "")).is_file()
     ]
     problems += check_data(site / config["data"]["path"], config["data"])
     if problems:
