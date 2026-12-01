@@ -19,7 +19,7 @@ class InlineCodeParser(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
-        if tag == "script" and not attributes.get("src"):
+        if tag == "script" and not attributes.get("src") and attributes.get("type") != "application/ld+json":
             self.inline_script = True
         if tag == "style":
             self.inline_style = True
