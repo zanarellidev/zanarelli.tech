@@ -22,3 +22,7 @@ A tipografia (Bricolage Grotesque e Inter, subconjunto latino, licença OFL) é 
 ## Operação
 
 Deploy, versões e rollback: [docs/PIPELINE.md](docs/PIPELINE.md).
+
+## Login com Google
+
+`assets/auth.js` implementa OpenID Connect (fluxo implícito, `response_type=id_token`). O Client ID fica em `<meta name="google-client-id">` do `index.html`; vazio, o botão fica oculto. O token é validado (assinatura RS256 pelas chaves de `googleapis.com`, `iss`, `aud`, `exp`, `nonce`, `state`) e descartado; só nome e `sub` ficam em `localStorage` (`z_user`) por 30 dias. O site é estático: o login identifica o leitor e não protege nada. Origem e redirect autorizados no Google Cloud: `https://zanarelli.tech` e `https://zanarelli.tech/`.
