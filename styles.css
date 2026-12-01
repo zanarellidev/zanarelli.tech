@@ -64,6 +64,8 @@ h2 a:hover, h3 a:hover { text-decoration: underline; text-decoration-thickness: 
 #savedCount { font-size: 12px; color: var(--accent-ink); }
 #searchInput { width: 220px; min-width: 0; height: 34px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: transparent; font-size: 13px; }
 #searchInput::placeholder { color: var(--faint); }
+.auth-btn { flex: none; height: 34px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: none; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.auth-btn:hover { border-color: var(--ink); }
 .theme-btn { flex: none; width: 34px; height: 34px; display: grid; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: none; }
 .theme-btn::before { content: ""; width: 13px; height: 13px; border-radius: 50%; border: 1.5px solid currentColor; background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
 

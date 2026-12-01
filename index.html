@@ -10,8 +10,9 @@
   <meta property="og:description" content="Edição diária com curadoria direta de fontes técnicas e jornalismo de tecnologia dos EUA e Europa.">
   <meta property="og:url" content="https://zanarelli.tech/">
   <meta name="color-scheme" content="light">
+  <meta name="google-client-id" content="345415430682-k3qni14m5vruva0p4qi90ohcq614unoc.apps.googleusercontent.com">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://www.googleapis.com; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none';">
   <link rel="canonical" href="https://zanarelli.tech/">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque.woff2" crossorigin>
@@ -19,6 +20,7 @@
   <link rel="stylesheet" href="/styles.css">
   <script src="/assets/theme.js"></script>
   <script src="/assets/cover.js" defer></script>
+  <script src="/assets/auth.js" defer></script>
   <script src="/scripts/app.js" defer></script>
 </head>
 <body>
@@ -33,6 +35,7 @@
         <button type="button" data-section="saved">Salvos <span id="savedCount"></span></button>
       </nav>
       <input id="searchInput" type="search" placeholder="Buscar notícias" aria-label="Buscar notícias (atalho: /)">
+      <button class="auth-btn" id="authBtn" type="button" hidden>Entrar com Google</button>
       <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema" aria-pressed="false"></button>
     </div>
   </header>
