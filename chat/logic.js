@@ -1,7 +1,7 @@
 // Pure helpers for the chat Worker: token check, text cleanup, rate limit.
 // Kept free of Cloudflare imports so Node can test them.
 
-const ISSUERS = ['https://accounts.google.com', 'accounts.google.com'];
+const ISSUERS = new Set(['https://accounts.google.com', 'accounts.google.com']);
 const JWKS_URL = 'https://www.googleapis.com/oauth2/v3/certs';
 
 export const MAX_TEXT = 500;
@@ -10,10 +10,10 @@ export const MIN_GAP_MS = 2000;
 export const KEEP = 100;
 
 // Control, zero-width and bidi characters: none belong in a chat name or line.
-const INVISIBLE = /[\u0000-\u001f\u007f​-‏‪-‮⁦-⁩]/g;
+const INVISIBLE = /[\u0000-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g;
 
 const bytes = (b64url) => Uint8Array.from(
-  atob(b64url.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
+  atob(b64url.replaceAll('-', '+').replaceAll('_', '/')), (c) => c.codePointAt(0));
 const json = (b64url) => JSON.parse(new TextDecoder().decode(bytes(b64url)));
 
 export const cleanName = (name) =>
@@ -43,10 +43,10 @@ export async function verifyIdToken(token, { clientId, now = Date.now(), keys = 
   const header = json(head);
   const claims = json(body);
   if (header.alg !== 'RS256') throw new Error('algorithm');
-  if (!ISSUERS.includes(claims.iss)) throw new Error('issuer');
+  if (!ISSUERS.has(claims.iss)) throw new Error('issuer');
   if (claims.aud !== clientId) throw new Error('audience');
   if (typeof claims.sub !== 'string' || !claims.sub) throw new Error('subject');
-  if (!(claims.exp * 1000 > now)) throw new Error('expired');
+  if (claims.exp * 1000 <= now || Number.isNaN(claims.exp)) throw new Error('expired');
 
   const jwk = (await keys(now)).find((key) => key.kid === header.kid);
   if (!jwk) throw new Error('unknown key');

@@ -46,7 +46,7 @@ test('rejects a forged signature and an unknown key', async () => {
 });
 
 test('cleans names and text', () => {
-  assert.equal(cleanName('  Ana‮ Souza​ '), 'Ana Souza');
+  assert.equal(cleanName('  Ana\u202e Souza\u200b '), 'Ana Souza');
   assert.equal(cleanName(''), 'Leitor');
   assert.equal(cleanText(' oi\n\n  tudo\tbem '), 'oi tudo bem');
   assert.equal(cleanText('x'.repeat(900)).length, 500);
