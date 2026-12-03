@@ -1,0 +1,17 @@
+name = "zanarelli-chat"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[[durable_objects.bindings]]
+name = "ROOM"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+[vars]
+ALLOWED_ORIGIN = "https://zanarelli.tech"
+CLIENT_ID = "345415430682-k3qni14m5vruva0p4qi90ohcq614unoc.apps.googleusercontent.com"
+# Comma-separated Google "sub" values allowed to delete messages.
+ADMIN_SUBS = ""

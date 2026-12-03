@@ -1,7 +1,9 @@
 // Google sign-in through OpenID Connect (implicit flow, response_type=id_token).
 // The site is static, so the session is cosmetic: it shows who is reading and
-// protects nothing. The ID token is fully checked (signature, iss, aud, exp,
-// nonce, state) and then discarded; only the name and subject are kept.
+// protects nothing here. The ID token is fully checked (signature, iss, aud,
+// exp, nonce, state). The name and subject are kept for 30 days; the token
+// itself stays only in sessionStorage (until the tab closes or it expires, at
+// most an hour) so the chat server can verify who is writing.
 (() => {
   'use strict';
 
@@ -10,6 +12,7 @@
   const ISSUERS = ['https://accounts.google.com', 'accounts.google.com'];
   const USER_KEY = 'z_user';
   const FLOW_KEY = 'z_auth';
+  const TOKEN_KEY = 'z_token';
   const SESSION_MS = 30 * 24 * 3600 * 1000;
 
   const meta = document.querySelector('meta[name="google-client-id"]');
@@ -74,8 +77,17 @@
 
   function signOut() {
     store.drop(localStorage, USER_KEY);
+    store.drop(sessionStorage, TOKEN_KEY);
     render();
   }
+
+  // The raw ID token, or null when missing or about to expire.
+  function currentToken() {
+    const saved = store.get(sessionStorage, TOKEN_KEY);
+    return saved && currentUser() && saved.until > Date.now() + 30000 ? saved.token : null;
+  }
+
+  window.zAuth = { enabled: Boolean(clientId), user: () => currentUser(), token: currentToken, signIn };
 
   function currentUser() {
     const user = store.get(localStorage, USER_KEY);
@@ -110,6 +122,7 @@
       if (params.has('error')) throw new Error(params.get('error'));
       if (!flow || params.get('state') !== flow.state) throw new Error('state inválido');
       const claims = await verify(params.get('id_token'), flow);
+      store.set(sessionStorage, TOKEN_KEY, { token: params.get('id_token'), until: claims.exp * 1000 });
       store.set(localStorage, USER_KEY, {
         sub: claims.sub,
         name: String(claims.name || claims.given_name || 'Leitor'),

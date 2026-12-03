@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacidade | zanarelli.tech</title>
-  <meta name="description" content="Quais dados o zanarelli.tech guarda: nenhum no servidor; preferências e sessão de login ficam só no seu navegador.">
+  <meta name="description" content="Quais dados o zanarelli.tech guarda: o site em si não guarda nada; só o chat guarda o que você escreve nele.">
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none';">
@@ -19,21 +19,25 @@
 
   <main class="wrap legal" id="conteudo">
     <h1>Privacidade</h1>
-    <p>Atualizado em 1 de dezembro de 2026.</p>
+    <p>Atualizado em 2 de dezembro de 2026.</p>
 
     <h2>O que o site não faz</h2>
-    <p>Não usa cookies, rastreadores, anúncios nem ferramentas de análise. Não tem servidor próprio nem banco de dados: o site é estático e fica no GitHub Pages.</p>
+    <p>Não usa cookies, rastreadores, anúncios nem ferramentas de análise. As páginas são estáticas e ficam no GitHub Pages. O único servidor próprio é o do chat, descrito abaixo.</p>
 
     <h2>O que fica no seu navegador</h2>
     <ul>
       <li><code>z_theme</code>: o tema claro ou escuro que você escolheu.</li>
       <li><code>zt_saved</code>: as notícias que você salvou.</li>
       <li><code>z_user</code>: seu nome e o identificador da conta Google, se você entrar. Vale por 30 dias ou até você clicar em Sair.</li>
+      <li><code>z_token</code>: o token de login, na sessão da aba. Some ao fechar a aba ou em até 1 hora.</li>
     </ul>
     <p>Esses dados não saem do seu dispositivo. Limpar os dados do site no navegador apaga tudo.</p>
 
     <h2>Entrar com Google</h2>
-    <p>O login é opcional e usa OpenID Connect. Você pede o acesso ao Google, que pede sua confirmação e devolve um token. O navegador confere o token com as chaves públicas do Google e o descarta; guarda só o nome e o identificador (<code>sub</code>). O site não recebe nem guarda e-mail, foto, senha ou token. Os dados tratados pelo Google seguem a política de privacidade do Google.</p>
+    <p>O login é opcional e usa OpenID Connect. Você pede o acesso ao Google, que pede sua confirmação e devolve um token. O navegador confere o token com as chaves públicas do Google e o descarta; guarda o nome e o identificador (<code>sub</code>) por 30 dias e o token só na sessão da aba. O site não recebe nem guarda e-mail, foto ou senha. Os dados tratados pelo Google seguem a política de privacidade do Google.</p>
+
+    <h2>Chat</h2>
+    <p>O chat é uma sala pública: qualquer pessoa lê as mensagens, e só quem entrou com Google escreve. Ao escrever, o navegador envia o token de login ao servidor do chat, que o confere com as chaves do Google e usa o nome da sua conta. O servidor guarda, das últimas 100 mensagens, o nome, o texto, a hora e o identificador da conta (para limitar a frequência e permitir moderação). As mais antigas são apagadas. O identificador não é exibido. O servidor roda na Cloudflare, que pode registrar dados técnicos das conexões. Para pedir a remoção de uma mensagem, use o contato abaixo.</p>
 
     <h2>Hospedagem</h2>
     <p>O GitHub Pages pode registrar o endereço IP e dados técnicos das visitas, conforme a política do GitHub. O autor do site não tem acesso a esses registros.</p>

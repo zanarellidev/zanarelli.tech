@@ -26,3 +26,8 @@ Deploy, versões e rollback: [docs/PIPELINE.md](docs/PIPELINE.md).
 ## Login com Google
 
 `assets/auth.js` implementa OpenID Connect (fluxo implícito, `response_type=id_token`). O Client ID fica em `<meta name="google-client-id">` do `index.html`; vazio, o botão fica oculto. O token é validado (assinatura RS256 pelas chaves de `googleapis.com`, `iss`, `aud`, `exp`, `nonce`, `state`) e descartado; só nome e `sub` ficam em `localStorage` (`z_user`) por 30 dias. O site é estático: o login identifica o leitor e não protege nada. Origem e redirect autorizados no Google Cloud: `https://zanarelli.tech` e `https://zanarelli.tech/`.
+
+## Chat
+
+Sala pública em `assets/chat.js`; o servidor está em `chat/` (Cloudflare Worker com um Durable Object). Qualquer pessoa lê; só escreve quem entrou com Google. O navegador envia o ID token pelo WebSocket, o Worker o valida (assinatura, `iss`, `aud`, `exp`) e usa o nome da conta, nunca um nome enviado pelo cliente. Limites: 500 caracteres, uma mensagem a cada 2 s, últimas 100 mensagens, só aceita conexões vindas de `https://zanarelli.tech`. O endereço do Worker fica em `<meta name="chat-url">` e na `connect-src` da CSP; vazio, o chat some. Moderação: coloque o `sub` do administrador em `ADMIN_SUBS` (`chat/wrangler.toml`). Testes: `node --test chat/*.test.js`. Publicação do Worker: `cd chat && npx wrangler deploy` (não passa pelo pipeline do site).
+
