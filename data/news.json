@@ -1,9 +1,240 @@
 {
-  "updated_at": "2026-12-05 00:51 UTC",
+  "updated_at": "2026-12-05 18:43 UTC",
   "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Metronomes in JavaScript (2019)",
+      "url": "https://meowni.ca/posts/metronomes/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1796493049.0,
+      "published_iso": "2026-12-05 17:50 UTC",
+      "summary": "",
+      "hash": "e8eb2dca2789347a"
+    },
+    {
+      "title": "MI6 chief wants crisis hotlines with China and AI testing before release",
+      "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1796491845.0,
+      "published_iso": "2026-12-05 17:30 UTC",
+      "summary": "The head of MI6 has asked AI developers from Silicon Valley to Shanghai to open their models to independent testers before release. She also called for crisis hotlines with China on AI. Blaise Metreweli, chief of the UK’s Secret Intelligence Service, spoke at the 24th Doha Forum in Qatar on Satur...",
+      "hash": "dd3aaa828295647d"
+    },
+    {
+      "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+      "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1796491800.0,
+      "published_iso": "2026-12-05 17:30 UTC",
+      "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work. The post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack .",
+      "hash": "c2d6b8c8ee9fe99b"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796491351.0,
+      "published_iso": "2026-12-05 17:22 UTC",
+      "summary": "",
+      "hash": "4dc1b7a8c0508de0"
+    },
+    {
+      "title": "Capitulation Address: Realise Software for Social Need",
+      "url": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1796490550.0,
+      "published_iso": "2026-12-05 17:09 UTC",
+      "summary": "",
+      "hash": "fffc7d9ff187eb05"
+    },
+    {
+      "title": "China wants humanoid robots to have a one-click off switch for emotions",
+      "url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1796490372.0,
+      "published_iso": "2026-12-05 17:06 UTC",
+      "summary": "China wants humanoid robots to come with a one-click switch that turns off their emotional mode. A proposed mandatory national ethics standard would also bar robots from encouraging users to become emotionally dependent on them. Users would have to agree before any intimate physical contact. The...",
+      "hash": "5c05f3b82406e83a"
+    },
+    {
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796490000.0,
+      "published_iso": "2026-12-05 17:00 UTC",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "hash": "56730ccaa4d9718f"
+    },
+    {
+      "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+      "url": "https://thenewstack.io/ai-agent-trust-gap/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1796490000.0,
+      "published_iso": "2026-12-05 17:00 UTC",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack .",
+      "hash": "17a30baced644f81"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796489111.0,
+      "published_iso": "2026-12-05 16:45 UTC",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "hash": "6006ed602d69be6e"
+    },
+    {
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796486280.0,
+      "published_iso": "2026-12-05 15:58 UTC",
+      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking...",
+      "hash": "e1ab076926b18b77"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796482800.0,
+      "published_iso": "2026-12-05 15:00 UTC",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on s...",
+      "hash": "9f4c5b3a363371b3"
+    },
+    {
+      "title": "Fragments: December 5",
+      "url": "https://martinfowler.com/fragments/2026-12-05.html",
+      "source": "Martin Fowler",
+      "region": "EUA/Global",
+      "category": "architecture",
+      "published_ts": 1796481600.0,
+      "published_iso": "2026-12-05 14:40 UTC",
+      "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently express...",
+      "hash": "198f14e243a0e4b8"
+    },
+    {
+      "title": "The Ups and Downs of Robot Sounds",
+      "url": "https://spectrum.ieee.org/robot-sounds",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1796479201.0,
+      "published_iso": "2026-12-05 14:00 UTC",
+      "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings li...",
+      "hash": "bb5474a2fc6e08f6"
+    },
+    {
+      "title": "Excel world title changes hands with less than a minute on the clock",
+      "url": "https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1796479200.0,
+      "published_iso": "2026-12-05 14:00 UTC",
+      "summary": "China's Zhang Yunyi overtakes Andrew Ngai, claiming $20,000 plus spreadsheet esports' championship belt",
+      "hash": "44ffd21e6d3d8562"
+    },
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796475600.0,
+      "published_iso": "2026-12-05 13:00 UTC",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "hash": "c6e82fbcc6d7c04d"
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796475067.0,
+      "published_iso": "2026-12-05 12:51 UTC",
+      "summary": "",
+      "hash": "21bf824d5c4dd378"
+    },
+    {
+      "title": "In-flight entertainment chickens out halfway to Doha",
+      "url": "https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1796473980.0,
+      "published_iso": "2026-12-05 12:33 UTC",
+      "summary": "Seatback game has merely 'stopped,' which sounds much better than crashing at 38,000 feet",
+      "hash": "51f0617f31d58d97"
+    },
+    {
+      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+      "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796472000.0,
+      "published_iso": "2026-12-05 12:00 UTC",
+      "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+      "hash": "201eb74a4eeccefc"
+    },
+    {
+      "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796472000.0,
+      "published_iso": "2026-12-05 12:00 UTC",
+      "summary": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
+      "hash": "fe9ed5d4b179eb0b"
+    },
+    {
+      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "url": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1796454000.0,
+      "published_iso": "2026-12-05 07:00 UTC",
+      "summary": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "hash": "6521bb34d31c15f0"
+    },
+    {
+      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796449320.0,
+      "published_iso": "2026-12-05 05:42 UTC",
+      "summary": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and rec...",
+      "hash": "83ef7335154539dc"
+    },
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -432,105 +663,6 @@
       "published_iso": "2026-12-04 12:00 UTC",
       "summary": "CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents increase the volume of code being produced. By Craig Risi",
       "hash": "874be4a2c803487d"
-    },
-    {
-      "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
-      "url": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796384160.0,
-      "published_iso": "2026-12-04 11:36 UTC",
-      "summary": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
-      "hash": "c1728bddee53792f"
-    },
-    {
-      "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
-      "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796380380.0,
-      "published_iso": "2026-12-04 10:33 UTC",
-      "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
-      "hash": "3d099fb60802e5d0"
-    },
-    {
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1796378400.0,
-      "published_iso": "2026-12-04 10:00 UTC",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to t...",
-      "hash": "72b6645a9cfd86ae"
-    },
-    {
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1796378400.0,
-      "published_iso": "2026-12-04 10:00 UTC",
-      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s...",
-      "hash": "2ccf7440f3aa5f98"
-    },
-    {
-      "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
-      "url": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1796373957.0,
-      "published_iso": "2026-12-04 08:45 UTC",
-      "summary": "",
-      "hash": "2716b09334742009"
-    },
-    {
-      "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
-      "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1796360446.0,
-      "published_iso": "2026-12-04 05:00 UTC",
-      "summary": "",
-      "hash": "11b525f1daac1aa6"
-    },
-    {
-      "title": "13 cybersecurity startups to watch, according to VCs",
-      "url": "https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1796360418.0,
-      "published_iso": "2026-12-04 05:00 UTC",
-      "summary": "",
-      "hash": "32b12fcdd0e660b7"
-    },
-    {
-      "title": "NixOS 26.11 released",
-      "url": "https://lwn.net/Articles/1111447/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1796341804.0,
-      "published_iso": "2026-12-03 23:50 UTC",
-      "summary": "Version 26.11 of the NixOS distribution has been released. This release includes 8,486 new packages, on top of the 23,965 existing packages that have been updated. Significant updates include GNOME 51 and GCC 16.",
-      "hash": "c14a43d084b970fc"
-    },
-    {
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-      "source": "Ars Technica",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796326082.0,
-      "published_iso": "2026-12-03 19:28 UTC",
-      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "hash": "870295f40c4ed73b"
     }
   ]
 }
