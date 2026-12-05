@@ -51,6 +51,14 @@ PROMO_RE = re.compile(
     r"\b(black friday|cyber monday|best deals?|save \$?\d+|% off|percent off|discount code|gift guide|sponsored|promo code|buying guide)\b",
     re.I,
 )
+SLOP_RE = re.compile(
+    r"\b(sponsors-only|podcast episode|weekly roundup|deal of the day|horoscope|sweepstakes|giveaway)\b"
+    r"|^\s*(release\s+)?v?\d+\.\d+\.\d+(\s*\(lts\))?\s*$",
+    re.I,
+)
+AGGREGATOR_SOURCES = {"Hacker News", "Lobste.rs"}
+MAX_QUEUE_ITEMS = 60
+MAX_NEW_PER_SOURCE = 2
 
 
 def strip_html(raw: str, max_chars: int = 320) -> str:
@@ -162,6 +170,61 @@ def dedupe_items(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     return deduped
 
 
+def _norm_title(title: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+
+
+def review_news_item(
+    item: Dict[str, Any],
+    seen_hashes: Set[str],
+    seen_titles: Set[str],
+    per_source_new: Dict[str, int],
+) -> bool:
+    """Content Reviewer gate: reject duplicates, promo/AI slop, and thin blurbs."""
+    item_hash = item.get("hash", "")
+    title = item.get("title", "")
+    norm = _norm_title(title)
+    source = item.get("source", "")
+    if not item_hash or not title or item_hash in seen_hashes or norm in seen_titles:
+        return False
+    if PROMO_RE.search(title) or SLOP_RE.search(title):
+        return False
+    summary = item.get("summary", "").strip()
+    if source not in AGGREGATOR_SOURCES and len(summary) < 35 and len(items_context := title) < 45:
+        return False
+    if source not in AGGREGATOR_SOURCES and summary and len(summary) < 25:
+        return False
+    if per_source_new.get(source, 0) >= MAX_NEW_PER_SOURCE:
+        return False
+    return True
+
+
+def enqueue_news_items(
+    prev_items: List[Dict[str, Any]],
+    fresh_items: List[Dict[str, Any]],
+    max_items: int = MAX_QUEUE_ITEMS,
+) -> List[Dict[str, Any]]:
+    """Preserve existing queue and enqueue only newly approved relevant items."""
+    valid_prev = [it for it in prev_items if isinstance(it, dict) and it.get("hash") and it.get("title")]
+    seen_hashes = {it["hash"] for it in valid_prev}
+    seen_titles = {_norm_title(it["title"]) for it in valid_prev}
+    per_source_new: Dict[str, int] = {}
+    approved_new: List[Dict[str, Any]] = []
+
+    for item in sorted(fresh_items, key=lambda entry: entry.get("published_ts", 0), reverse=True):
+        if not review_news_item(item, seen_hashes, seen_titles, per_source_new):
+            continue
+        seen_hashes.add(item["hash"])
+        seen_titles.add(_norm_title(item["title"]))
+        src = item.get("source", "")
+        per_source_new[src] = per_source_new.get(src, 0) + 1
+        approved_new.append(item)
+
+    merged = approved_new + valid_prev
+    merged.sort(key=lambda entry: entry.get("published_ts", 0), reverse=True)
+    return merged[:max_items]
+
+
 def main(out_path: Path | None = None):
     items: List[Dict[str, Any]] = []
     feeds_ok = 0
@@ -191,6 +254,9 @@ def main(out_path: Path | None = None):
         except Exception:
             prev = {}
 
+    prev_items = prev.get("items", []) if isinstance(prev.get("items"), list) else []
+    queued = enqueue_news_items(prev_items, deduped, MAX_QUEUE_ITEMS) if prev_items else deduped[:MAX_QUEUE_ITEMS]
+
     updated_at = datetime.datetime.now(datetime.timezone.utc)
     highlights = current_highlights(prev.get("highlights", []), updated_at)
     payload = {
@@ -198,7 +264,7 @@ def main(out_path: Path | None = None):
         "feeds_ok": feeds_ok,
         "feeds_total": len(FEEDS),
         "highlights": highlights,
-        "items": deduped[:48],
+        "items": queued,
     }
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Updated {out_path}: feeds_ok={feeds_ok}/{len(FEEDS)}, items={len(payload['items'])}")
