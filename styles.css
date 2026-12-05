@@ -231,6 +231,7 @@ footer :focus-visible { outline-color: #d6ff3d; }
 .za-at { padding: 0 4px 0 11px; font: 600 14px var(--mono, monospace); color: var(--muted, #666); }
 .za-handle-wrap .za-input { border: 0; padding-left: 2px; }
 .za-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
   padding: 9px 14px; border: 1px solid var(--line, #dedad0); background: var(--paper, #fff);
   color: var(--ink, #141413); font: 600 12.5px var(--mono, monospace); cursor: pointer;
 }
@@ -238,7 +239,19 @@ footer :focus-visible { outline-color: #d6ff3d; }
 .za-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 .za-btn-primary { background: var(--ink, #141413); color: var(--paper, #fff); border-color: var(--ink, #141413); }
 .za-btn-primary:hover:not(:disabled) { opacity: 0.9; }
-.za-btn-google { background: var(--bg, #f4f2ec); }
+.za-btn-google { width: 100%; background: var(--bg, #f4f2ec); }
+.za-google-icon { flex: none; }
+.za-tabs {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 4px;
+  margin-bottom: 16px; border: 1px solid var(--line, #dedad0); background: var(--bg, #f4f2ec);
+}
+.za-tabs button {
+  padding: 7px 12px; border: 0; background: transparent; cursor: pointer;
+  color: var(--muted, #666); font: 600 12px var(--mono, monospace);
+}
+.za-tabs button[aria-selected="true"] {
+  background: var(--paper, #fff); color: var(--ink, #141413);
+}
 .za-divider { display: flex; align-items: center; gap: 10px; font: 11px var(--mono, monospace); color: var(--muted, #666); text-transform: uppercase; }
 .za-divider::before, .za-divider::after { content: ''; flex: 1; height: 1px; background: var(--line, #dedad0); }
 .za-actions { display: flex; gap: 10px; }
