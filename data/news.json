@@ -1,9 +1,174 @@
 {
-  "updated_at": "2026-12-06 13:22 UTC",
+  "updated_at": "2026-12-06 22:46 UTC",
   "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796593369.0,
+      "published_iso": "2026-12-06 21:42 UTC",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "hash": "ada9c56cad5a09a2"
+    },
+    {
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1796592936.0,
+      "published_iso": "2026-12-06 21:35 UTC",
+      "summary": "",
+      "hash": "f64db4179e5c07b2"
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796591020.0,
+      "published_iso": "2026-12-06 21:03 UTC",
+      "summary": "This was probably inevitable.",
+      "hash": "a8642312561aa063"
+    },
+    {
+      "title": "Expert commentaries on AI-generated mathematical proofs",
+      "url": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1796589444.0,
+      "published_iso": "2026-12-06 20:37 UTC",
+      "summary": "",
+      "hash": "b6760819101a6bd0"
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796588496.0,
+      "published_iso": "2026-12-06 20:21 UTC",
+      "summary": "",
+      "hash": "51f17c9e819cda79"
+    },
+    {
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796587620.0,
+      "published_iso": "2026-12-06 20:07 UTC",
+      "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workl...",
+      "hash": "c8055f802195ade9"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796584319.0,
+      "published_iso": "2026-12-06 19:11 UTC",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the compan...",
+      "hash": "2d5f451276cd678e"
+    },
+    {
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796581527.0,
+      "published_iso": "2026-12-06 18:25 UTC",
+      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical...",
+      "hash": "ead0e370247757cf"
+    },
+    {
+      "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+      "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796580600.0,
+      "published_iso": "2026-12-06 18:10 UTC",
+      "summary": "Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and destinations in one unified solution, rather than relying on separate tools. PG Proxy operates in front of thousands of...",
+      "hash": "5f3d28f7ee02eb38"
+    },
+    {
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796579044.0,
+      "published_iso": "2026-12-06 17:44 UTC",
+      "summary": "",
+      "hash": "5c733edd29146eb1"
+    },
+    {
+      "title": "Todd Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang",
+      "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1796575793.0,
+      "published_iso": "2026-12-06 16:49 UTC",
+      "summary": "US Attorney General Todd Blanche said on Sunday that the Justice Department has no evidence of a crime by Nvidia or its CEO, Jensen Huang. He also said the department is investigating the company, but not over any crime it may have committed. Blanche made the comments on ABC News’ “This Week”, wh...",
+      "hash": "bb010c2e574d3580"
+    },
+    {
+      "title": "YouTube stops paying subscription royalties for fully AI-made music",
+      "url": "https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1796574807.0,
+      "published_iso": "2026-12-06 16:33 UTC",
+      "summary": "YouTube has stopped paying subscription royalties for music made entirely by AI. Fully AI-generated songs can still earn advertising money. They no longer get a share of what fans pay for YouTube Music and YouTube Premium. The company announced the change on Friday in a blog post. Its author, Wal...",
+      "hash": "7d8ac0ca506e3317"
+    },
+    {
+      "title": "The migration pattern that turns rollback into a config change, not a fire drill",
+      "url": "https://thenewstack.io/compute-pointer-migration-rollback/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1796574600.0,
+      "published_iso": "2026-12-06 16:30 UTC",
+      "summary": "Every data platform migration has the same hidden variable: the cost of a bad rollback. That one number — how The post The migration pattern that turns rollback into a config change, not a fire drill appeared first on The New Stack .",
+      "hash": "c977ac93a70863d8"
+    },
+    {
+      "title": "Try again, please: Why coding agents should go back and check their work.",
+      "url": "https://thenewstack.io/coding-agents-try-again/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1796572800.0,
+      "published_iso": "2026-12-06 16:00 UTC",
+      "summary": "If at first you don’t succeed, try, try again. It’s a saying so old that nobody is quite sure who The post Try again, please: Why coding agents should go back and check their work. appeared first on The New Stack .",
+      "hash": "a76d8a453f50d388"
+    },
+    {
+      "title": "Five more stable kernel updates",
+      "url": "https://lwn.net/Articles/1111654/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1796569789.0,
+      "published_iso": "2026-12-06 15:09 UTC",
+      "summary": "The 7.3.8 , 6.18.67 , 6.12.121 , 6.6.164 , and 6.1.194 stable kernel updates have been released; each contains another large set of important fixes.",
+      "hash": "5465081e88a59d9a"
+    },
     {
       "title": "There are too many yearly app recaps",
       "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
@@ -58,6 +223,28 @@
       "published_iso": "2026-12-06 11:30 UTC",
       "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
       "hash": "5e099775ac42ce17"
+    },
+    {
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "url": "https://www.wired.com/review/akai-mpc-sample/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796555100.0,
+      "published_iso": "2026-12-06 11:05 UTC",
+      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "hash": "d31a3933b69126ec"
+    },
+    {
+      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796553000.0,
+      "published_iso": "2026-12-06 10:30 UTC",
+      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+      "hash": "a67188de40440ff3"
     },
     {
       "title": "How we sped up Forester by 10x",
@@ -476,193 +663,6 @@
       "published_iso": "2026-12-05 11:00 UTC",
       "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
       "hash": "937609a31bc90a08"
-    },
-    {
-      "title": "MPs probe the price of Britain's AI infrastructure ambitions",
-      "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1796462640.0,
-      "published_iso": "2026-12-05 09:24 UTC",
-      "summary": "Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities",
-      "hash": "358a043aa851e727"
-    },
-    {
-      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-      "url": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1796454000.0,
-      "published_iso": "2026-12-05 07:00 UTC",
-      "summary": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
-      "hash": "6521bb34d31c15f0"
-    },
-    {
-      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
-      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796449320.0,
-      "published_iso": "2026-12-05 05:42 UTC",
-      "summary": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and rec...",
-      "hash": "83ef7335154539dc"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796429687.0,
-      "published_iso": "2026-12-05 00:14 UTC",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "hash": "d60c96e50bc49186"
-    },
-    {
-      "title": "Introducing TanStack Oracles",
-      "url": "https://tanstack.com/blog/introducing-tanstack-oracles",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796427910.0,
-      "published_iso": "2026-12-04 23:45 UTC",
-      "summary": "",
-      "hash": "ebea4c45d9318fe5"
-    },
-    {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796427155.0,
-      "published_iso": "2026-12-04 23:32 UTC",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling i...",
-      "hash": "c8b185903fcb4319"
-    },
-    {
-      "title": "ZX Spectrum Next: why the Speccy still has a future",
-      "url": "https://www.spritefountain.com/zx-spectrum-next/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796426299.0,
-      "published_iso": "2026-12-04 23:18 UTC",
-      "summary": "",
-      "hash": "0812069e364f03c7"
-    },
-    {
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796425048.0,
-      "published_iso": "2026-12-04 22:57 UTC",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm C...",
-      "hash": "17eb56105b51698a"
-    },
-    {
-      "title": "Drugs aren’t good for everyone",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796425034.0,
-      "published_iso": "2026-12-04 22:57 UTC",
-      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
-      "hash": "ee843bdf93a5e4a7"
-    },
-    {
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796422933.0,
-      "published_iso": "2026-12-04 22:22 UTC",
-      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "hash": "de0156b7527fd480"
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796422055.0,
-      "published_iso": "2026-12-04 22:07 UTC",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "hash": "8f8f6c91d5e9bb95"
-    },
-    {
-      "title": "Package Conflict Management and Build System Documentation",
-      "url": "https://ziglang.org/devlog/2026/#2026-12-04",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796421051.0,
-      "published_iso": "2026-12-04 21:50 UTC",
-      "summary": "",
-      "hash": "8a4698aadfce6139"
-    },
-    {
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796420556.0,
-      "published_iso": "2026-12-04 21:42 UTC",
-      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exp...",
-      "hash": "b0bcdf9d8c3045b2"
-    },
-    {
-      "title": "What keeps CTOs up at night? An AI agent’s next move.",
-      "url": "https://thenewstack.io/kubernetes-ai-agent-approvals/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1796420173.0,
-      "published_iso": "2026-12-04 21:36 UTC",
-      "summary": "The Kubernetes dashboard is green. The customer record is gone. For a CTO running AI agents in production, the question The post What keeps CTOs up at night? An AI agent’s next move. appeared first on The New Stack .",
-      "hash": "1319921a69f62ec9"
-    },
-    {
-      "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
-      "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796419804.0,
-      "published_iso": "2026-12-04 21:30 UTC",
-      "summary": "",
-      "hash": "4423846a976058ec"
-    },
-    {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796419529.0,
-      "published_iso": "2026-12-04 21:25 UTC",
-      "summary": "",
-      "hash": "662513d50a826ce6"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796418162.0,
-      "published_iso": "2026-12-04 21:02 UTC",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "hash": "650adfef360907d5"
     }
   ]
 }
