@@ -58,10 +58,10 @@ class FeedParserTests(unittest.TestCase):
 
     def test_committed_news_json_matches_portal_contract(self):
         payload = json.loads((ROOT / "data" / "news.json").read_text(encoding="utf-8"))
-        self.assertTrue({"updated_at", "feeds_ok", "feeds_total", "highlights", "items"} <= payload.keys())
+        self.assertLessEqual({"updated_at", "feeds_ok", "feeds_total", "highlights", "items"}, payload.keys())
         for item in payload["items"]:
             with self.subTest(item=item.get("id", item.get("title"))):
-                self.assertTrue({"title", "url", "source", "region", "category", "published_iso", "summary"} <= item.keys())
+                self.assertLessEqual({"title", "url", "source", "region", "category", "published_iso", "summary"}, item.keys())
 
 
 if __name__ == "__main__":

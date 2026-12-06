@@ -46,7 +46,7 @@
   }
 
   function clearNode(node) {
-    while (node.firstChild) node.removeChild(node.firstChild);
+    node.replaceChildren();
   }
 
   function createGoogleIcon() {
@@ -82,10 +82,10 @@
   }
 
   async function api(path, opts = {}, overrideToken = '') {
-    const headers = Object.assign({ 'Content-Type': 'application/json' }, opts.headers || {});
+    const headers = { 'Content-Type': 'application/json', ...(opts.headers || {}) };
     const tok = overrideToken || store.get(localStorage, TOKEN_KEY);
     if (tok) headers.Authorization = `Bearer ${tok}`;
-    const res = await fetch(`${AUTH_API}${path}`, Object.assign({}, opts, { headers }));
+    const res = await fetch(`${AUTH_API}${path}`, { ...opts, headers });
     const data = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(data.detail || `Erro ${res.status}`);
     return data;
@@ -151,7 +151,7 @@
       clearTimeout(checkTimer);
       checkTimer = setTimeout(async () => {
         const clean = inputEl.value.trim().toLowerCase();
-        if (currentUser && currentUser.handle && clean === currentUser.handle.toLowerCase()) {
+        if (currentUser?.handle && clean === currentUser.handle.toLowerCase()) {
           statusEl.textContent = 'Seu @handle atual.';
           statusEl.className = 'za-msg ok';
           return;
@@ -468,58 +468,49 @@
     backdrop.hidden = false;
   }
 
-  async function handleCallbacks() {
-    if (location.origin === SSO_BROKER_ORIGIN) {
-      const sp = new URLSearchParams(location.search);
-      const reqSso = sp.get('za_sso');
-      if (reqSso && ALLOWED_SSO_ORIGINS.has(reqSso)) {
-        history.replaceState(null, '', location.pathname);
-        startGoogleSignIn(reqSso);
-        return 'redirecting';
-      }
-    }
+  function maybeBrokerRedirect() {
+    if (location.origin !== SSO_BROKER_ORIGIN) return false;
+    const reqSso = new URLSearchParams(location.search).get('za_sso');
+    if (!reqSso || !ALLOWED_SSO_ORIGINS.has(reqSso)) return false;
+    history.replaceState(null, '', location.pathname);
+    startGoogleSignIn(reqSso);
+    return true;
+  }
 
-    const params = new URLSearchParams(location.hash.slice(1));
-    if (params.has('auth_code')) {
-      const code = params.get('auth_code');
-      history.replaceState(null, '', location.pathname + location.search);
-      try {
-        const res = await api('/api/session/exchange', {
-          method: 'POST',
-          body: JSON.stringify({ code }),
-        });
-        store.set(localStorage, TOKEN_KEY, res.token);
-        currentUser = res.user;
-        renderButton(false);
-        if (currentUser.needs_onboarding) openProfileModal();
-        return 'ok';
-      } catch (err) {
-        lastAuthError = err.message || 'Sessão expirada ao retornar do Google.';
-        return 'failed';
-      }
-    }
-
-    if (params.has('auth_error')) {
-      lastAuthError = params.get('auth_error') || 'Falha na autenticação Google.';
-      history.replaceState(null, '', location.pathname + location.search);
+  async function exchangeAuthCode(code) {
+    history.replaceState(null, '', location.pathname + location.search);
+    try {
+      const res = await api('/api/session/exchange', {
+        method: 'POST',
+        body: JSON.stringify({ code }),
+      });
+      store.set(localStorage, TOKEN_KEY, res.token);
+      currentUser = res.user;
+      renderButton(false);
+      if (currentUser.needs_onboarding) openProfileModal();
+      return 'ok';
+    } catch (err) {
+      lastAuthError = err.message || 'Sessão expirada ao retornar do Google.';
       return 'failed';
     }
+  }
 
-    if (!params.has('id_token') && !params.has('error')) return 'none';
-    history.replaceState(null, '', location.pathname + location.search);
-
+  function readSavedFlow() {
     const rawFlow = store.get(sessionStorage, FLOW_KEY);
     store.drop(sessionStorage, FLOW_KEY);
-    let flow = null;
-    try { flow = JSON.parse(rawFlow); } catch { flow = null; }
+    try { return JSON.parse(rawFlow); } catch { return null; }
+  }
 
-    const returnOrigin = (flow && flow.returnOrigin && ALLOWED_SSO_ORIGINS.has(flow.returnOrigin))
+  async function verifyGoogleCallback(params) {
+    history.replaceState(null, '', location.pathname + location.search);
+    const flow = readSavedFlow();
+    const returnOrigin = (flow?.returnOrigin && ALLOWED_SSO_ORIGINS.has(flow.returnOrigin))
       ? flow.returnOrigin
       : location.origin;
 
     try {
       if (params.has('error')) throw new Error(params.get('error'));
-      if (!flow || params.get('state') !== flow.state) throw new Error('Estado de autenticação inválido');
+      if (params.get('state') !== flow?.state) throw new Error('Estado de autenticação inválido');
       const res = await api('/api/oauth/google/verify', {
         method: 'POST',
         body: JSON.stringify({ id_token: params.get('id_token'), nonce: flow.nonce }),
@@ -544,6 +535,19 @@
       lastAuthError = err.message || 'Login Google falhou.';
       return 'failed';
     }
+  }
+
+  async function handleCallbacks() {
+    if (maybeBrokerRedirect()) return 'redirecting';
+    const params = new URLSearchParams(location.hash.slice(1));
+    if (params.has('auth_code')) return exchangeAuthCode(params.get('auth_code'));
+    if (params.has('auth_error')) {
+      lastAuthError = params.get('auth_error') || 'Falha na autenticação Google.';
+      history.replaceState(null, '', location.pathname + location.search);
+      return 'failed';
+    }
+    if (!params.has('id_token') && !params.has('error')) return 'none';
+    return verifyGoogleCallback(params);
   }
 
   document.addEventListener('click', (event) => {

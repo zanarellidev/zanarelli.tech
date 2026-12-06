@@ -47,7 +47,7 @@ class AccessibilityTests(unittest.TestCase):
 
     def test_keyboard_focus_and_toggle_states_are_exposed(self):
         self.assertIn(":focus-visible", CSS)
-        self.assertIn('role="status" aria-live="polite"', HTML)
+        self.assertIn('<output id="updated" aria-live="polite">', HTML)
         self.assertIn('id="wireCount" aria-live="polite" aria-atomic="true"', HTML)
         self.assertIn('id="themeBtn" type="button" aria-label="Alternar tema" aria-pressed="false"', HTML)
         self.assertIn("b.setAttribute('aria-pressed', String(active));", APP)

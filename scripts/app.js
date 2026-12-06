@@ -13,7 +13,7 @@ const SECTIONS = {
   software: ['software', 'research', 'architecture', 'engineering'],
   cloud: ['cloud', 'infra', 'systems']
 };
-const REGIONS = ['eua', 'europa', 'global'];
+const REGIONS = new Set(['eua', 'europa', 'global']);
 const LABELS = { tech: 'Mercado', software: 'Software e IA', cloud: 'Cloud e infra', saved: 'Salvos' };
 // Front page bands: how many stories each shows and which ones get a large cover.
 const BANDS = [
@@ -66,7 +66,7 @@ function isCurrentHighlight(highlight, now = Date.now()) {
   return Number.isFinite(highlightedAt) && age >= 0 && age <= HIGHLIGHT_TTL_MS;
 }
 function dayLabel(date) {
-  if (isNaN(date)) return 'Sem data';
+  if (Number.isNaN(date.getTime())) return 'Sem data';
   const midnight = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
   const days = Math.round((midnight(new Date()) - midnight(date)) / 864e5);
   if (days === 0) return 'Hoje';
@@ -100,7 +100,7 @@ function readUrl() {
   const params = new URLSearchParams(location.search);
   for (const [key, name] of Object.entries(PARAMS)) state[key] = params.get(name) || '';
   if (state.section !== 'saved' && !Object.hasOwn(SECTIONS, state.section)) state.section = '';
-  if (!REGIONS.includes(state.region)) state.region = '';
+  if (!REGIONS.has(state.region)) state.region = '';
   if (state.view !== 'todas') state.view = '';
 }
 function writeUrl() {
@@ -124,9 +124,9 @@ function matches(item) {
 }
 const filtered = () => Boolean(state.section || state.region || state.source || state.q.trim() || state.view);
 
-const clock = (date) => (isNaN(date) ? '' : date.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }));
+const clock = (date) => (Number.isNaN(date.getTime()) ? '' : date.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }));
 function age(date) {
-  if (isNaN(date)) return '';
+  if (Number.isNaN(date.getTime())) return '';
   const minutes = Math.max(0, Math.round((Date.now() - date) / 60000));
   if (minutes < 60) return `há ${minutes} min`;
   const hours = Math.round(minutes / 60);
@@ -385,7 +385,7 @@ async function load() {
     DATA = await response.json();
     loaded = true;
     const updated = publishedAt({ published_iso: DATA.updated_at });
-    if (!isNaN(updated)) {
+    if (!Number.isNaN(updated.getTime())) {
       const when = updated.toLocaleString('pt-BR', { dateStyle: 'long', timeStyle: 'short' });
       $('updated').textContent = `Atualizado em ${when} · ${DATA.feeds_ok} de ${DATA.feeds_total} fontes`;
     }
@@ -397,4 +397,4 @@ async function load() {
 
 readUrl();
 render();
-load();
+void load();

@@ -22,6 +22,8 @@ import feedparser
 
 USER_AGENT = "ZanarelliTechPortal/1.0 (+https://zanarelli.tech)"
 HIGHLIGHT_TTL = datetime.timedelta(hours=48)
+HACKER_NEWS = "Hacker News"
+REGION_US_GLOBAL = "EUA/Global"
 
 FEEDS = [
     {"name": "Ars Technica", "region": "EUA", "category": "tech", "url": "https://feeds.arstechnica.com/arstechnica/technology-lab"},
@@ -30,15 +32,15 @@ FEEDS = [
     {"name": "MIT Tech Review", "region": "EUA", "category": "research", "url": "https://www.technologyreview.com/feed/"},
     {"name": "IEEE Spectrum", "region": "EUA", "category": "engineering", "url": "https://spectrum.ieee.org/feeds/feed.rss"},
     {"name": "Wired", "region": "EUA", "category": "tech", "url": "https://www.wired.com/feed/rss"},
-    {"name": "Hacker News", "region": "EUA/Global", "category": "software", "url": "https://hnrss.org/frontpage?points=150"},
+    {"name": HACKER_NEWS, "region": REGION_US_GLOBAL, "category": "software", "url": "https://hnrss.org/frontpage?points=150"},
     {"name": "Lobste.rs", "region": "Global", "category": "software", "url": "https://lobste.rs/rss"},
-    {"name": "InfoQ", "region": "EUA/Global", "category": "software", "url": "https://feed.infoq.com/"},
+    {"name": "InfoQ", "region": REGION_US_GLOBAL, "category": "software", "url": "https://feed.infoq.com/"},
     {"name": "The New Stack", "region": "EUA", "category": "cloud", "url": "https://thenewstack.io/feed/"},
     {"name": "CNCF Blog", "region": "Global", "category": "cloud", "url": "https://www.cncf.io/blog/feed/"},
     {"name": "GitHub Blog", "region": "EUA", "category": "software", "url": "https://github.blog/feed/"},
     {"name": "Cloudflare Blog", "region": "EUA", "category": "infra", "url": "https://blog.cloudflare.com/rss/"},
     {"name": "Pragmatic Engineer", "region": "Europa/Global", "category": "software", "url": "https://newsletter.pragmaticengineer.com/feed"},
-    {"name": "Martin Fowler", "region": "EUA/Global", "category": "architecture", "url": "https://martinfowler.com/feed.atom"},
+    {"name": "Martin Fowler", "region": REGION_US_GLOBAL, "category": "architecture", "url": "https://martinfowler.com/feed.atom"},
     {"name": "LWN.net", "region": "EUA/Europa", "category": "systems", "url": "https://lwn.net/headlines/rss"},
     {"name": "The Register", "region": "Europa (UK)", "category": "tech", "url": "https://www.theregister.com/headlines.atom"},
     {"name": "Sifted", "region": "Europa", "category": "tech", "url": "https://sifted.eu/feed"},
@@ -56,7 +58,7 @@ SLOP_RE = re.compile(
     r"|^\s*(release\s+)?v?\d+\.\d+\.\d+(\s*\(lts\))?\s*$",
     re.I,
 )
-AGGREGATOR_SOURCES = {"Hacker News", "Lobste.rs"}
+AGGREGATOR_SOURCES = {HACKER_NEWS, "Lobste.rs"}
 MAX_QUEUE_ITEMS = 60
 MAX_NEW_PER_SOURCE = 2
 
@@ -190,7 +192,7 @@ def review_news_item(
     if PROMO_RE.search(title) or SLOP_RE.search(title):
         return False
     summary = item.get("summary", "").strip()
-    if source not in AGGREGATOR_SOURCES and len(summary) < 35 and len(items_context := title) < 45:
+    if source not in AGGREGATOR_SOURCES and len(summary) < 35 and len(title) < 45:
         return False
     if source not in AGGREGATOR_SOURCES and summary and len(summary) < 25:
         return False

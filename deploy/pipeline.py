@@ -30,6 +30,7 @@ from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = "deploy/site.json"
+HTTPS_PREFIX = "https://"
 TAG = re.compile(r"^v\d{4}\.\d{2}\.\d{2}\.\d+$")
 # Never published from the manifest and never touched by a rollback.
 PROTECTED = {".git", ".github", "data", "deploy"}
@@ -156,7 +157,7 @@ def check_data(path: Path, rules: dict) -> list[str]:
         missing = [key for key in rules.get("item_keys", []) if not (isinstance(item, dict) and item.get(key))]
         if missing:
             problems.append(f"{path.name}: item {index} lacks {', '.join(missing)}")
-        elif not str(item.get("url", "")).startswith(("https://", "http://")):
+        elif not str(item.get("url", "")).startswith((HTTPS_PREFIX, "http://")):
             problems.append(f"{path.name}: item {index} has a non-HTTP url")
     return problems
 
@@ -322,16 +323,16 @@ def audit(url: str) -> None:
     # Plain HTTP on purpose: the check is that it redirects.
     request = urllib.request.Request(f"http://{host}/", headers={"User-Agent": "site-pipeline"})  # NOSONAR
     with urllib.request.urlopen(request, timeout=20) as response:
-        if not response.geturl().startswith("https://"):
+        if not response.geturl().startswith(HTTPS_PREFIX):
             problems.append("plain HTTP is not redirected to HTTPS")
     if (days := certificate_days_left(host)) < 14:
         problems.append(f"certificate expires in {days:.0f} days")
     scanner = PageScanner()
-    scanner.feed(fetch(f"https://{host}/").decode("utf-8"))
+    scanner.feed(fetch(f"{HTTPS_PREFIX}{host}/").decode("utf-8"))
     problems += scanner.problems
     if "default-src 'none'" not in scanner.policy or "unsafe-" in scanner.policy:
         problems.append("Content-Security-Policy is missing or permissive")
-    text = fetch(f"https://{host}/.well-known/security.txt").decode("utf-8")
+    text = fetch(f"{HTTPS_PREFIX}{host}/.well-known/security.txt").decode("utf-8")
     problems += security_txt_problems(text, datetime.datetime.now(datetime.timezone.utc))
     if problems:
         raise PipelineError("\n".join(problems))
@@ -346,32 +347,39 @@ def http_probe(url: str, method: str = "GET", body: bytes | None = None, headers
         return error.code, {k.lower(): v for k, v in error.headers.items()}, error.read()
 
 
-def audit_auth(url: str = "https://auth.zanarelli.dev") -> None:
-    """Verify TLS, security headers, CORS, and error handling of the identity service."""
-    base = url.rstrip("/")
-    host = urllib.parse.urlsplit(base).hostname
+def _check_auth_transport(host: str) -> list[str]:
     problems = []
     # Plain HTTP on purpose: verify redirect to HTTPS.
     request = urllib.request.Request(f"http://{host}/health", headers={"User-Agent": "site-pipeline"})  # NOSONAR
     with urllib.request.urlopen(request, timeout=20) as response:
-        if not response.geturl().startswith("https://"):
+        if not response.geturl().startswith(HTTPS_PREFIX):
             problems.append("auth plain HTTP is not redirected to HTTPS")
     if (days := certificate_days_left(host)) < 14:
         problems.append(f"auth certificate expires in {days:.0f} days")
+    return problems
+
+
+def _check_auth_headers(headers: dict[str, str]) -> list[str]:
+    checks = [
+        ("max-age=" not in headers.get("strict-transport-security", ""), "auth missing Strict-Transport-Security"),
+        (headers.get("x-content-type-options", "").lower() != "nosniff", "auth missing X-Content-Type-Options: nosniff"),
+        (headers.get("x-frame-options", "").upper() != "DENY", "auth missing X-Frame-Options: DENY"),
+        (not headers.get("referrer-policy"), "auth missing Referrer-Policy"),
+        ("no-store" not in headers.get("cache-control", "").lower(), "auth missing Cache-Control: no-store"),
+    ]
+    return [msg for failed, msg in checks if failed]
+
+
+def audit_auth(url: str = "https://auth.zanarelli.dev") -> None:
+    """Verify TLS, security headers, CORS, and error handling of the identity service."""
+    base = url.rstrip("/")
+    host = urllib.parse.urlsplit(base).hostname
+    problems = _check_auth_transport(host)
 
     status, headers, raw = http_probe(f"{base}/health")
     if status != 200 or not json.loads(raw.decode("utf-8")).get("ok"):
         problems.append(f"auth /health unexpected response ({status})")
-    if "max-age=" not in headers.get("strict-transport-security", ""):
-        problems.append("auth missing Strict-Transport-Security")
-    if headers.get("x-content-type-options", "").lower() != "nosniff":
-        problems.append("auth missing X-Content-Type-Options: nosniff")
-    if headers.get("x-frame-options", "").upper() != "DENY":
-        problems.append("auth missing X-Frame-Options: DENY")
-    if not headers.get("referrer-policy"):
-        problems.append("auth missing Referrer-Policy")
-    if "no-store" not in headers.get("cache-control", "").lower():
-        problems.append("auth missing Cache-Control: no-store")
+    problems += _check_auth_headers(headers)
 
     v_status, _, _ = http_probe(
         f"{base}/api/oauth/google/verify",
