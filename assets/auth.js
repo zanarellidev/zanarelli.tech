@@ -2,11 +2,8 @@
   'use strict';
 
   const AUTH_API = 'https://auth.zanarelli.dev';
-  const GOOGLE_AUTH_URL = 'https://accounts.google.com/o/oauth2/v2/auth';
-  const SSO_BROKER_ORIGIN = 'https://zanarelli.tech';
   const ALLOWED_SSO_ORIGINS = new Set(['https://zanarelli.dev', 'https://zanarelli.tech']);
   const TOKEN_KEY = 'za_session_token';
-  const FLOW_KEY = 'za_google_flow';
 
   const meta = document.querySelector('meta[name="google-client-id"]');
   const googleClientId = meta ? meta.content.trim() : '';
@@ -27,8 +24,15 @@
     },
   };
 
-  const randomHex = () => Array.from(crypto.getRandomValues(new Uint8Array(16)),
-    (b) => b.toString(16).padStart(2, '0')).join('');
+  async function api(path, opts = {}, overrideToken = '') {
+    const headers = { 'Content-Type': 'application/json', ...opts.headers };
+    const tok = overrideToken || store.get(localStorage, TOKEN_KEY);
+    if (tok) headers.Authorization = `Bearer ${tok}`;
+    const res = await fetch(`${AUTH_API}${path}`, { ...opts, headers });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail || `Erro ${res.status}`);
+    return data;
+  }
 
   function el(tag, attrs = {}, children = []) {
     const node = document.createElement(tag);
@@ -82,7 +86,7 @@
   }
 
   async function api(path, opts = {}, overrideToken = '') {
-    const headers = { 'Content-Type': 'application/json', ...(opts.headers || {}) };
+    const headers = { 'Content-Type': 'application/json', ...opts.headers };
     const tok = overrideToken || store.get(localStorage, TOKEN_KEY);
     if (tok) headers.Authorization = `Bearer ${tok}`;
     const res = await fetch(`${AUTH_API}${path}`, { ...opts, headers });
@@ -128,22 +132,7 @@
   function startGoogleSignIn(returnOrigin) {
     if (!googleClientId) return;
     const targetOrigin = (returnOrigin && ALLOWED_SSO_ORIGINS.has(returnOrigin)) ? returnOrigin : location.origin;
-    if (location.origin !== SSO_BROKER_ORIGIN) {
-      location.assign(`${SSO_BROKER_ORIGIN}/?za_sso=${encodeURIComponent(location.origin)}`);
-      return;
-    }
-    const flow = { state: randomHex(), nonce: randomHex(), returnOrigin: targetOrigin };
-    store.set(sessionStorage, FLOW_KEY, JSON.stringify(flow));
-    const query = new URLSearchParams({
-      client_id: googleClientId,
-      redirect_uri: `${SSO_BROKER_ORIGIN}/`,
-      response_type: 'id_token',
-      scope: 'openid email profile',
-      state: flow.state,
-      nonce: flow.nonce,
-      prompt: 'select_account',
-    });
-    location.assign(`${GOOGLE_AUTH_URL}?${query}`);
+    location.assign(`${AUTH_API}/oauth/google/start?origin=${encodeURIComponent(targetOrigin)}`);
   }
 
   function wireHandleCheck(inputEl, statusEl) {
@@ -468,15 +457,6 @@
     backdrop.hidden = false;
   }
 
-  function maybeBrokerRedirect() {
-    if (location.origin !== SSO_BROKER_ORIGIN) return false;
-    const reqSso = new URLSearchParams(location.search).get('za_sso');
-    if (!reqSso || !ALLOWED_SSO_ORIGINS.has(reqSso)) return false;
-    history.replaceState(null, '', location.pathname);
-    startGoogleSignIn(reqSso);
-    return true;
-  }
-
   async function exchangeAuthCode(code) {
     history.replaceState(null, '', location.pathname + location.search);
     try {
@@ -495,50 +475,7 @@
     }
   }
 
-  function readSavedFlow() {
-    const rawFlow = store.get(sessionStorage, FLOW_KEY);
-    store.drop(sessionStorage, FLOW_KEY);
-    try { return JSON.parse(rawFlow); } catch { return null; }
-  }
-
-  async function verifyGoogleCallback(params) {
-    history.replaceState(null, '', location.pathname + location.search);
-    const flow = readSavedFlow();
-    const returnOrigin = (flow?.returnOrigin && ALLOWED_SSO_ORIGINS.has(flow.returnOrigin))
-      ? flow.returnOrigin
-      : location.origin;
-
-    try {
-      if (params.has('error')) throw new Error(params.get('error'));
-      if (params.get('state') !== flow?.state) throw new Error('Estado de autenticação inválido');
-      const res = await api('/api/oauth/google/verify', {
-        method: 'POST',
-        body: JSON.stringify({ id_token: params.get('id_token'), nonce: flow.nonce }),
-      });
-
-      if (returnOrigin !== location.origin) {
-        const handoff = await api('/api/session/handoff', { method: 'POST' }, res.token);
-        location.assign(`${returnOrigin}/#auth_code=${encodeURIComponent(handoff.code)}`);
-        return 'redirecting';
-      }
-
-      store.set(localStorage, TOKEN_KEY, res.token);
-      currentUser = res.user;
-      renderButton(false);
-      if (currentUser.needs_onboarding) openProfileModal();
-      return 'ok';
-    } catch (err) {
-      if (returnOrigin !== location.origin) {
-        location.assign(`${returnOrigin}/#auth_error=${encodeURIComponent(err.message || 'Falha no login Google')}`);
-        return 'redirecting';
-      }
-      lastAuthError = err.message || 'Login Google falhou.';
-      return 'failed';
-    }
-  }
-
   async function handleCallbacks() {
-    if (maybeBrokerRedirect()) return 'redirecting';
     const params = new URLSearchParams(location.hash.slice(1));
     if (params.has('auth_code')) return exchangeAuthCode(params.get('auth_code'));
     if (params.has('auth_error')) {
@@ -546,8 +483,7 @@
       history.replaceState(null, '', location.pathname + location.search);
       return 'failed';
     }
-    if (!params.has('id_token') && !params.has('error')) return 'none';
-    return verifyGoogleCallback(params);
+    return 'none';
   }
 
   document.addEventListener('click', (event) => {
