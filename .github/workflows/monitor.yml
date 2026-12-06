@@ -20,6 +20,8 @@ jobs:
           persist-credentials: false
       - name: HTTPS, certificate, CSP and security.txt
         run: python3 deploy/pipeline.py audit
+      - name: Identity backend (TLS, headers, CORS, error handling)
+        run: python3 deploy/pipeline.py audit-auth
       - name: OWASP ZAP baseline scan
         if: ${{ !cancelled() }}
         run: bash deploy/zap.sh "$(python3 -c 'import json; print(json.load(open("deploy/site.json"))["url"])')"

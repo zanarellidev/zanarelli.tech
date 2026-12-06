@@ -22,6 +22,7 @@ import sys
 import tempfile
 import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
@@ -336,6 +337,68 @@ def audit(url: str) -> None:
         raise PipelineError("\n".join(problems))
 
 
+def http_probe(url: str, method: str = "GET", body: bytes | None = None, headers: dict | None = None) -> tuple[int, dict[str, str], bytes]:
+    req = urllib.request.Request(url, data=body, method=method, headers={"User-Agent": "site-pipeline", **(headers or {})})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as response:
+            return response.status, {k.lower(): v for k, v in response.headers.items()}, response.read()
+    except urllib.error.HTTPError as error:
+        return error.code, {k.lower(): v for k, v in error.headers.items()}, error.read()
+
+
+def audit_auth(url: str = "https://auth.zanarelli.dev") -> None:
+    """Verify TLS, security headers, CORS, and error handling of the identity service."""
+    base = url.rstrip("/")
+    host = urllib.parse.urlsplit(base).hostname
+    problems = []
+    # Plain HTTP on purpose: verify redirect to HTTPS.
+    request = urllib.request.Request(f"http://{host}/health", headers={"User-Agent": "site-pipeline"})  # NOSONAR
+    with urllib.request.urlopen(request, timeout=20) as response:
+        if not response.geturl().startswith("https://"):
+            problems.append("auth plain HTTP is not redirected to HTTPS")
+    if (days := certificate_days_left(host)) < 14:
+        problems.append(f"auth certificate expires in {days:.0f} days")
+
+    status, headers, raw = http_probe(f"{base}/health")
+    if status != 200 or not json.loads(raw.decode("utf-8")).get("ok"):
+        problems.append(f"auth /health unexpected response ({status})")
+    if "max-age=" not in headers.get("strict-transport-security", ""):
+        problems.append("auth missing Strict-Transport-Security")
+    if headers.get("x-content-type-options", "").lower() != "nosniff":
+        problems.append("auth missing X-Content-Type-Options: nosniff")
+    if headers.get("x-frame-options", "").upper() != "DENY":
+        problems.append("auth missing X-Frame-Options: DENY")
+    if not headers.get("referrer-policy"):
+        problems.append("auth missing Referrer-Policy")
+    if "no-store" not in headers.get("cache-control", "").lower():
+        problems.append("auth missing Cache-Control: no-store")
+
+    v_status, _, _ = http_probe(
+        f"{base}/api/oauth/google/verify",
+        method="POST",
+        body=b'{"id_token":"invalid.jwt.token","nonce":"audit"}',
+        headers={"Content-Type": "application/json"},
+    )
+    if v_status != 401:
+        problems.append(f"auth /api/oauth/google/verify returned {v_status} on malformed token (expected 401)")
+
+    c_status, c_headers, _ = http_probe(
+        f"{base}/api/otp/request",
+        method="OPTIONS",
+        headers={"Origin": "https://evil.invalid", "Access-Control-Request-Method": "POST"},
+    )
+    if c_headers.get("access-control-allow-origin") or c_status == 200:
+        problems.append("auth CORS preflight allowed untrusted origin")
+
+    for hidden_path in ("/docs", "/openapi.json"):
+        h_status, _, _ = http_probe(f"{base}{hidden_path}")
+        if h_status != 404:
+            problems.append(f"auth {hidden_path} exposed ({h_status})")
+
+    if problems:
+        raise PipelineError("\n".join(problems))
+
+
 # --- versions and rollback -----------------------------------------------
 
 def versions(root: Path) -> list[str]:
@@ -396,6 +459,7 @@ COMMANDS = {
     "check-data": lambda args: require_valid_data(),
     "verify": lambda args: verify(load_config(ROOT)["url"], args.commit),
     "audit": lambda args: audit(load_config(ROOT)["url"]),
+    "audit-auth": lambda args: audit_auth(args.url),
     "sarif-gate": lambda args: require_no_findings(args.directory),
     "next-version": lambda args: print(next_version(ROOT)),
     "versions": lambda args: print("\n".join(versions(ROOT))),
@@ -410,6 +474,7 @@ def main(argv: list[str] | None = None) -> int:
         commands.add_parser(name).add_argument("out", nargs="?", default="_site")
     for name in ("check-data", "audit", "next-version", "versions"):
         commands.add_parser(name)
+    commands.add_parser("audit-auth").add_argument("url", nargs="?", default="https://auth.zanarelli.dev")
     commands.add_parser("verify").add_argument("commit")
     commands.add_parser("sarif-gate").add_argument("directory")
     commands.add_parser("rollback").add_argument("tag")

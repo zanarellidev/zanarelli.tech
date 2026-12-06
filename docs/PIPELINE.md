@@ -8,8 +8,8 @@ Este arquivo, `deploy/pipeline.py` e os workflows são iguais em `zanarelli.dev`
 
 | Workflow | Quando roda | O que faz |
 |---|---|---|
-| `security.yml` | pull request; chamado pelo deploy | CodeQL, revisão de dependências (PR), OWASP ZAP no build |
-| `monitor.yml` | semanal (segunda, 06:30 UTC); manual | audita e varre a produção |
+| `security.yml` | pull request; chamado pelo deploy | CodeQL (SAST), Gitleaks (segredos), pip-audit e zizmor (supply-chain), revisão de dependências (PR), OWASP ZAP no build |
+| `monitor.yml` | semanal (segunda, 06:30 UTC); manual | audita produção + backend `auth.zanarelli.dev` e varre com ZAP |
 | `ci.yml` | pull request; chamado pelo deploy | testes, sintaxe JavaScript, build, checagens estáticas, carga em Chrome headless |
 | `deploy.yml` | push em `main`; manual | CI, segurança, build, publicação no GitHub Pages, verificação do que está no ar, versão |
 | `feed.yml` | diário (18:10 UTC); manual | coleta, valida e commita os dados; depois chama o deploy |
@@ -72,8 +72,9 @@ python deploy/pipeline.py smoke
 | DAST: OWASP ZAP baseline (passivo) no build | `security.yml` | qualquer alerta não aceito em `deploy/zap-rules.tsv` |
 | Produção: HTTPS, certificado, CSP, `security.txt`, ZAP | `monitor.yml` | falha o workflow e notifica |
 | CSP restrita com Trusted Types | `index.html` | no navegador |
-| Segredos | secret scanning com push protection do GitHub | push |
-| Cadeia de suprimentos | actions por SHA, dependências por hash, imagem do ZAP por versão e digest | CI |
+| Segredos | secret scanning com push protection do GitHub + Gitleaks no CI (`security.yml`) | push e CI |
+| Cadeia de suprimentos | actions por SHA, dependências por hash (`pip-audit`), auditoria de workflows (`zizmor`), imagem do ZAP por versão e digest | CI |
+| Backend de Auth | `audit-auth` em `monitor.yml` (TLS, headers, CORS, 401 em JWT inválido, `/docs` oculto) | semanal e manual |
 
 Falso positivo do CodeQL: corrija o código ou suprima com justificativa; descartar o alerta na interface não libera o deploy. Alerta aceito do ZAP: acrescente a linha com o motivo. A imagem do ZAP é atualizada à mão em `deploy/zap.sh`.
 

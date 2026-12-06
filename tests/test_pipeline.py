@@ -5,6 +5,7 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from deploy import pipeline
 
@@ -195,6 +196,52 @@ class SecurityTests(unittest.TestCase):
         self.assertEqual(pipeline.security_txt_problems(good, now), [])
         self.assertEqual(len(pipeline.security_txt_problems("Expires: 2026-01-10T00:00:00Z\n", now)), 2)
         self.assertEqual(len(pipeline.security_txt_problems("Contact: x\nExpires: soon\n", now)), 1)
+
+    def test_audit_auth_validates_headers_cors_and_error_codes(self):
+        good_headers = {
+            "strict-transport-security": "max-age=31536000; includeSubDomains",
+            "x-content-type-options": "nosniff",
+            "x-frame-options": "DENY",
+            "referrer-policy": "no-referrer",
+            "cache-control": "no-store",
+        }
+        redir = mock.MagicMock()
+        redir.__enter__.return_value = redir
+        redir.geturl.return_value = "https://auth.example.invalid/health"
+
+        def fake_probe(url, method="GET", body=None, headers=None):
+            if url.endswith("/health"):
+                return 200, good_headers, b'{"ok":true}'
+            if url.endswith("/api/oauth/google/verify"):
+                return 401, good_headers, b'{"detail":"invalid"}'
+            if method == "OPTIONS":
+                return 400, {}, b"Disallowed CORS origin"
+            return 404, good_headers, b'{"detail":"Not Found"}'
+
+        with mock.patch.object(pipeline.urllib.request, "urlopen", return_value=redir), \
+             mock.patch.object(pipeline, "certificate_days_left", return_value=60.0), \
+             mock.patch.object(pipeline, "http_probe", side_effect=fake_probe):
+            pipeline.audit_auth("https://auth.example.invalid")
+
+        def bad_probe(url, method="GET", body=None, headers=None):
+            if url.endswith("/health"):
+                return 200, {}, b'{"ok":true}'
+            if url.endswith("/api/oauth/google/verify"):
+                return 500, {}, b"Internal Server Error"
+            if method == "OPTIONS":
+                return 200, {"access-control-allow-origin": "https://evil.invalid"}, b"OK"
+            return 200, {}, b"{}"
+
+        with mock.patch.object(pipeline.urllib.request, "urlopen", return_value=redir), \
+             mock.patch.object(pipeline, "certificate_days_left", return_value=60.0), \
+             mock.patch.object(pipeline, "http_probe", side_effect=bad_probe):
+            with self.assertRaises(pipeline.PipelineError) as caught:
+                pipeline.audit_auth("https://auth.example.invalid")
+            msg = str(caught.exception)
+            self.assertIn("Strict-Transport-Security", msg)
+            self.assertIn("returned 500", msg)
+            self.assertIn("CORS preflight", msg)
+            self.assertIn("/docs exposed", msg)
 
 
 class RepositoryTests(unittest.TestCase):
