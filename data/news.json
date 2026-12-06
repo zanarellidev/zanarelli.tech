@@ -1,9 +1,108 @@
 {
-  "updated_at": "2026-12-05 18:43 UTC",
+  "updated_at": "2026-12-06 01:40 UTC",
   "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796510807.0,
+      "published_iso": "2026-12-05 22:46 UTC",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play...",
+      "hash": "ea1ea82aff364a7e"
+    },
+    {
+      "title": "Why we fail to build software",
+      "url": "https://www.youtube.com/watch?v=vwCx2FraWYg",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1796510512.0,
+      "published_iso": "2026-12-05 22:41 UTC",
+      "summary": "",
+      "hash": "72f28014a0a68514"
+    },
+    {
+      "title": "eToro’s CEO thinks Bitcoin’s quantum problem is easy to fix. So he built the fix himself",
+      "url": "https://thenextweb.com/news/etoro-ceo-bitcoin-quantum-fix-bitcoin2x",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1796507792.0,
+      "published_iso": "2026-12-05 21:56 UTC",
+      "summary": "Yoni Assia has quietly put a post-quantum Bitcoin testnet on GitHub. The hard part, according to the project, isn’t the code. It’s getting Bitcoin to agree on anything. While Bitcoin Twitter spends another week arguing over whether quantum computers are an existential threat or VC-funded FUD, one...",
+      "hash": "73b43992b6c179e8"
+    },
+    {
+      "title": "NixOS deployment tool Colmena 0.6.0 released",
+      "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1796507691.0,
+      "published_iso": "2026-12-05 21:54 UTC",
+      "summary": "",
+      "hash": "0fbb58f7bfd97de3"
+    },
+    {
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796506639.0,
+      "published_iso": "2026-12-05 21:37 UTC",
+      "summary": "",
+      "hash": "9b19ef1c35463f0d"
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796506311.0,
+      "published_iso": "2026-12-05 21:31 UTC",
+      "summary": "",
+      "hash": "3b7e52c6250a3ce2"
+    },
+    {
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796504157.0,
+      "published_iso": "2026-12-05 20:55 UTC",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
+      "hash": "3579eb256111758c"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796502160.0,
+      "published_iso": "2026-12-05 20:22 UTC",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "hash": "c8965f9fc3a845c3"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796496663.0,
+      "published_iso": "2026-12-05 18:51 UTC",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "hash": "a1f1ba25014fd4f5"
+    },
     {
       "title": "Metronomes in JavaScript (2019)",
       "url": "https://meowni.ca/posts/metronomes/",
@@ -93,6 +192,17 @@
       "hash": "17a30baced644f81"
     },
     {
+      "title": "Nvidia misses 10-Q deadline after finding ‘material weaknesses’ in controls",
+      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1796489559.0,
+      "published_iso": "2026-12-05 16:52 UTC",
+      "summary": "Nvidia has missed the deadline for its quarterly report to US regulators. The chipmaker says it found “material weaknesses” in its internal controls over financial reporting. Its senior managers failed to report their relationships and to set the right tone at the top, it said in a filing on Frid...",
+      "hash": "8878bfea010a3f6c"
+    },
+    {
       "title": "Jensen Huang does not recall",
       "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "source": "TechCrunch",
@@ -104,6 +214,17 @@
       "hash": "6006ed602d69be6e"
     },
     {
+      "title": "Why are we still fighting agents over code review?",
+      "url": "https://thenewstack.io/review-decisions-not-diffs/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1796488200.0,
+      "published_iso": "2026-12-05 16:30 UTC",
+      "summary": "Engineers are fighting a turf war with agents, and most of us are defending the wrong territory. The part of The post Why are we still fighting agents over code review? appeared first on The New Stack .",
+      "hash": "7260082d782a6b36"
+    },
+    {
       "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
       "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
       "source": "The Verge",
@@ -113,6 +234,17 @@
       "published_iso": "2026-12-05 15:58 UTC",
       "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking...",
       "hash": "e1ab076926b18b77"
+    },
+    {
+      "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+      "url": "https://thenewstack.io/claude-prompt-cache-costs/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1796484600.0,
+      "published_iso": "2026-12-05 15:30 UTC",
+      "summary": "During a Claude Opus 5.5 coding session carrying 210,000 tokens of context, an eight-minute coffee break can turn a $0.04 The post Your coffee breaks could be driving up your Claude API bill — Anthropic explains why appeared first on The New Stack .",
+      "hash": "36671a4647c0d753"
     },
     {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -212,6 +344,28 @@
       "published_iso": "2026-12-05 12:00 UTC",
       "summary": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
       "hash": "fe9ed5d4b179eb0b"
+    },
+    {
+      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+      "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796470200.0,
+      "published_iso": "2026-12-05 11:30 UTC",
+      "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
+      "hash": "99cf07160c2fdd30"
+    },
+    {
+      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+      "url": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796468400.0,
+      "published_iso": "2026-12-05 11:00 UTC",
+      "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
+      "hash": "937609a31bc90a08"
     },
     {
       "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
@@ -509,160 +663,6 @@
       "published_iso": "2026-12-04 16:44 UTC",
       "summary": "Seit letzter Woche ist das Angebot der Init Cloud Solutions, vormals HanseCom, nicht zu nutzen. Nun ist ein Workaround geplant. Ungeklärt bleiben Kündigungen.",
       "hash": "d4e2c50fc868b415"
-    },
-    {
-      "title": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
-      "url": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1796400053.0,
-      "published_iso": "2026-12-04 16:00 UTC",
-      "summary": "",
-      "hash": "86c91af40efb67fe"
-    },
-    {
-      "title": "Jensen Huang’s Testimony Was an Embarrassment",
-      "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796400000.0,
-      "published_iso": "2026-12-04 16:00 UTC",
-      "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
-      "hash": "a9ce43ae158a6fe5"
-    },
-    {
-      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-      "url": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1796400000.0,
-      "published_iso": "2026-12-04 16:00 UTC",
-      "summary": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
-      "hash": "d26de914c38a4183"
-    },
-    {
-      "title": "EU-Kommission will Zölle auf E-Autos im Handel mit Großbritannien abwenden",
-      "url": "https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden-11550124.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1796398980.0,
-      "published_iso": "2026-12-04 15:43 UTC",
-      "summary": "Ab Januar drohen zehn Prozent Zoll auf E-Autos zwischen EU und UK. Die Kommission will Herstellern den Nachweis der Batterieherkunft befristet erleichtern.",
-      "hash": "993fc7a3ebff0917"
-    },
-    {
-      "title": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
-      "url": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796398860.0,
-      "published_iso": "2026-12-04 15:41 UTC",
-      "summary": "Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline. It ties animations to scroll position or element visibility without JavaScript. Firefox requires a non-zero animation-duration, and...",
-      "hash": "c08dda7997553aef"
-    },
-    {
-      "title": "Uncrustables Is the Nvidia of Snacks",
-      "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796398767.0,
-      "published_iso": "2026-12-04 15:39 UTC",
-      "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
-      "hash": "75f428e87285bf2e"
-    },
-    {
-      "title": "[$] A step toward scatterlist removal",
-      "url": "https://lwn.net/Articles/1111121/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1796395906.0,
-      "published_iso": "2026-12-04 14:51 UTC",
-      "summary": "In order to obtain reasonable performance, devices on a system must be able to perform I/O directly to and from system memory, without involving the CPU. Controlling these DMA transfers requires a fair amount of infrastructure within the kernel. One of the oldest pieces of this infrastructure is...",
-      "hash": "2d51ea75b7b9d9f8"
-    },
-    {
-      "title": "Harvard studied 445 million work events. AI sped up coding, but not shipping.",
-      "url": "https://thenewstack.io/ai-coding-delivery-gap/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1796395717.0,
-      "published_iso": "2026-12-04 14:48 UTC",
-      "summary": "It’s the best time in history to create code. AI models are more intelligent than ever, coding harnesses are maturing, The post Harvard studied 445 million work events. AI sped up coding, but not shipping. appeared first on The New Stack .",
-      "hash": "e8235e56e8063098"
-    },
-    {
-      "title": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
-      "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796394780.0,
-      "published_iso": "2026-12-04 14:33 UTC",
-      "summary": "Uber's AutoClean system has removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories. The workflow combines AI agents, PolyglotPiranha structural transformations, CI repair, and independent CodeCourt validation before changes reach owning teams for...",
-      "hash": "95f648f9018ea4c3"
-    },
-    {
-      "title": "Security updates for Friday",
-      "url": "https://lwn.net/Articles/1111598/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1796393712.0,
-      "published_iso": "2026-12-04 14:15 UTC",
-      "summary": "Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercurial, openssl, and tiff), Fedora (chro...",
-      "hash": "e84037e926d74789"
-    },
-    {
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1796389800.0,
-      "published_iso": "2026-12-04 13:10 UTC",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest...",
-      "hash": "0c8b8ab70a71177f"
-    },
-    {
-      "title": "CRI-O ended support for container-level restore",
-      "url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1796387400.0,
-      "published_iso": "2026-12-04 12:30 UTC",
-      "summary": "TL;DR Background: Checkpoint and restore in CRI-O CRI-O is a container runtime that Kubernetes uses to run containers on each node. Normally, starting a container launches its application from the beginning. With container-level restore enabled, CRI-O...",
-      "hash": "fd10702570a2b817"
-    },
-    {
-      "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
-      "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796385600.0,
-      "published_iso": "2026-12-04 12:00 UTC",
-      "summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
-      "hash": "e47ced3a28b53766"
-    },
-    {
-      "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
-      "url": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796385600.0,
-      "published_iso": "2026-12-04 12:00 UTC",
-      "summary": "CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents increase the volume of code being produced. By Craig Risi",
-      "hash": "874be4a2c803487d"
     }
   ]
 }
