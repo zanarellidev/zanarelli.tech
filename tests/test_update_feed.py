@@ -102,6 +102,37 @@ class UpdateFeedTests(unittest.TestCase):
 
             self.assertEqual(output_path.read_text(encoding="utf-8"), original)
 
+    def test_strip_html_respects_word_boundaries_and_removes_wp_boilerplate(self):
+        raw = "<p>Alpha beta gamma delta epsilon zeta.</p><p>The post Story appeared first on Blog.</p>"
+        self.assertEqual(update_feed.strip_html(raw, 28), "Alpha beta gamma delta...")
+        self.assertEqual(update_feed.strip_html(raw, 100), "Alpha beta gamma delta epsilon zeta.")
+
+    def test_image_extension_detects_magic_bytes_and_rejects_svg_or_html(self):
+        pad = b"0" * update_feed.MIN_THUMB_BYTES
+        self.assertEqual(update_feed.image_extension(b"\xff\xd8\xff\xe0" + pad), ".jpg")
+        self.assertEqual(update_feed.image_extension(b"\x89PNG\r\n\x1a\n" + pad), ".png")
+        self.assertEqual(update_feed.image_extension(b"RIFF\x00\x00\x00\x00WEBPVP8 " + pad), ".webp")
+        self.assertEqual(update_feed.image_extension(b"\xff\xd8\xff\xe0" + b"small"), "")
+        self.assertEqual(update_feed.image_extension(b"<svg xmlns='http://www.w3.org/2000/svg'/>" + pad), "")
+        self.assertEqual(update_feed.image_extension(b"<html>bad</html>" + pad), "")
+
+    def test_sync_thumbnails_prunes_orphans_without_recomputing_kept_items(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            thumb_dir = Path(tmp) / "assets" / "thumbs"
+            thumb_dir.mkdir(parents=True)
+            kept = thumb_dir / "keephash.jpg"
+            orphan = thumb_dir / "stale.jpg"
+            kept.write_bytes(b"\xff\xd8\xff\xe0" + b"a" * 32)
+            orphan.write_bytes(b"\xff\xd8\xff\xe0" + b"b" * 32)
+            items = [{"hash": "keephash", "url": "https://example.com/1", "thumb": "/assets/thumbs/keephash.jpg"}]
+
+            with patch.object(update_feed, "fetch_thumb_for_item") as mocked_fetch:
+                update_feed.sync_thumbnails(items, thumbs_dir=thumb_dir)
+
+            mocked_fetch.assert_not_called()
+            self.assertTrue(kept.exists())
+            self.assertFalse(orphan.exists())
+
 
 if __name__ == "__main__":
     unittest.main()

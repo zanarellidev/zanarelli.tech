@@ -135,12 +135,21 @@ function age(date) {
 
 // Covers are numbered per render so that neighbours differ in style.
 let covers = 0;
-function frame(url, section) {
+const THUMB_RE = /^\/assets\/thumbs\/[a-f0-9]+\.(jpg|png|webp)$/;
+
+function frame(url, section, thumb = '', eager = false) {
   const cover = link(url, '');
   cover.className = 'frame';
   cover.tabIndex = -1;
   cover.setAttribute('aria-hidden', 'true');
-  cover.append(coverArt(url, section, covers++));
+  const idx = covers++;
+  if (typeof thumb === 'string' && THUMB_RE.test(thumb)) {
+    const img = el('img', { src: thumb, alt: '', loading: eager ? 'eager' : 'lazy', decoding: 'async' });
+    img.addEventListener('error', () => cover.replaceChildren(coverArt(url, section, idx)), { once: true });
+    cover.append(img);
+    return cover;
+  }
+  cover.append(coverArt(url, section, idx));
   return cover;
 }
 const kicker = (section) =>
@@ -159,7 +168,7 @@ function renderItem(item, when, variant = 'line') {
   });
   const section = sectionOf(item);
   const article = el('article', { className: `item ${variant} s-${section || 'software'}` },
-    frame(item.url, section),
+    frame(item.url, section, item.thumb),
     el('div', { className: 'text' },
       ...kicker(section),
       el('h3', {}, link(item.url, item.title)),
@@ -172,18 +181,26 @@ function renderItem(item, when, variant = 'line') {
 }
 
 // Without current curation, promote the newest summarized stories: one per
-// source, technical sections before market news, German sources left out.
+// source, prioritizing real photos and primary technical outlets over aggregators.
 function autoHighlights(items) {
   const technical = (item) => Number(inSection(item, 'software') || inSection(item, 'cloud'));
+  const hasPhoto = (item) => Number(typeof item.thumb === 'string' && THUMB_RE.test(item.thumb));
+  const isPrimary = (item) => Number(item.source !== 'Hacker News' && item.source !== 'Lobste.rs');
   const candidates = items
     .filter(item => cleanSummary(item).length >= AUTO_SUMMARY_MIN && !String(item.region).includes('(DE)'))
-    .sort((a, b) => technical(b) - technical(a) || (publishedAt(b) - publishedAt(a)) || 0);
+    .sort((a, b) =>
+      hasPhoto(b) - hasPhoto(a) ||
+      isPrimary(b) - isPrimary(a) ||
+      technical(b) - technical(a) ||
+      (publishedAt(b) - publishedAt(a)) ||
+      0
+    );
   const bySource = new Map();
   for (const item of candidates) {
     if (!bySource.has(item.source)) bySource.set(item.source, item);
   }
   return [...bySource.values()].map(item =>
-    ({ source: item.source, url: item.url, headline: item.title, summary: cleanSummary(item) }));
+    ({ source: item.source, url: item.url, headline: item.title, summary: cleanSummary(item), thumb: item.thumb || '' }));
 }
 
 // What the front page features; nothing while a filter or list view is active.
@@ -196,11 +213,12 @@ function featured() {
 function renderHighlight(highlight, variant) {
   const known = (DATA.items || []).find(item => item.url === highlight.url);
   const section = known ? sectionOf(known) : '';
+  const thumb = highlight.thumb || known?.thumb || '';
   const impact = variant === 'lead' && highlight.impact
     ? [el('p', { className: 'impact' }, el('strong', { textContent: 'Por que importa ' }), highlight.impact)]
     : [];
   return el('article', { className: `${variant} s-${section || 'software'}` },
-    frame(highlight.url, section),
+    frame(highlight.url, section, thumb, true),
     el('div', { className: 'text' },
       ...(variant === 'lead' ? kicker(section) : []),
       el(variant === 'lead' ? 'h2' : 'h3', {}, link(highlight.url, highlight.headline)),
@@ -387,7 +405,8 @@ async function load() {
     const updated = publishedAt({ published_iso: DATA.updated_at });
     if (!Number.isNaN(updated.getTime())) {
       const when = updated.toLocaleString('pt-BR', { dateStyle: 'long', timeStyle: 'short' });
-      $('updated').textContent = `Atualizado em ${when} · ${DATA.feeds_ok} de ${DATA.feeds_total} fontes`;
+      const total = Array.isArray(DATA.items) ? DATA.items.length : 0;
+      $('updated').textContent = `Atualizado em ${when} · ${total} publicações curadas`;
     }
     render();
   } catch {

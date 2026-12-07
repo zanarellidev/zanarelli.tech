@@ -8,9 +8,11 @@ import datetime
 import email.utils
 import hashlib
 import html
+import ipaddress
 import json
 import os
 import re
+import socket
 import sys
 import time
 import urllib.parse
@@ -50,25 +52,43 @@ FEEDS = [
 ]
 
 PROMO_RE = re.compile(
-    r"\b(black friday|cyber monday|best deals?|save \$?\d+|% off|percent off|discount code|gift guide|sponsored|promo code|buying guide)\b",
+    r"\b(black friday|cyber monday|best deals?|save \$?\d+|% off|percent off|discount code|gift guide|sponsored|promo code|buying guide|where to buy|how to watch)\b",
     re.I,
 )
 SLOP_RE = re.compile(
-    r"\b(sponsors-only|podcast episode|weekly roundup|deal of the day|horoscope|sweepstakes|giveaway)\b"
+    r"\b(sponsors-only|podcast episode|weekly roundup|deal of the day|horoscope|sweepstakes|giveaway|snl|saturday night live|lampoons|yearly recaps?|app recaps?)\b"
     r"|^\s*(release\s+)?v?\d+\.\d+\.\d+(\s*\(lts\))?\s*$",
     re.I,
 )
 AGGREGATOR_SOURCES = {HACKER_NEWS, "Lobste.rs"}
+PRIMARY_HIGHLIGHT_EXCLUDE = {"Heise Online", "Hacker News", "Lobste.rs"}
 MAX_QUEUE_ITEMS = 60
 MAX_NEW_PER_SOURCE = 2
+MAX_THUMBS_PER_RUN = 40
+MIN_THUMB_BYTES = 8 * 1024
+MAX_THUMB_BYTES = 1500 * 1024
+OG_IMAGE_RE = re.compile(
+    r'<meta[^>]+(?:property=["\'](?:og:image|og:image:secure_url)["\']|name=["\']twitter:image(?::src)?["\'])[^>]+content=["\']([^"\']+)["\']',
+    re.I,
+)
+OG_IMAGE_REV_RE = re.compile(
+    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property=["\'](?:og:image|og:image:secure_url)["\']|name=["\']twitter:image(?::src)?["\'])',
+    re.I,
+)
+ICON_HINT_RE = re.compile(r"(favicon|apple-touch-icon|icon-\d+x\d+|\.svg(?:\?|$))", re.I)
 
 
 def strip_html(raw: str, max_chars: int = 320) -> str:
     if not raw:
         return ""
     text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+    text = re.sub(r"\s*(?:\[\u2026\]|\[\.\.\.\])?\s*The post\b.*\bappeared first on\b.*$", "", text, flags=re.I)
     text = re.sub(r"\s+", " ", text).strip()
-    return (text[: max_chars - 3].rstrip() + "...") if len(text) > max_chars else text
+    if len(text) <= max_chars:
+        return text
+    limit = max(1, max_chars - 3)
+    cut = text[:limit].rsplit(" ", 1)[0].rstrip(" .,:;-")
+    return (cut if len(cut) >= limit // 2 else text[:limit].rstrip(" .,:;-")) + "..."
 
 
 def parse_ts(entry: Any) -> float:
@@ -97,6 +117,129 @@ def is_safe_http_url(url: str) -> bool:
         return parsed.scheme in ("http", "https") and bool(parsed.netloc)
     except Exception:
         return False
+
+
+def is_public_https_url(url: str) -> bool:
+    try:
+        parsed = urllib.parse.urlparse(url)
+        if parsed.scheme != "https" or not parsed.hostname:
+            return False
+        infos = socket.getaddrinfo(parsed.hostname, None)
+        for info in infos:
+            addr = ipaddress.ip_address(info[4][0].split("%", 1)[0])
+            if not addr.is_global:
+                return False
+        return True
+    except Exception:
+        return False
+
+
+def image_extension(data: bytes) -> str:
+    if len(data) < MIN_THUMB_BYTES:
+        return ""
+    if data.startswith(b"\xff\xd8\xff"):
+        return ".jpg"
+    if data.startswith(b"\x89PNG\r\n\x1a\n"):
+        return ".png"
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return ".webp"
+    return ""
+
+
+def extract_feed_image(entry: Any, base_url: str) -> str:
+    candidates = []
+    for key in ("media_content", "media_thumbnail"):
+        for media in entry.get(key) or ():
+            if isinstance(media, dict) and media.get("url"):
+                candidates.append(str(media["url"]))
+    for enc in entry.get("enclosures") or ():
+        if isinstance(enc, dict) and enc.get("href") and str(enc.get("type", "")).startswith("image/"):
+            candidates.append(str(enc["href"]))
+    for raw_url in candidates:
+        joined = urllib.parse.urljoin(base_url, html.unescape(raw_url.strip()))
+        if joined.startswith("https://") and not ICON_HINT_RE.search(joined):
+            return joined
+    return ""
+
+
+def discover_article_image(article_url: str) -> str:
+    if not is_public_https_url(article_url):
+        return ""
+    req = urllib.request.Request(article_url, headers={"User-Agent": "Mozilla/5.0 (compatible; ZanarelliTechBot/1.0)"})
+    with urllib.request.urlopen(req, timeout=8) as resp:
+        ctype = resp.headers.get("Content-Type", "").lower()
+        if "html" not in ctype and ctype:
+            return ""
+        snippet = resp.read(140_000).decode("utf-8", errors="ignore")
+    match = OG_IMAGE_RE.search(snippet) or OG_IMAGE_REV_RE.search(snippet)
+    if not match:
+        return ""
+    img_url = urllib.parse.urljoin(article_url, html.unescape(match.group(1).strip()))
+    if not img_url.startswith("https://") or ICON_HINT_RE.search(img_url):
+        return ""
+    return img_url
+
+
+def fetch_thumb_for_item(item: Dict[str, Any], thumbs_dir: Path) -> str:
+    item_hash = item.get("hash", "")
+    if not item_hash:
+        return ""
+    for ext in (".jpg", ".png", ".webp"):
+        existing = thumbs_dir / f"{item_hash}{ext}"
+        if existing.is_file() and existing.stat().st_size >= MIN_THUMB_BYTES:
+            return f"/assets/thumbs/{item_hash}{ext}"
+
+    img_url = str(item.get("_candidate_img") or "").strip()
+    if not img_url:
+        try:
+            img_url = discover_article_image(str(item.get("url", "")))
+        except Exception:
+            img_url = ""
+    if not img_url or not is_public_https_url(img_url):
+        return ""
+
+    try:
+        req = urllib.request.Request(img_url, headers={"User-Agent": "Mozilla/5.0 (compatible; ZanarelliTechBot/1.0)"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            raw = resp.read(MAX_THUMB_BYTES + 1)
+        if len(raw) > MAX_THUMB_BYTES:
+            return ""
+        ext = image_extension(raw)
+        if not ext:
+            return ""
+        thumbs_dir.mkdir(parents=True, exist_ok=True)
+        out_file = thumbs_dir / f"{item_hash}{ext}"
+        out_file.write_bytes(raw)
+        return f"/assets/thumbs/{item_hash}{ext}"
+    except Exception:
+        return ""
+
+
+def sync_thumbnails(items: List[Dict[str, Any]], thumbs_dir: Path) -> None:
+    thumbs_dir.mkdir(parents=True, exist_ok=True)
+    need_fetch = [it for it in items[:MAX_THUMBS_PER_RUN] if not it.get("thumb")]
+    if need_fetch:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+            futs = {pool.submit(fetch_thumb_for_item, it, thumbs_dir): it for it in need_fetch}
+            for fut in concurrent.futures.as_completed(futs):
+                it = futs[fut]
+                try:
+                    thumb_path = fut.result()
+                    if thumb_path:
+                        it["thumb"] = thumb_path
+                except Exception:
+                    pass
+    for it in items:
+        it.pop("_candidate_img", None)
+        thumb = str(it.get("thumb") or "")
+        if thumb:
+            local = thumbs_dir.parent.parent / thumb.lstrip("/")
+            if not local.is_file():
+                it.pop("thumb", None)
+    active_hashes = {it.get("hash", "") for it in items if it.get("hash")}
+    for old_file in thumbs_dir.iterdir():
+        if old_file.is_file() and old_file.stem not in active_hashes:
+            old_file.unlink(missing_ok=True)
 
 
 def current_highlights(highlights: Any, now: datetime.datetime) -> List[Dict[str, Any]]:
@@ -141,10 +284,10 @@ def fetch_feed(meta: Dict[str, str]) -> List[Dict[str, Any]]:
         raw_sum = entry.get("summary") or entry.get("description") or ""
         if meta["name"] == "Hacker News" and "Comments URL:" in raw_sum:
             raw_sum = ""
-        cleaned_sum = strip_html(raw_sum, 300)
+        cleaned_sum = strip_html(raw_sum, 210)
         if cleaned_sum.lower() in {"comments", "comment"} or cleaned_sum == title:
             cleaned_sum = ""
-        out.append({
+        item_obj: Dict[str, Any] = {
             "title": title,
             "url": link,
             "source": meta["name"],
@@ -154,7 +297,11 @@ def fetch_feed(meta: Dict[str, str]) -> List[Dict[str, Any]]:
             "published_iso": datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "summary": cleaned_sum,
             "hash": hashlib.sha256(link.split("?", 1)[0].rstrip("/").encode()).hexdigest()[:16],
-        })
+        }
+        feed_img = extract_feed_image(entry, link)
+        if feed_img:
+            item_obj["_candidate_img"] = feed_img
+        out.append(item_obj)
     return out
 
 
@@ -207,7 +354,16 @@ def enqueue_news_items(
     max_items: int = MAX_QUEUE_ITEMS,
 ) -> List[Dict[str, Any]]:
     """Preserve existing queue and enqueue only newly approved relevant items."""
-    valid_prev = [it for it in prev_items if isinstance(it, dict) and it.get("hash") and it.get("title")]
+    valid_prev = []
+    for it in prev_items:
+        if not (isinstance(it, dict) and it.get("hash") and it.get("title")):
+            continue
+        s = str(it.get("summary") or "")
+        if len(s) > 210:
+            it = {**it, "summary": strip_html(s, 210)}
+        elif s.endswith("...."):
+            it = {**it, "summary": s.rstrip(".") + "..."}
+        valid_prev.append(it)
     seen_hashes = {it["hash"] for it in valid_prev}
     seen_titles = {_norm_title(it["title"]) for it in valid_prev}
     per_source_new: Dict[str, int] = {}
@@ -259,6 +415,9 @@ def main(out_path: Path | None = None):
     prev_items = prev.get("items", []) if isinstance(prev.get("items"), list) else []
     queued = enqueue_news_items(prev_items, deduped, MAX_QUEUE_ITEMS) if prev_items else deduped[:MAX_QUEUE_ITEMS]
 
+    thumbs_dir = out_path.resolve().parent.parent / "assets" / "thumbs"
+    sync_thumbnails(queued, thumbs_dir)
+
     updated_at = datetime.datetime.now(datetime.timezone.utc)
     highlights = current_highlights(prev.get("highlights", []), updated_at)
     payload = {
@@ -269,7 +428,8 @@ def main(out_path: Path | None = None):
         "items": queued,
     }
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Updated {out_path}: feeds_ok={feeds_ok}/{len(FEEDS)}, items={len(payload['items'])}")
+    thumbs_count = sum(1 for it in queued if it.get("thumb"))
+    print(f"Updated {out_path}: feeds_ok={feeds_ok}/{len(FEEDS)}, items={len(payload['items'])}, thumbs={thumbs_count}")
 
 
 if __name__ == "__main__":
