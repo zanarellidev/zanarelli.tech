@@ -26,3 +26,7 @@ Deploy, versões e rollback: [docs/PIPELINE.md](docs/PIPELINE.md).
 ## Login com Google
 
 `assets/auth.js` implementa OpenID Connect (fluxo implícito, `response_type=id_token`). O Client ID fica em `<meta name="google-client-id">` do `index.html`; vazio, o botão fica oculto. O token é validado (assinatura RS256 pelas chaves de `googleapis.com`, `iss`, `aud`, `exp`, `nonce`, `state`) e descartado; só nome e `sub` ficam em `localStorage` (`z_user`) por 30 dias. O site é estático: o login identifica o leitor e não protege nada. Origem e redirect autorizados no Google Cloud: `https://zanarelli.tech` e `https://zanarelli.tech/`.
+
+## Chat
+
+Chat VIP em `assets/chat.js`. Quem tem conta com @handle em `auth.zanarelli.dev` pede acesso; só contas aprovadas pelo dono falam. As mensagens vão para um grupo privado de WhatsApp e as respostas voltam ao visitante. O servidor é outro repo (`zanarelli-chat`, FastAPI + Evolution API). O navegador envia o token `za_session_token` pelo WebSocket; o servidor o confirma em `GET /api/me`. O endereço fica em `<meta name="chat-url">` (`wss://chat.zanarelli.dev/ws`) e na `connect-src` da CSP; vazio, o chat some.
