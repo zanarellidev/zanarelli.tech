@@ -8,6 +8,7 @@ import datetime
 import email.utils
 import hashlib
 import html
+import html.parser
 import ipaddress
 import json
 import os
@@ -25,6 +26,7 @@ import feedparser
 USER_AGENT = "ZanarelliTechPortal/1.0 (+https://zanarelli.tech)"
 HIGHLIGHT_TTL = datetime.timedelta(hours=48)
 HACKER_NEWS = "Hacker News"
+LOBSTERS = "Lobste.rs"
 REGION_US_GLOBAL = "EUA/Global"
 
 FEEDS = [
@@ -35,7 +37,7 @@ FEEDS = [
     {"name": "IEEE Spectrum", "region": "EUA", "category": "engineering", "url": "https://spectrum.ieee.org/feeds/feed.rss"},
     {"name": "Wired", "region": "EUA", "category": "tech", "url": "https://www.wired.com/feed/rss"},
     {"name": HACKER_NEWS, "region": REGION_US_GLOBAL, "category": "software", "url": "https://hnrss.org/frontpage?points=150"},
-    {"name": "Lobste.rs", "region": "Global", "category": "software", "url": "https://lobste.rs/rss"},
+    {"name": LOBSTERS, "region": "Global", "category": "software", "url": "https://lobste.rs/rss"},
     {"name": "InfoQ", "region": REGION_US_GLOBAL, "category": "software", "url": "https://feed.infoq.com/"},
     {"name": "The New Stack", "region": "EUA", "category": "cloud", "url": "https://thenewstack.io/feed/"},
     {"name": "CNCF Blog", "region": "Global", "category": "cloud", "url": "https://www.cncf.io/blog/feed/"},
@@ -60,30 +62,48 @@ SLOP_RE = re.compile(
     r"|^\s*(release\s+)?v?\d+\.\d+\.\d+(\s*\(lts\))?\s*$",
     re.I,
 )
-AGGREGATOR_SOURCES = {HACKER_NEWS, "Lobste.rs"}
-PRIMARY_HIGHLIGHT_EXCLUDE = {"Heise Online", "Hacker News", "Lobste.rs"}
+AGGREGATOR_SOURCES = {HACKER_NEWS, LOBSTERS}
+PRIMARY_HIGHLIGHT_EXCLUDE = {"Heise Online", HACKER_NEWS, LOBSTERS}
 MAX_QUEUE_ITEMS = 60
 MAX_NEW_PER_SOURCE = 2
 MAX_THUMBS_PER_RUN = 40
 MIN_THUMB_BYTES = 8 * 1024
 MAX_THUMB_BYTES = 1500 * 1024
-OG_IMAGE_RE = re.compile(
-    r'<meta[^>]+(?:property=["\'](?:og:image|og:image:secure_url)["\']|name=["\']twitter:image(?::src)?["\'])[^>]+content=["\']([^"\']+)["\']',
-    re.I,
-)
-OG_IMAGE_REV_RE = re.compile(
-    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property=["\'](?:og:image|og:image:secure_url)["\']|name=["\']twitter:image(?::src)?["\'])',
-    re.I,
-)
 ICON_HINT_RE = re.compile(r"(favicon|apple-touch-icon|icon-\d+x\d+|\.svg(?:\?|$))", re.I)
+IMAGE_META_KEYS = {"og:image", "og:image:secure_url", "twitter:image", "twitter:image:src"}
+
+
+class _MetaImageParser(html.parser.HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.image_url = ""
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if self.image_url or tag.lower() != "meta":
+            return
+        attr_map = {k.lower(): (v or "").strip() for k, v in attrs}
+        key = (attr_map.get("property") or attr_map.get("name") or "").lower()
+        if key in IMAGE_META_KEYS and attr_map.get("content"):
+            self.image_url = attr_map["content"]
+
+
+def _strip_wp_boilerplate(text: str) -> str:
+    lower = text.lower()
+    idx = lower.rfind(" the post ")
+    if idx == -1 and lower.startswith("the post "):
+        idx = 0
+    if idx != -1 and " appeared first on " in lower[idx:]:
+        text = text[:idx].rstrip()
+        if text.endswith(("[…]", "[...]")):
+            text = text[:-3].rstrip()
+    return text
 
 
 def strip_html(raw: str, max_chars: int = 320) -> str:
     if not raw:
         return ""
     text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
-    text = re.sub(r"\s*(?:\[\u2026\]|\[\.\.\.\])?\s*The post\b.*\bappeared first on\b.*$", "", text, flags=re.I)
-    text = re.sub(r"\s+", " ", text).strip()
+    text = _strip_wp_boilerplate(re.sub(r"\s+", " ", text).strip())
     if len(text) <= max_chars:
         return text
     limit = max(1, max_chars - 3)
@@ -146,8 +166,8 @@ def image_extension(data: bytes) -> str:
     return ""
 
 
-def extract_feed_image(entry: Any, base_url: str) -> str:
-    candidates = []
+def _candidate_media_urls(entry: Any) -> List[str]:
+    candidates: List[str] = []
     for key in ("media_content", "media_thumbnail"):
         for media in entry.get(key) or ():
             if isinstance(media, dict) and media.get("url"):
@@ -155,7 +175,11 @@ def extract_feed_image(entry: Any, base_url: str) -> str:
     for enc in entry.get("enclosures") or ():
         if isinstance(enc, dict) and enc.get("href") and str(enc.get("type", "")).startswith("image/"):
             candidates.append(str(enc["href"]))
-    for raw_url in candidates:
+    return candidates
+
+
+def extract_feed_image(entry: Any, base_url: str) -> str:
+    for raw_url in _candidate_media_urls(entry):
         joined = urllib.parse.urljoin(base_url, html.unescape(raw_url.strip()))
         if joined.startswith("https://") and not ICON_HINT_RE.search(joined):
             return joined
@@ -171,10 +195,11 @@ def discover_article_image(article_url: str) -> str:
         if "html" not in ctype and ctype:
             return ""
         snippet = resp.read(140_000).decode("utf-8", errors="ignore")
-    match = OG_IMAGE_RE.search(snippet) or OG_IMAGE_REV_RE.search(snippet)
-    if not match:
+    parser = _MetaImageParser()
+    parser.feed(snippet)
+    if not parser.image_url:
         return ""
-    img_url = urllib.parse.urljoin(article_url, html.unescape(match.group(1).strip()))
+    img_url = urllib.parse.urljoin(article_url, html.unescape(parser.image_url))
     if not img_url.startswith("https://") or ICON_HINT_RE.search(img_url):
         return ""
     return img_url
@@ -215,27 +240,29 @@ def fetch_thumb_for_item(item: Dict[str, Any], thumbs_dir: Path) -> str:
         return ""
 
 
+def _fetch_all_thumbs(need_fetch: List[Dict[str, Any]], thumbs_dir: Path) -> None:
+    if not need_fetch:
+        return
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        futs = {pool.submit(fetch_thumb_for_item, it, thumbs_dir): it for it in need_fetch}
+        for fut in concurrent.futures.as_completed(futs):
+            it = futs[fut]
+            try:
+                if thumb_path := fut.result():
+                    it["thumb"] = thumb_path
+            except Exception:
+                pass
+
+
 def sync_thumbnails(items: List[Dict[str, Any]], thumbs_dir: Path) -> None:
     thumbs_dir.mkdir(parents=True, exist_ok=True)
     need_fetch = [it for it in items[:MAX_THUMBS_PER_RUN] if not it.get("thumb")]
-    if need_fetch:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-            futs = {pool.submit(fetch_thumb_for_item, it, thumbs_dir): it for it in need_fetch}
-            for fut in concurrent.futures.as_completed(futs):
-                it = futs[fut]
-                try:
-                    thumb_path = fut.result()
-                    if thumb_path:
-                        it["thumb"] = thumb_path
-                except Exception:
-                    pass
+    _fetch_all_thumbs(need_fetch, thumbs_dir)
     for it in items:
         it.pop("_candidate_img", None)
         thumb = str(it.get("thumb") or "")
-        if thumb:
-            local = thumbs_dir.parent.parent / thumb.lstrip("/")
-            if not local.is_file():
-                it.pop("thumb", None)
+        if thumb and not (thumbs_dir.parent.parent / thumb.lstrip("/")).is_file():
+            it.pop("thumb", None)
     active_hashes = {it.get("hash", "") for it in items if it.get("hash")}
     for old_file in thumbs_dir.iterdir():
         if old_file.is_file() and old_file.stem not in active_hashes:
@@ -266,43 +293,43 @@ def current_highlights(highlights: Any, now: datetime.datetime) -> List[Dict[str
     return current
 
 
+def _parse_feed_entry(entry: Any, meta: Dict[str, str], now_ts: float) -> Dict[str, Any] | None:
+    title = strip_html(entry.get("title", ""), 200)
+    link = (entry.get("link") or "").strip()
+    if not title or not is_safe_http_url(link) or PROMO_RE.search(title):
+        return None
+    ts = parse_ts(entry)
+    if ts > now_ts + 3600 or ts < now_ts - 48 * 3600:
+        return None
+    raw_sum = entry.get("summary") or entry.get("description") or ""
+    if meta["name"] == HACKER_NEWS and "Comments URL:" in raw_sum:
+        raw_sum = ""
+    cleaned_sum = strip_html(raw_sum, 210)
+    if cleaned_sum.lower() in {"comments", "comment"} or cleaned_sum == title:
+        cleaned_sum = ""
+    item_obj: Dict[str, Any] = {
+        "title": title,
+        "url": link,
+        "source": meta["name"],
+        "region": meta["region"],
+        "category": meta["category"],
+        "published_ts": ts,
+        "published_iso": datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "summary": cleaned_sum,
+        "hash": hashlib.sha256(link.split("?", 1)[0].rstrip("/").encode()).hexdigest()[:16],
+    }
+    if feed_img := extract_feed_image(entry, link):
+        item_obj["_candidate_img"] = feed_img
+    return item_obj
+
+
 def fetch_feed(meta: Dict[str, str]) -> List[Dict[str, Any]]:
     req = urllib.request.Request(meta["url"], headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=12) as resp:
         raw_bytes = resp.read(4 * 1024 * 1024)
     parsed = feedparser.parse(raw_bytes)
-    out = []
     now_ts = time.time()
-    for entry in parsed.entries[:20]:
-        title = strip_html(entry.get("title", ""), 200)
-        link = (entry.get("link") or "").strip()
-        if not title or not is_safe_http_url(link) or PROMO_RE.search(title):
-            continue
-        ts = parse_ts(entry)
-        if ts > now_ts + 3600 or ts < now_ts - 48 * 3600:
-            continue
-        raw_sum = entry.get("summary") or entry.get("description") or ""
-        if meta["name"] == "Hacker News" and "Comments URL:" in raw_sum:
-            raw_sum = ""
-        cleaned_sum = strip_html(raw_sum, 210)
-        if cleaned_sum.lower() in {"comments", "comment"} or cleaned_sum == title:
-            cleaned_sum = ""
-        item_obj: Dict[str, Any] = {
-            "title": title,
-            "url": link,
-            "source": meta["name"],
-            "region": meta["region"],
-            "category": meta["category"],
-            "published_ts": ts,
-            "published_iso": datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-            "summary": cleaned_sum,
-            "hash": hashlib.sha256(link.split("?", 1)[0].rstrip("/").encode()).hexdigest()[:16],
-        }
-        feed_img = extract_feed_image(entry, link)
-        if feed_img:
-            item_obj["_candidate_img"] = feed_img
-        out.append(item_obj)
-    return out
+    return [item for entry in parsed.entries[:20] if (item := _parse_feed_entry(entry, meta, now_ts))]
 
 
 def dedupe_items(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:

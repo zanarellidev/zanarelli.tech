@@ -416,4 +416,4 @@ async function load() {
 
 readUrl();
 render();
-void load();
+load().catch(() => {});
