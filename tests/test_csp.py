@@ -37,8 +37,8 @@ class ContentSecurityPolicyTests(unittest.TestCase):
         self.assertFalse(parser.inline_style)
         self.assertEqual(parser.event_handlers, [])
         self.assertEqual(parser.style_attributes, [])
-        self.assertIn('href="/styles.css"', INDEX)
-        self.assertIn('src="/scripts/app.js" defer', INDEX)
+        self.assertRegex(INDEX, r'href="/styles\.css(?:\?v=[^"]+)?"')
+        self.assertRegex(INDEX, r'src="/scripts/app\.js(?:\?v=[^"]+)?" defer')
         self.assertIsNone(re.search(r"\bstyle\s*=", APP, re.IGNORECASE))
         self.assertIsNone(re.search(r"\son[a-z]+\s*=", APP, re.IGNORECASE))
 
