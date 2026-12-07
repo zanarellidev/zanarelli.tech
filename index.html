@@ -17,8 +17,9 @@
   <meta name="theme-color" content="#f4f2ec">
   <meta name="color-scheme" content="light">
   <meta name="google-client-id" content="345415430682-k3qni14m5vruva0p4qi90ohcq614unoc.apps.googleusercontent.com">
+  <meta name="chat-url" content="">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://auth.zanarelli.dev; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://auth.zanarelli.dev wss://chat.zanarelli.dev; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none';">
   <link rel="canonical" href="https://zanarelli.tech/">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque.woff2" crossorigin>
@@ -28,6 +29,7 @@
   <script src="/assets/theme.js"></script>
   <script src="/assets/cover.js" defer></script>
   <script src="/assets/auth.js?v=20261207b" defer></script>
+  <script src="/assets/chat.js?v=20261207b" defer></script>
   <script src="/scripts/app.js?v=20261207b" defer></script>
 </head>
 <body>
@@ -86,6 +88,23 @@
       </section>
     </div>
   </main>
+
+  <button class="chat-toggle" id="chatToggle" type="button" aria-expanded="false" aria-controls="chat" hidden>Chat</button>
+  <section class="chat" id="chat" aria-label="Chat ao vivo" hidden>
+    <header>
+      <h2>Chat</h2>
+      <button type="button" id="chatClose" aria-label="Fechar chat">&times;</button>
+    </header>
+    <ol id="chatLog" aria-live="polite"></ol>
+    <form id="chatForm" autocomplete="off">
+      <output id="chatStatus"></output>
+      <button type="button" id="chatSignIn" hidden>Entrar</button>
+      <div class="chat-row">
+        <input id="chatInput" type="text" maxlength="500" placeholder="Escreva uma mensagem" aria-label="Mensagem" disabled>
+        <button type="submit" id="chatSend" disabled>Enviar</button>
+      </div>
+    </form>
+  </section>
 
   <footer>
     <div class="wrap">

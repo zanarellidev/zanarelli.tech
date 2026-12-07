@@ -54,7 +54,7 @@ class ContentSecurityPolicyTests(unittest.TestCase):
         self.assertIn("default-src 'none'", policy)
         self.assertIn("style-src 'self'", policy)
         self.assertIn("font-src 'self'", policy)
-        self.assertIn("connect-src 'self' https://auth.zanarelli.dev;", policy)
+        self.assertIn("connect-src 'self' https://auth.zanarelli.dev wss://chat.zanarelli.dev;", policy)
         self.assertNotIn("fonts.googleapis.com", INDEX)
 
 
