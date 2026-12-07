@@ -1,9 +1,102 @@
 {
-  "updated_at": "2026-12-07 02:37 UTC",
+  "updated_at": "2026-12-07 07:58 UTC",
   "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Techie read the manual and learned how to anonymously troll a horrible boss",
+      "url": "https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1796628840.0,
+      "published_iso": "2026-12-07 07:34 UTC",
+      "summary": "Even other managers thought this was not unreasonable",
+      "hash": "1e54ec9db8cfab52",
+      "thumb": "/assets/thumbs/1e54ec9db8cfab52.jpg"
+    },
+    {
+      "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796625540.0,
+      "published_iso": "2026-12-07 06:39 UTC",
+      "summary": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalogs, and built-in...",
+      "hash": "1330e7614bf7fb3d",
+      "thumb": "/assets/thumbs/1330e7614bf7fb3d.jpg"
+    },
+    {
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1796622927.0,
+      "published_iso": "2026-12-07 05:55 UTC",
+      "summary": "",
+      "hash": "80363782931fdc26"
+    },
+    {
+      "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+      "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1796622629.0,
+      "published_iso": "2026-12-07 05:50 UTC",
+      "summary": "Microsoft built it a custom Azure SQL Server SKU that couldn’t initially cope",
+      "hash": "bef4e87c362dbb25",
+      "thumb": "/assets/thumbs/bef4e87c362dbb25.jpg"
+    },
+    {
+      "title": "Europe’s EU Inc fiasco is proving its American critics rights",
+      "url": "https://sifted.eu/articles/eu-inc-fiasco/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1796619627.0,
+      "published_iso": "2026-12-07 05:00 UTC",
+      "summary": "",
+      "hash": "08132137b4fd134c",
+      "thumb": "/assets/thumbs/08132137b4fd134c.png"
+    },
+    {
+      "title": "Exclusive: Early-stage deeptech valuations soar more than 50% this year, report finds",
+      "url": "https://sifted.eu/articles/early-stage-deeptech-valuations-soaring-report/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1796619604.0,
+      "published_iso": "2026-12-07 05:00 UTC",
+      "summary": "",
+      "hash": "2dcfcbda4752e668",
+      "thumb": "/assets/thumbs/2dcfcbda4752e668.png"
+    },
+    {
+      "title": "Microsoft UAE’s Amr Kamel: AI must run across entire organisations",
+      "url": "https://thenextweb.com/news/microsoft-uae-amr-kamel-interview-gitex-2026",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1796616001.0,
+      "published_iso": "2026-12-07 04:00 UTC",
+      "summary": "Microsoft wants UAE companies to run AI across whole organisations, not in isolated projects, Microsoft UAE’s managing director told TNW. Amr Kamel answered TNW’s questions by email ahead of GITEX GLOBAL...",
+      "hash": "171321eab69dfb0b"
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796614888.0,
+      "published_iso": "2026-12-07 03:41 UTC",
+      "summary": "",
+      "hash": "825415154d05505e"
+    },
     {
       "title": "Avent of TinyGo: //go:inline",
       "url": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
@@ -60,6 +153,18 @@
       "published_iso": "2026-12-07 00:22 UTC",
       "summary": "The 7.4-rc6 kernel prepatch is out for testing. Linus said that things are beginning to settle, and is encouraging maintainers to get their 7.5 pull requests ready early: Put another way: the next merge...",
       "hash": "83ca1be5960133aa"
+    },
+    {
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796600732.0,
+      "published_iso": "2026-12-06 23:45 UTC",
+      "summary": "",
+      "hash": "cf5b290de52fede1",
+      "thumb": "/assets/thumbs/cf5b290de52fede1.jpg"
     },
     {
       "title": "Create your own TLA+ tools",
@@ -391,6 +496,17 @@
       "thumb": "/assets/thumbs/d31a3933b69126ec.jpg"
     },
     {
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "url": "https://www.wired.com/review/akai-mpc-sample/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796555100.0,
+      "published_iso": "2026-12-06 11:05 UTC",
+      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "hash": "d31a3933b69126ec"
+    },
+    {
       "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
       "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
       "source": "Wired",
@@ -401,17 +517,6 @@
       "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
       "hash": "a67188de40440ff3",
       "thumb": "/assets/thumbs/a67188de40440ff3.jpg"
-    },
-    {
-      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
-      "url": "https://www.wired.com/review/akai-mpc-sample/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796555100.0,
-      "published_iso": "2026-12-06 11:05 UTC",
-      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
-      "hash": "d31a3933b69126ec"
     },
     {
       "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
@@ -599,128 +704,6 @@
       "published_iso": "2026-12-05 17:50 UTC",
       "summary": "",
       "hash": "e8eb2dca2789347a"
-    },
-    {
-      "title": "MI6 chief wants crisis hotlines with China and AI testing before release",
-      "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1796491845.0,
-      "published_iso": "2026-12-05 17:30 UTC",
-      "summary": "The head of MI6 has asked AI developers from Silicon Valley to Shanghai to open their models to independent testers before release. She also called for crisis hotlines with China on AI. Blaise Metreweli...",
-      "hash": "dd3aaa828295647d",
-      "thumb": "/assets/thumbs/dd3aaa828295647d.jpg"
-    },
-    {
-      "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
-      "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1796491800.0,
-      "published_iso": "2026-12-05 17:30 UTC",
-      "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work.",
-      "hash": "c2d6b8c8ee9fe99b"
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796491351.0,
-      "published_iso": "2026-12-05 17:22 UTC",
-      "summary": "",
-      "hash": "4dc1b7a8c0508de0"
-    },
-    {
-      "title": "Capitulation Address: Realise Software for Social Need",
-      "url": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796490550.0,
-      "published_iso": "2026-12-05 17:09 UTC",
-      "summary": "",
-      "hash": "fffc7d9ff187eb05"
-    },
-    {
-      "title": "China wants humanoid robots to have a one-click off switch for emotions",
-      "url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1796490372.0,
-      "published_iso": "2026-12-05 17:06 UTC",
-      "summary": "China wants humanoid robots to come with a one-click switch that turns off their emotional mode. A proposed mandatory national ethics standard would also bar robots from encouraging users to become...",
-      "hash": "5c05f3b82406e83a"
-    },
-    {
-      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796490000.0,
-      "published_iso": "2026-12-05 17:00 UTC",
-      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-      "hash": "56730ccaa4d9718f"
-    },
-    {
-      "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
-      "url": "https://thenewstack.io/ai-agent-trust-gap/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1796490000.0,
-      "published_iso": "2026-12-05 17:00 UTC",
-      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California,",
-      "hash": "17a30baced644f81"
-    },
-    {
-      "title": "Nvidia misses 10-Q deadline after finding ‘material weaknesses’ in controls",
-      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1796489559.0,
-      "published_iso": "2026-12-05 16:52 UTC",
-      "summary": "Nvidia has missed the deadline for its quarterly report to US regulators. The chipmaker says it found “material weaknesses” in its internal controls over financial reporting. Its senior managers failed to...",
-      "hash": "8878bfea010a3f6c"
-    },
-    {
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796489111.0,
-      "published_iso": "2026-12-05 16:45 UTC",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "hash": "6006ed602d69be6e"
-    },
-    {
-      "title": "Why are we still fighting agents over code review?",
-      "url": "https://thenewstack.io/review-decisions-not-diffs/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1796488200.0,
-      "published_iso": "2026-12-05 16:30 UTC",
-      "summary": "Engineers are fighting a turf war with agents, and most of us are defending the wrong territory. The part of The post Why are we still fighting agents over code review? appeared first on The New Stack .",
-      "hash": "7260082d782a6b36"
-    },
-    {
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796486280.0,
-      "published_iso": "2026-12-05 15:58 UTC",
-      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament...",
-      "hash": "e1ab076926b18b77"
     }
   ]
 }
