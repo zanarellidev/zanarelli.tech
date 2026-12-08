@@ -1,9 +1,233 @@
 {
-  "updated_at": "2026-12-07 21:49 UTC",
+  "updated_at": "2026-12-08 10:52 UTC",
   "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "EU names AWS and Azure its first cloud gatekeepers under the DMA",
+      "url": "https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1796726700.0,
+      "published_iso": "2026-12-08 10:45 UTC",
+      "summary": "Brussels has made Amazon Web Services and Microsoft Azure the first cloud services to be designated gatekeepers under the Digital Markets Act, bringing cloud computing inside the EU’s toughest tech rulebook...",
+      "hash": "4726d396f2532712"
+    },
+    {
+      "title": "EU competition chief promises more DMA and antitrust investigations",
+      "url": "https://thenextweb.com/news/ribera-cloud-interoperability-more-investigations",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1796726365.0,
+      "published_iso": "2026-12-08 10:39 UTC",
+      "summary": "Teresa Ribera, the EU’s competition chief, is weighing a change to the bloc’s platform rulebook that would oblige cloud providers to support customers running rival clouds side by side, Reuters reported...",
+      "hash": "28c0cfd8af24b7c1"
+    },
+    {
+      "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+      "url": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796725800.0,
+      "published_iso": "2026-12-08 10:30 UTC",
+      "summary": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial.",
+      "hash": "a57776871fa7c1e3",
+      "thumb": "/assets/thumbs/a57776871fa7c1e3.jpg"
+    },
+    {
+      "title": "UK hopes energy storage projects will knock billions off bills",
+      "url": "https://www.theregister.com/on-prem/2026/12/08/uk-hopes-energy-storage-projects-will-knock-billions-off-bills/5315036",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1796724900.0,
+      "published_iso": "2026-12-08 10:15 UTC",
+      "summary": "A mix of schemes will be filled with renewable power, then discharged as needed",
+      "hash": "7544c737f30bb796",
+      "thumb": "/assets/thumbs/7544c737f30bb796.jpg"
+    },
+    {
+      "title": "Article Series: Engineering on Shifting Ground: Building Dependable AI Systems",
+      "url": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796724000.0,
+      "published_iso": "2026-12-08 10:00 UTC",
+      "summary": "This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious...",
+      "hash": "569ec658822fda3b",
+      "thumb": "/assets/thumbs/569ec658822fda3b.jpg"
+    },
+    {
+      "title": "The 2026 EIT Awards winners taking innovation out of the lab and into clinics, factories and city halls",
+      "url": "https://sifted.eu/articles/eit-awards-2026-winners-brnd/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1796723025.0,
+      "published_iso": "2026-12-08 09:43 UTC",
+      "summary": "",
+      "hash": "3a73ce5346417b77",
+      "thumb": "/assets/thumbs/3a73ce5346417b77.png"
+    },
+    {
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1796722815.0,
+      "published_iso": "2026-12-08 09:40 UTC",
+      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber...",
+      "hash": "a4ed9ca98a74032c"
+    },
+    {
+      "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+      "url": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796722200.0,
+      "published_iso": "2026-12-08 09:30 UTC",
+      "summary": "Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders...",
+      "hash": "da3fef8d914dfe74",
+      "thumb": "/assets/thumbs/da3fef8d914dfe74.jpg"
+    },
+    {
+      "title": "How is ARM so cheap??",
+      "url": "https://blog.costgraph.ai/how-is-arm-so-cheap/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1796722089.0,
+      "published_iso": "2026-12-08 09:28 UTC",
+      "summary": "",
+      "hash": "f81ebc580aad3d7b",
+      "thumb": "/assets/thumbs/f81ebc580aad3d7b.jpg"
+    },
+    {
+      "title": "Doctor and open source advocate dumped from NHS project over critical social media posts",
+      "url": "https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1796720640.0,
+      "published_iso": "2026-12-08 09:04 UTC",
+      "summary": "Freelancer needed Subject Access Request to learn why his work ended, and quango still isn't saying who made the call",
+      "hash": "1501987fea74513d",
+      "thumb": "/assets/thumbs/1501987fea74513d.jpg"
+    },
+    {
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796719986.0,
+      "published_iso": "2026-12-08 08:53 UTC",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+      "hash": "c82667bcc54d0621",
+      "thumb": "/assets/thumbs/c82667bcc54d0621.jpg"
+    },
+    {
+      "title": "Playing Whack-a-Mole with Syslinux",
+      "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1796717836.0,
+      "published_iso": "2026-12-08 08:17 UTC",
+      "summary": "",
+      "hash": "e6a0c37cd4a91da2",
+      "thumb": "/assets/thumbs/e6a0c37cd4a91da2.png"
+    },
+    {
+      "title": "Galaxien, Sterne und so viele Farben: Erste Bilder des Weltraumteleskops Roman",
+      "url": "https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1796709900.0,
+      "published_iso": "2026-12-08 06:05 UTC",
+      "summary": "Das Nancy Grace Roman Space Telescope ist das jüngste große Weltraumteleskop der NASA. Die ersten Aufnahmen unterstreichen jetzt, wozu es in der Lage ist.",
+      "hash": "29691f69e216365f",
+      "thumb": "/assets/thumbs/29691f69e216365f.jpg"
+    },
+    {
+      "title": "The Sifted Future 50: Istanbul-based Grand Games leads ranking of Europe's fastest-growing young startups",
+      "url": "https://sifted.eu/articles/the-sifted-future-50-2026/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1796706034.0,
+      "published_iso": "2026-12-08 05:00 UTC",
+      "summary": "",
+      "hash": "bb6b0382424efbef",
+      "thumb": "/assets/thumbs/bb6b0382424efbef.jpg"
+    },
+    {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796694188.0,
+      "published_iso": "2026-12-08 01:43 UTC",
+      "summary": "",
+      "hash": "7e1a5044e8787ca2",
+      "thumb": "/assets/thumbs/7e1a5044e8787ca2.webp"
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1796693575.0,
+      "published_iso": "2026-12-08 01:32 UTC",
+      "summary": "",
+      "hash": "20c6adaf0b3a8739"
+    },
+    {
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796690403.0,
+      "published_iso": "2026-12-08 00:40 UTC",
+      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by...",
+      "hash": "a60f7afca1ee139e",
+      "thumb": "/assets/thumbs/a60f7afca1ee139e.jpg"
+    },
+    {
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796687477.0,
+      "published_iso": "2026-12-07 23:51 UTC",
+      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the...",
+      "hash": "4a0c3c20bddc99b1",
+      "thumb": "/assets/thumbs/4a0c3c20bddc99b1.jpg"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796685694.0,
+      "published_iso": "2026-12-07 23:21 UTC",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "hash": "6459b2c09a4f7a6f",
+      "thumb": "/assets/thumbs/6459b2c09a4f7a6f.jpg"
+    },
     {
       "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
       "url": "https://arxiv.org/abs/2612.07426",
@@ -48,7 +272,8 @@
       "published_ts": 1796678642.0,
       "published_iso": "2026-12-07 21:24 UTC",
       "summary": "In a randomised trial of 960 social scientists, those given two months of free Claude Code started 14% more projects but posted or submitted no more papers after six months, and an AI grader rated their...",
-      "hash": "931f86840bc974bf"
+      "hash": "931f86840bc974bf",
+      "thumb": "/assets/thumbs/931f86840bc974bf.jpg"
     },
     {
       "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
@@ -71,7 +296,8 @@
       "published_ts": 1796677826.0,
       "published_iso": "2026-12-07 21:10 UTC",
       "summary": "An Nvidia shareholder has filed a derivative suit in Delaware claiming the board breached its duties by reinstating Jensen Huang on 23 November, before an outside investigation finished. It says directors...",
-      "hash": "9fe1daa9f00897f5"
+      "hash": "9fe1daa9f00897f5",
+      "thumb": "/assets/thumbs/9fe1daa9f00897f5.jpg"
     },
     {
       "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
@@ -134,6 +360,18 @@
       "thumb": "/assets/thumbs/98e1ae5b267fe231.jpg"
     },
     {
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1796673382.0,
+      "published_iso": "2026-12-07 19:56 UTC",
+      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+      "hash": "66280944f583c074",
+      "thumb": "/assets/thumbs/66280944f583c074.jpg"
+    },
+    {
       "title": "Your AI search pilot worked. Elastic asks what it will cost to keep it running.",
       "url": "https://thenewstack.io/ai-search-production-costs/",
       "source": "The New Stack",
@@ -167,6 +405,17 @@
       "summary": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems ? That’s a question the 2026 GenAI for Good...",
       "hash": "f9db7d305a0ec491",
       "thumb": "/assets/thumbs/f9db7d305a0ec491.jpg"
+    },
+    {
+      "title": "Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits",
+      "url": "https://thenewstack.io/amodei-frontier-ai-legislation/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1796669984.0,
+      "published_iso": "2026-12-07 18:59 UTC",
+      "summary": "Anthropic CEO Dario Amodei is taking responsibility for mistakes in his company’s leaked federal AI legislative proposal, conceding in a",
+      "hash": "755cd31530aeb7f5"
     },
     {
       "title": "Thank You HN: Six Years of Mathematics",
@@ -321,6 +570,17 @@
       "thumb": "/assets/thumbs/458efa3de2788702.jpg"
     },
     {
+      "title": "Rückschlag für Elon Musk: Tesla und SpaceX beenden abrupt Fusionsgespräche",
+      "url": "https://www.heise.de/news/Rueckschlag-fuer-Elon-Musk-Tesla-und-SpaceX-beenden-abrupt-Fusionsgespraeche-11551829.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1796647200.0,
+      "published_iso": "2026-12-07 12:40 UTC",
+      "summary": "Seit Wochen haben Tesla und SpaceX über eine Fusion verhandelt, es sollte schnell gehen. Jetzt sind die Gespräche beendet, die Hürden waren zu hoch.",
+      "hash": "bc82a35e7332f869"
+    },
+    {
       "title": "Choosing a vendor-neutral AI coding harness",
       "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
       "source": "CNCF Blog",
@@ -343,6 +603,17 @@
       "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
       "hash": "d637683ea6c5bd92",
       "thumb": "/assets/thumbs/d637683ea6c5bd92.jpg"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1796642468.0,
+      "published_iso": "2026-12-07 11:21 UTC",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race...",
+      "hash": "89f391908513374a"
     },
     {
       "title": "Techie read the manual and learned how to anonymously troll a horrible boss",
@@ -437,277 +708,6 @@
       "published_iso": "2026-12-07 03:41 UTC",
       "summary": "",
       "hash": "825415154d05505e"
-    },
-    {
-      "title": "Avent of TinyGo: //go:inline",
-      "url": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796609063.0,
-      "published_iso": "2026-12-07 02:04 UTC",
-      "summary": "",
-      "hash": "74d5c7a9969ca523"
-    },
-    {
-      "title": "NixOS is not just a distro — it's a manifesto",
-      "url": "https://r1w1s1.github.io/articles/nixos-manifesto/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796606761.0,
-      "published_iso": "2026-12-07 01:26 UTC",
-      "summary": "",
-      "hash": "5c68c4053e77547b"
-    },
-    {
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796605521.0,
-      "published_iso": "2026-12-07 01:05 UTC",
-      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House...",
-      "hash": "62888268fe0e0c34",
-      "thumb": "/assets/thumbs/62888268fe0e0c34.jpg"
-    },
-    {
-      "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
-      "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1796603553.0,
-      "published_iso": "2026-12-07 00:32 UTC",
-      "summary": "PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!",
-      "hash": "94178ac262d76e08",
-      "thumb": "/assets/thumbs/94178ac262d76e08.jpg"
-    },
-    {
-      "title": "Kernel prepatch 7.4-rc6",
-      "url": "https://lwn.net/Articles/1111669/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1796602977.0,
-      "published_iso": "2026-12-07 00:22 UTC",
-      "summary": "The 7.4-rc6 kernel prepatch is out for testing. Linus said that things are beginning to settle, and is encouraging maintainers to get their 7.5 pull requests ready early: Put another way: the next merge...",
-      "hash": "83ca1be5960133aa"
-    },
-    {
-      "title": "\"ARR\" Stands for \"Fraud\"",
-      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796600732.0,
-      "published_iso": "2026-12-06 23:45 UTC",
-      "summary": "",
-      "hash": "cf5b290de52fede1",
-      "thumb": "/assets/thumbs/cf5b290de52fede1.jpg"
-    },
-    {
-      "title": "Create your own TLA+ tools",
-      "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796599542.0,
-      "published_iso": "2026-12-06 23:25 UTC",
-      "summary": "",
-      "hash": "d95bd48a63fc9115"
-    },
-    {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796593369.0,
-      "published_iso": "2026-12-06 21:42 UTC",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "hash": "ada9c56cad5a09a2",
-      "thumb": "/assets/thumbs/ada9c56cad5a09a2.webp"
-    },
-    {
-      "title": "The Last Human Release of SQLite",
-      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796592936.0,
-      "published_iso": "2026-12-06 21:35 UTC",
-      "summary": "",
-      "hash": "f64db4179e5c07b2",
-      "thumb": "/assets/thumbs/f64db4179e5c07b2.jpg"
-    },
-    {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796588962.0,
-      "published_iso": "2026-12-06 20:29 UTC",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "hash": "506897dade422ccd",
-      "thumb": "/assets/thumbs/506897dade422ccd.jpg"
-    },
-    {
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796588496.0,
-      "published_iso": "2026-12-06 20:21 UTC",
-      "summary": "",
-      "hash": "51f17c9e819cda79",
-      "thumb": "/assets/thumbs/51f17c9e819cda79.jpg"
-    },
-    {
-      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
-      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796587620.0,
-      "published_iso": "2026-12-06 20:07 UTC",
-      "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models...",
-      "hash": "c8055f802195ade9",
-      "thumb": "/assets/thumbs/c8055f802195ade9.jpg"
-    },
-    {
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796584319.0,
-      "published_iso": "2026-12-06 19:11 UTC",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their...",
-      "hash": "2d5f451276cd678e",
-      "thumb": "/assets/thumbs/2d5f451276cd678e.jpg"
-    },
-    {
-      "title": "The uncredited father of the CD has died",
-      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796581527.0,
-      "published_iso": "2026-12-06 18:25 UTC",
-      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back...",
-      "hash": "ead0e370247757cf",
-      "thumb": "/assets/thumbs/ead0e370247757cf.jpg"
-    },
-    {
-      "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
-      "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796580600.0,
-      "published_iso": "2026-12-06 18:10 UTC",
-      "summary": "Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and destinations in one unified...",
-      "hash": "5f3d28f7ee02eb38",
-      "thumb": "/assets/thumbs/5f3d28f7ee02eb38.jpg"
-    },
-    {
-      "title": "How fast can you break an elliptic curve?",
-      "url": "https://ecdlp.live/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796579044.0,
-      "published_iso": "2026-12-06 17:44 UTC",
-      "summary": "",
-      "hash": "5c733edd29146eb1",
-      "thumb": "/assets/thumbs/5c733edd29146eb1.png"
-    },
-    {
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796576700.0,
-      "published_iso": "2026-12-06 17:05 UTC",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "hash": "e1b226ceba425f04",
-      "thumb": "/assets/thumbs/e1b226ceba425f04.jpg"
-    },
-    {
-      "title": "Todd Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang",
-      "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1796575793.0,
-      "published_iso": "2026-12-06 16:49 UTC",
-      "summary": "US Attorney General Todd Blanche said on Sunday that the Justice Department has no evidence of a crime by Nvidia or its CEO, Jensen Huang. He also said the department is investigating the company, but not...",
-      "hash": "bb010c2e574d3580",
-      "thumb": "/assets/thumbs/bb010c2e574d3580.jpg"
-    },
-    {
-      "title": "YouTube stops paying subscription royalties for fully AI-made music",
-      "url": "https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1796574807.0,
-      "published_iso": "2026-12-06 16:33 UTC",
-      "summary": "YouTube has stopped paying subscription royalties for music made entirely by AI. Fully AI-generated songs can still earn advertising money. They no longer get a share of what fans pay for YouTube Music and...",
-      "hash": "7d8ac0ca506e3317",
-      "thumb": "/assets/thumbs/7d8ac0ca506e3317.jpg"
-    },
-    {
-      "title": "The migration pattern that turns rollback into a config change, not a fire drill",
-      "url": "https://thenewstack.io/compute-pointer-migration-rollback/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1796574600.0,
-      "published_iso": "2026-12-06 16:30 UTC",
-      "summary": "Every data platform migration has the same hidden variable: the cost of a bad rollback. That one number — how",
-      "hash": "c977ac93a70863d8"
-    },
-    {
-      "title": "Satya Nadella says AI is already capable enough for much office work",
-      "url": "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1796574298.0,
-      "published_iso": "2026-12-06 16:24 UTC",
-      "summary": "Satya Nadella says today’s AI models are already capable enough for much everyday office work. In an essay titled “The Two Frontiers of Intelligence”, Microsoft’s chief executive says companies should match...",
-      "hash": "07c5d667784dd53c",
-      "thumb": "/assets/thumbs/07c5d667784dd53c.jpg"
-    },
-    {
-      "title": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796574075.0,
-      "published_iso": "2026-12-06 16:21 UTC",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their...",
-      "hash": "37a15557d782a080",
-      "thumb": "/assets/thumbs/37a15557d782a080.jpg"
-    },
-    {
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1796574037.0,
-      "published_iso": "2026-12-06 16:20 UTC",
-      "summary": "",
-      "hash": "b41ac3545b2253de",
-      "thumb": "/assets/thumbs/b41ac3545b2253de.jpg"
     }
   ]
 }
