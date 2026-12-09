@@ -253,8 +253,9 @@ def strip_edge_scripts(html: bytes) -> bytes:
 
 def first_difference(served: bytes, built: bytes) -> str:
     index = next((i for i, (a, b) in enumerate(zip(served, built)) if a != b), min(len(served), len(built)))
-    window = served[max(0, index - 40):index + 160].decode("utf-8", "replace")
-    return f"at byte {index}, production has: {window!r}"
+    def around(data: bytes) -> str:
+        return data[max(0, index - 40):index + 160].decode("utf-8", "replace")
+    return f"at byte {index}, production has: {around(served)!r}, the build has: {around(built)!r}"
 
 
 def compare(base: str, commit: str, bust: str, site: Path | None = None) -> None:
@@ -275,7 +276,9 @@ def compare(base: str, commit: str, bust: str, site: Path | None = None) -> None
         built = built_file.read_bytes()
         if hashlib.sha256(built).hexdigest() != digest:
             raise PipelineError(f"{name} differs from the build (local copy does not match the manifest)")
-        if strip_edge_scripts(served) != strip_edge_scripts(built):
+        served, built = strip_edge_scripts(served), strip_edge_scripts(built)
+        # Cloudflare may also add a line break next to the scripts it inserts.
+        if served != built and b"".join(served.split()) != b"".join(built.split()):
             raise PipelineError(f"{name} differs from the build {first_difference(served, built)}")
 
 

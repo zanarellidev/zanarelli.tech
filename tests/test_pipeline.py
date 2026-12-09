@@ -170,7 +170,7 @@ class VerifyTests(SiteRepository):
         shutil.copytree(self.out, built)
         page = self.out / "index.html"
         original = page.read_bytes()
-        injected = b'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{}"></script>'
+        injected = b'\n<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v1" data-cf-beacon="{}"></script>\n'
         page.write_bytes(original.replace(b"</body>", injected + b"</body>") if b"</body>" in original else original + injected)
         with pipeline.serve(self.out) as url:
             with self.assertRaisesRegex(pipeline.PipelineError, "index.html differs"):
