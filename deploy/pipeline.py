@@ -13,6 +13,7 @@ import functools
 import hashlib
 import http.server
 import json
+import os
 import re
 import shutil
 import socket
@@ -228,18 +229,57 @@ def fetch(url: str) -> bytes:
         return response.read()
 
 
-def compare(base: str, commit: str, bust: str) -> None:
+# Cloudflare, in front of the site, adds its own <script> tags to HTML responses
+# (bot detection, Web Analytics, e-mail decoding). They all load from /cdn-cgi/
+# or cloudflareinsights.com; everything else must still match byte for byte.
+EDGE_MARKERS = (b"/cdn-cgi/", b"cloudflareinsights.com")
+
+
+def strip_edge_scripts(html: bytes) -> bytes:
+    """Drop the <script> blocks that load from Cloudflare; keep every other byte."""
+    lower, kept, position = html.lower(), [], 0
+    while (start := lower.find(b"<script", position)) != -1:
+        end = lower.find(b"</script>", start)
+        if end == -1:
+            break
+        end += len(b"</script>")
+        kept.append(html[position:start])
+        if not any(marker in lower[start:end] for marker in EDGE_MARKERS):
+            kept.append(html[start:end])
+        position = end
+    kept.append(html[position:])
+    return b"".join(kept)
+
+
+def first_difference(served: bytes, built: bytes) -> str:
+    index = next((i for i, (a, b) in enumerate(zip(served, built)) if a != b), min(len(served), len(built)))
+    window = served[max(0, index - 40):index + 160].decode("utf-8", "replace")
+    return f"at byte {index}, production has: {window!r}"
+
+
+def compare(base: str, commit: str, bust: str, site: Path | None = None) -> None:
     """Fail unless production serves the build of this commit, byte for byte."""
     manifest = json.loads(fetch(f"{base}/version.json{bust}"))
     if manifest["commit"] != commit:
         raise PipelineError(f"production serves {manifest['commit'][:7]}, expected {commit[:7]}")
     for name, digest in manifest["files"].items():
         # GitHub Pages consumes CNAME and does not serve it.
-        if name != "CNAME" and hashlib.sha256(fetch(f"{base}/{name}{bust}")).hexdigest() != digest:
+        if name == "CNAME":
+            continue
+        served = fetch(f"{base}/{name}{bust}")
+        if hashlib.sha256(served).hexdigest() == digest:
+            continue
+        built_file = site / name if site else None
+        if not (name.endswith(".html") and built_file and built_file.is_file()):
             raise PipelineError(f"{name} differs from the build")
+        built = built_file.read_bytes()
+        if hashlib.sha256(built).hexdigest() != digest:
+            raise PipelineError(f"{name} differs from the build (local copy does not match the manifest)")
+        if strip_edge_scripts(served) != strip_edge_scripts(built):
+            raise PipelineError(f"{name} differs from the build {first_difference(served, built)}")
 
 
-def verify(base: str, commit: str, timeout: float = 600, wait: float = 15) -> None:
+def verify(base: str, commit: str, timeout: float = 600, wait: float = 15, site: Path | None = None) -> None:
     """Retry the comparison while the CDN catches up."""
     base = base.rstrip("/")
     deadline = time.monotonic() + timeout
@@ -247,7 +287,7 @@ def verify(base: str, commit: str, timeout: float = 600, wait: float = 15) -> No
     while True:
         attempt += 1
         try:
-            compare(base, commit, f"?v={commit[:12]}-{attempt}")
+            compare(base, commit, f"?v={commit[:12]}-{attempt}", site)
             return
         except (OSError, ValueError, KeyError, PipelineError) as error:
             if time.monotonic() >= deadline:
@@ -465,7 +505,7 @@ COMMANDS = {
     "check": lambda args: check(ROOT, Path(args.out).resolve()),
     "smoke": lambda args: smoke(ROOT, Path(args.out).resolve()),
     "check-data": lambda args: require_valid_data(),
-    "verify": lambda args: verify(load_config(ROOT)["url"], args.commit),
+    "verify": lambda args: verify(load_config(ROOT)["url"], args.commit, site=Path(args.site).resolve()),
     "audit": lambda args: audit(load_config(ROOT)["url"]),
     "audit-auth": lambda args: audit_auth(args.url),
     "sarif-gate": lambda args: require_no_findings(args.directory),
@@ -483,7 +523,9 @@ def main(argv: list[str] | None = None) -> int:
     for name in ("check-data", "audit", "next-version", "versions"):
         commands.add_parser(name)
     commands.add_parser("audit-auth").add_argument("url", nargs="?", default="https://auth.zanarelli.dev")
-    commands.add_parser("verify").add_argument("commit")
+    verify_parser = commands.add_parser("verify")
+    verify_parser.add_argument("commit")
+    verify_parser.add_argument("site", nargs="?", default="_site")
     commands.add_parser("sarif-gate").add_argument("directory")
     commands.add_parser("rollback").add_argument("tag")
     args = parser.parse_args(argv)
@@ -492,6 +534,10 @@ def main(argv: list[str] | None = None) -> int:
         COMMANDS[args.command](args)
     except (PipelineError, OSError, subprocess.TimeoutExpired) as error:
         print(f"error: {error}", file=sys.stderr)
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            # Show the reason on the run page and in the failure e-mail, not only in the log.
+            summary = " | ".join(str(error).splitlines())[:900]
+            print(f"::error title=pipeline {args.command}::{summary}")
         return 1
     return 0
 

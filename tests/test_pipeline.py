@@ -164,6 +164,22 @@ class VerifyTests(SiteRepository):
             with self.assertRaisesRegex(pipeline.PipelineError, "app.js differs"):
                 pipeline.verify(url, manifest["commit"], timeout=0, wait=0)
 
+    def test_ignores_only_the_scripts_cloudflare_adds_to_html(self):
+        manifest = pipeline.build(self.root, self.out)
+        built = self.out.with_name(self.out.name + "-built")
+        shutil.copytree(self.out, built)
+        page = self.out / "index.html"
+        original = page.read_bytes()
+        injected = b'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{}"></script>'
+        page.write_bytes(original.replace(b"</body>", injected + b"</body>") if b"</body>" in original else original + injected)
+        with pipeline.serve(self.out) as url:
+            with self.assertRaisesRegex(pipeline.PipelineError, "index.html differs"):
+                pipeline.verify(url, manifest["commit"], timeout=0, wait=0)
+            pipeline.verify(url, manifest["commit"], timeout=0, wait=0, site=built)
+            page.write_bytes(original.replace(b"<", b"<!-- changed --><", 1))
+            with self.assertRaisesRegex(pipeline.PipelineError, "index.html differs from the build at byte"):
+                pipeline.verify(url, manifest["commit"], timeout=0, wait=0, site=built)
+
 
 class SecurityTests(unittest.TestCase):
     def sarif(self, *results):
