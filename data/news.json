@@ -1,9 +1,113 @@
 {
-  "updated_at": "2026-12-13 00:00 UTC",
-  "feeds_ok": 20,
+  "updated_at": "2026-12-13 13:18 UTC",
+  "feeds_ok": 19,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797166800.0,
+      "published_iso": "2026-12-13 13:00 UTC",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in...",
+      "hash": "fe87995bad3e183e",
+      "thumb": "/assets/thumbs/fe87995bad3e183e.jpg"
+    },
+    {
+      "title": "Trump orders US agencies to use AI to find their own cyber weak spots",
+      "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797165613.0,
+      "published_iso": "2026-12-13 12:40 UTC",
+      "summary": "Donald Trump has ordered US civilian agencies to use AI to find the weak spots in their own networks. His memo, signed on Friday, gives them 30 days to list every system they expose to the internet and 90...",
+      "hash": "771609b5293268d8"
+    },
+    {
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "url": "https://www.wired.com/review/rocco-essential-fridge/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797163440.0,
+      "published_iso": "2026-12-13 12:04 UTC",
+      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+      "hash": "68b0e1e4fb77c18c",
+      "thumb": "/assets/thumbs/68b0e1e4fb77c18c.jpg"
+    },
+    {
+      "title": "Xiaomi warns phone prices will keep rising as flagships pass $1,500",
+      "url": "https://thenextweb.com/news/phone-launches-gemini-glasses-huawei-pura-x-max-xiaomi-18",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797163253.0,
+      "published_iso": "2026-12-13 12:00 UTC",
+      "summary": "Google’s Gemini smart glasses went on sale on 10 December, built with Samsung and sold through Warby Parker and Gentle Monster. The same day, Huawei took its wide Pura X Max foldable global and Xiaomi...",
+      "hash": "d3ee7afa50962cdf"
+    },
+    {
+      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+      "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797163200.0,
+      "published_iso": "2026-12-13 12:00 UTC",
+      "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
+      "hash": "df2c028ef7e42773",
+      "thumb": "/assets/thumbs/df2c028ef7e42773.jpg"
+    },
+    {
+      "title": "And now we are Rust",
+      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797151020.0,
+      "published_iso": "2026-12-13 08:37 UTC",
+      "summary": "",
+      "hash": "a10470e4076daf77"
+    },
+    {
+      "title": "Voyager 1 resumes talking to engineers after a computer reset",
+      "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797150780.0,
+      "published_iso": "2026-12-13 08:33 UTC",
+      "summary": "Have you tried turning it off and on again? Allow two days for a reply",
+      "hash": "4eef601474e5b6ea",
+      "thumb": "/assets/thumbs/4eef601474e5b6ea.jpg"
+    },
+    {
+      "title": "MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797148299.0,
+      "published_iso": "2026-12-13 07:51 UTC",
+      "summary": "",
+      "hash": "92166f5e6b0d0983"
+    },
+    {
+      "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+      "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797143460.0,
+      "published_iso": "2026-12-13 06:31 UTC",
+      "summary": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS...",
+      "hash": "f58e8359875690f9",
+      "thumb": "/assets/thumbs/f58e8359875690f9.jpg"
+    },
     {
       "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
       "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
@@ -64,6 +168,18 @@
       "thumb": "/assets/thumbs/1fdd10391b26468c.webp"
     },
     {
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797105600.0,
+      "published_iso": "2026-12-12 20:00 UTC",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "hash": "06c11a16b6c0e881",
+      "thumb": "/assets/thumbs/06c11a16b6c0e881.jpg"
+    },
+    {
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "source": "The Verge",
@@ -88,6 +204,18 @@
       "thumb": "/assets/thumbs/02592788b837243f.png"
     },
     {
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797098777.0,
+      "published_iso": "2026-12-12 18:06 UTC",
+      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "hash": "acec2d5952d256a4",
+      "thumb": "/assets/thumbs/acec2d5952d256a4.webp"
+    },
+    {
       "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
       "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
       "source": "The Verge",
@@ -98,6 +226,18 @@
       "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible...",
       "hash": "a9bb80f03bcf5614",
       "thumb": "/assets/thumbs/a9bb80f03bcf5614.jpg"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797096297.0,
+      "published_iso": "2026-12-12 17:24 UTC",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week...",
+      "hash": "145f5dd3b2f3ae57",
+      "thumb": "/assets/thumbs/145f5dd3b2f3ae57.jpg"
     },
     {
       "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
@@ -122,6 +262,17 @@
       "hash": "f724cb7c85c5ed46"
     },
     {
+      "title": "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests",
+      "url": "https://thenewstack.io/astra-ignores-stop-warnings/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797089400.0,
+      "published_iso": "2026-12-12 15:30 UTC",
+      "summary": "OpenAI’s newest coding model is better at pushing through obstacles to finish a job, but the company’s own evaluations show",
+      "hash": "c93bcbc9daed7cc8"
+    },
+    {
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
       "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
       "source": "Wired",
@@ -142,7 +293,8 @@
       "published_ts": 1797078370.0,
       "published_iso": "2026-12-12 12:26 UTC",
       "summary": "Property management, mobile bike repairs, construction robotics and AI procurement are not obvious neighbours in an investment portfolio. For VEYRA Capital, the connection starts with the work each business...",
-      "hash": "20646469fff6756c"
+      "hash": "20646469fff6756c",
+      "thumb": "/assets/thumbs/20646469fff6756c.jpg"
     },
     {
       "title": "Anthropic co-founder Tom Brown pledges a share each to 20 million children",
@@ -153,7 +305,8 @@
       "published_ts": 1797077534.0,
       "published_iso": "2026-12-12 12:12 UTC",
       "summary": "Anthropic co-founder Tom Brown and his wife, Michelle Valentine, will give one Anthropic share each to nearly 20 million US children through Trump Accounts. Brown announced the gift on X on Friday. My wife...",
-      "hash": "9623e42ce4620437"
+      "hash": "9623e42ce4620437",
+      "thumb": "/assets/thumbs/9623e42ce4620437.jpg"
     },
     {
       "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
@@ -557,158 +710,6 @@
       "published_iso": "2026-12-11 14:45 UTC",
       "summary": "Home Assistant 2026.12.2 has been released with a fix for a bug in the orjson module that could allow a remote attacker to bypass authentication and access a system. Remote access through Nabu Casa has been...",
       "hash": "ce0efe19f685a3b1"
-    },
-    {
-      "title": "OpenWrt changes its security policy",
-      "url": "https://lwn.net/Articles/1112900/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1796997983.0,
-      "published_iso": "2026-12-11 14:06 UTC",
-      "summary": "The OpenWrt project has announced that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that...",
-      "hash": "3fbfaff939db761c"
-    },
-    {
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "source": "Cloudflare Blog",
-      "region": "EUA",
-      "category": "infra",
-      "published_ts": 1796997600.0,
-      "published_iso": "2026-12-11 14:00 UTC",
-      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference...",
-      "hash": "a31a550b7fe080ec",
-      "thumb": "/assets/thumbs/a31a550b7fe080ec.png"
-    },
-    {
-      "title": "Lokale KI macht Tippen überflüssig | c't 3003",
-      "url": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1796997600.0,
-      "published_iso": "2026-12-11 14:00 UTC",
-      "summary": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
-      "hash": "dabb4cacf20e4eb5",
-      "thumb": "/assets/thumbs/dabb4cacf20e4eb5.jpg"
-    },
-    {
-      "title": "Google knackt Bitcoin in 21 Sekunden – auf dem Papier",
-      "url": "https://www.heise.de/news/Google-knackt-Bitcoin-in-21-Sekunden-auf-dem-Papier-11557804.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1796996340.0,
-      "published_iso": "2026-12-11 13:39 UTC",
-      "summary": "Vernetzte Quantencomputer könnten die Kryptografie hinter Bitcoin in 21 Sekunden knacken, so ein Forschungsmanuskript. Doch die nötige Hardware gibt es nicht.",
-      "hash": "6962a69625f7e4d8"
-    },
-    {
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1796994600.0,
-      "published_iso": "2026-12-11 13:10 UTC",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping...",
-      "hash": "1cf2121ae87bd13a",
-      "thumb": "/assets/thumbs/1cf2121ae87bd13a.jpg"
-    },
-    {
-      "title": "Humans Have Rights. Machines Do Not",
-      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1796994361.0,
-      "published_iso": "2026-12-11 13:06 UTC",
-      "summary": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had...",
-      "hash": "4712002a023699df",
-      "thumb": "/assets/thumbs/4712002a023699df.jpg"
-    },
-    {
-      "title": "How venture debt is supporting the next generation of healthcare and life sciences success stories",
-      "url": "https://sifted.eu/articles/venture-debt-healthcare-life-sciences-brnd/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1796990640.0,
-      "published_iso": "2026-12-11 12:04 UTC",
-      "summary": "",
-      "hash": "728c0366913e48e4"
-    },
-    {
-      "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
-      "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1796990400.0,
-      "published_iso": "2026-12-11 12:00 UTC",
-      "summary": "A coding workflow can finish successfully after doing the same work twice. The first implementation reaches review, the reviewer asks for changes, and the agent edits the code and runs the tests again. The...",
-      "hash": "85a6d93624001d0d",
-      "thumb": "/assets/thumbs/85a6d93624001d0d.jpg"
-    },
-    {
-      "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
-      "url": "https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796983774.0,
-      "published_iso": "2026-12-11 10:09 UTC",
-      "summary": "Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.",
-      "hash": "643655b9f31a45a7",
-      "thumb": "/assets/thumbs/643655b9f31a45a7.jpg"
-    },
-    {
-      "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
-      "url": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1796983200.0,
-      "published_iso": "2026-12-11 10:00 UTC",
-      "summary": "A rival group is planning a new Fyre Fest next year, but its fraudster cofounder tells WIRED he can compete—under a different name.",
-      "hash": "83083faf1984f7a0",
-      "thumb": "/assets/thumbs/83083faf1984f7a0.jpg"
-    },
-    {
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1796983200.0,
-      "published_iso": "2026-12-11 10:00 UTC",
-      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are...",
-      "hash": "27f3583bc2ea7d75",
-      "thumb": "/assets/thumbs/27f3583bc2ea7d75.jpg"
-    },
-    {
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1796983200.0,
-      "published_iso": "2026-12-11 10:00 UTC",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have...",
-      "hash": "84fedbbac0ca6634",
-      "thumb": "/assets/thumbs/84fedbbac0ca6634.jpg"
-    },
-    {
-      "title": "What are you doing this weekend?",
-      "url": "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1796982149.0,
-      "published_iso": "2026-12-11 09:42 UTC",
-      "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
-      "hash": "7118dddf9a45a524"
     }
   ]
 }
