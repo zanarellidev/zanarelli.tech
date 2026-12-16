@@ -1,9 +1,268 @@
 {
-  "updated_at": "2026-12-16 15:20 UTC",
+  "updated_at": "2026-12-16 23:01 UTC",
   "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797460804.0,
+      "published_iso": "2026-12-16 22:40 UTC",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "hash": "ff16246ed131edb9",
+      "thumb": "/assets/thumbs/ff16246ed131edb9.webp"
+    },
+    {
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797460249.0,
+      "published_iso": "2026-12-16 22:30 UTC",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "hash": "9320e06b9b19d0ff",
+      "thumb": "/assets/thumbs/9320e06b9b19d0ff.webp"
+    },
+    {
+      "title": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
+      "url": "https://thenewstack.io/anthropic-arm-hardware-standard/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797459906.0,
+      "published_iso": "2026-12-16 22:25 UTC",
+      "summary": "Anthropic announced Wednesday that Arm is a leading co-developer of the Model Hardware Standard (MHS), extending the specification to let",
+      "hash": "fb9a2b0e45b88975"
+    },
+    {
+      "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797458812.0,
+      "published_iso": "2026-12-16 22:06 UTC",
+      "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+      "hash": "1fedc2913fa34906",
+      "thumb": "/assets/thumbs/1fedc2913fa34906.jpg"
+    },
+    {
+      "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+      "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797456088.0,
+      "published_iso": "2026-12-16 21:21 UTC",
+      "summary": "Chipmakers earmark nearly $100B for new fab capacity",
+      "hash": "ae97619c6bf33d6c",
+      "thumb": "/assets/thumbs/ae97619c6bf33d6c.jpg"
+    },
+    {
+      "title": "Faster Program Loading on Linux",
+      "url": "https://arxiv.org/abs/2612.23814",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797455872.0,
+      "published_iso": "2026-12-16 21:17 UTC",
+      "summary": "Abstract: Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page...",
+      "hash": "1cb1a9762ccfaca3",
+      "thumb": "/assets/thumbs/1cb1a9762ccfaca3.png"
+    },
+    {
+      "title": "Feed readers have design issues",
+      "url": "https://dynomight.net/feed-readers/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797455420.0,
+      "published_iso": "2026-12-16 21:10 UTC",
+      "summary": "",
+      "hash": "2e8dbdb76ebbfcfb",
+      "thumb": "/assets/thumbs/2e8dbdb76ebbfcfb.jpg"
+    },
+    {
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797453900.0,
+      "published_iso": "2026-12-16 20:45 UTC",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "hash": "cba2c481b62d1b12",
+      "thumb": "/assets/thumbs/cba2c481b62d1b12.jpg"
+    },
+    {
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797453000.0,
+      "published_iso": "2026-12-16 20:30 UTC",
+      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the...",
+      "hash": "9b3a007e391caf6a",
+      "thumb": "/assets/thumbs/9b3a007e391caf6a.jpg"
+    },
+    {
+      "title": "Gemini Notebook’s new audio summaries add music, sound effects and accents",
+      "url": "https://thenextweb.com/news/google-gemini-notebook-immersive-audio-overviews-beta",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797452836.0,
+      "published_iso": "2026-12-16 20:27 UTC",
+      "summary": "Google has launched Immersive Audio Overviews in beta for Gemini Notebook, formerly NotebookLM. The new format turns a notebook’s sources into a show with music, sound effects and several voices, styled by...",
+      "hash": "081b10d543e40ed7"
+    },
+    {
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797452516.0,
+      "published_iso": "2026-12-16 20:21 UTC",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was...",
+      "hash": "0c8696af6c680815",
+      "thumb": "/assets/thumbs/0c8696af6c680815.jpg"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797451645.0,
+      "published_iso": "2026-12-16 20:07 UTC",
+      "summary": "",
+      "hash": "aca19848d698d837",
+      "thumb": "/assets/thumbs/aca19848d698d837.png"
+    },
+    {
+      "title": "Own Your Phone Initiative",
+      "url": "https://www.ownyourphone.org/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797451105.0,
+      "published_iso": "2026-12-16 19:58 UTC",
+      "summary": "",
+      "hash": "0155ff50ce929389",
+      "thumb": "/assets/thumbs/0155ff50ce929389.png"
+    },
+    {
+      "title": "EU accepts AliExpress plan to curb illegal goods after €550M fine",
+      "url": "https://thenextweb.com/news/eu-accepts-aliexpress-dsa-action-plan-illegal-products",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797450986.0,
+      "published_iso": "2026-12-16 19:56 UTC",
+      "summary": "The European Commission has accepted AliExpress’s plan to stop illegal products spreading on its marketplace, five months after fining it €550M under the Digital Services Act. AliExpress must add...",
+      "hash": "466f8f8c3cd1b902"
+    },
+    {
+      "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
+      "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1797447601.0,
+      "published_iso": "2026-12-16 19:00 UTC",
+      "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems?...",
+      "hash": "5eacef3801997d00",
+      "thumb": "/assets/thumbs/5eacef3801997d00.jpg"
+    },
+    {
+      "title": "Developers are putting AI agents to work. Can they see the full picture?",
+      "url": "https://thenewstack.io/opensearchcon-2027-europe-speaker-proposals/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797444347.0,
+      "published_iso": "2026-12-16 18:05 UTC",
+      "summary": "OpenSearchCon Europe is back for another two-day event on April 7-8, 2027, in Berlin, bringing together the growing OpenSearch community",
+      "hash": "be36591952bbe1c1"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub Blog",
+      "region": "EUA",
+      "category": "software",
+      "published_ts": 1797442304.0,
+      "published_iso": "2026-12-16 17:31 UTC",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day.",
+      "hash": "59bc889e8b953000",
+      "thumb": "/assets/thumbs/59bc889e8b953000.png"
+    },
+    {
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "source": "Pragmatic Engineer",
+      "region": "Europa/Global",
+      "category": "software",
+      "published_ts": 1797440792.0,
+      "published_iso": "2026-12-16 17:06 UTC",
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "hash": "691cda6ef4b472a7",
+      "thumb": "/assets/thumbs/691cda6ef4b472a7.jpg"
+    },
+    {
+      "title": "i-Kfz-App: Schon 150.000 digitale Führerscheine",
+      "url": "https://www.heise.de/news/i-Kfz-App-Schon-150-000-digitale-Fuehrerscheine-11563547.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1797437280.0,
+      "published_iso": "2026-12-16 16:08 UTC",
+      "summary": "150.000 Führerscheine haben Bundesbürger schon in die i-Kfz-App gefüttert – ganz zur Freude der verantwortlichen Minister. Fragen bleiben dennoch offen.",
+      "hash": "e860557545d72918",
+      "thumb": "/assets/thumbs/e860557545d72918.jpg"
+    },
+    {
+      "title": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+      "url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797436403.0,
+      "published_iso": "2026-12-16 15:53 UTC",
+      "summary": "",
+      "hash": "43a133e9c7639c75",
+      "thumb": "/assets/thumbs/43a133e9c7639c75.png"
+    },
+    {
+      "title": "[$] Late-bound argument defaults for Python",
+      "url": "https://lwn.net/Articles/1112333/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1797436382.0,
+      "published_iso": "2026-12-16 15:53 UTC",
+      "summary": "Argument defaults for Python functions are calculated when the function is defined, which can lead to some unexpected behavior at times. Five years ago, Chris Angelico proposed a way to generate those...",
+      "hash": "0f10a27e9017cddb"
+    },
+    {
+      "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+      "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797435480.0,
+      "published_iso": "2026-12-16 15:38 UTC",
+      "summary": "Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol. It includes a...",
+      "hash": "43d041f3bbb3d35f",
+      "thumb": "/assets/thumbs/43d041f3bbb3d35f.jpg"
+    },
     {
       "title": "Orange Collective has a new playbook for AI-native venture capital",
       "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
@@ -25,7 +284,8 @@
       "published_ts": 1797433950.0,
       "published_iso": "2026-12-16 15:12 UTC",
       "summary": "State attorneys general have reached tentative privacy deals with Character.AI, clearing a path for its sale to a new buyer and to Disney. The bankrupt chatbot maker struck the deals over the weekend, its...",
-      "hash": "38f6faa451a37d2b"
+      "hash": "38f6faa451a37d2b",
+      "thumb": "/assets/thumbs/38f6faa451a37d2b.jpg"
     },
     {
       "title": "The New York Times licenses its journalism to Google’s AI products",
@@ -36,7 +296,8 @@
       "published_ts": 1797433738.0,
       "published_iso": "2026-12-16 15:08 UTC",
       "summary": "The New York Times will let Google use its journalism in the tech company’s AI products and services, under a multiyear expansion of a commercial relationship the two already had. The publisher announced...",
-      "hash": "acdddf70d8e0c253"
+      "hash": "acdddf70d8e0c253",
+      "thumb": "/assets/thumbs/acdddf70d8e0c253.jpg"
     },
     {
       "title": "A Gentle Introduction to Xenomai (Sigma Star)",
@@ -156,6 +417,18 @@
       "thumb": "/assets/thumbs/152f965aeb235bb3.png"
     },
     {
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "source": "Cloudflare Blog",
+      "region": "EUA",
+      "category": "infra",
+      "published_ts": 1797429600.0,
+      "published_iso": "2026-12-16 14:00 UTC",
+      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+      "hash": "f70c2bcbe43db695",
+      "thumb": "/assets/thumbs/f70c2bcbe43db695.png"
+    },
+    {
       "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "source": "TechCrunch",
@@ -227,6 +500,17 @@
       "thumb": "/assets/thumbs/a08de79d73d8c9b6.jpg"
     },
     {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1797427800.0,
+      "published_iso": "2026-12-16 13:30 UTC",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are...",
+      "hash": "5f6f56d9fead80bc"
+    },
+    {
       "title": "Nftables, named sets, and counting things (some notes)",
       "url": "https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters",
       "source": "Lobste.rs",
@@ -236,6 +520,17 @@
       "published_iso": "2026-12-16 13:05 UTC",
       "summary": "",
       "hash": "9978cca217743e50"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1797426000.0,
+      "published_iso": "2026-12-16 13:00 UTC",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI...",
+      "hash": "a89db8f6c16f0d6a"
     },
     {
       "title": "Klassisches Outlook bleibt bis mindestens 2035",
@@ -297,6 +592,17 @@
       "thumb": "/assets/thumbs/db0434f8faaa6edd.jpg"
     },
     {
+      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797421500.0,
+      "published_iso": "2026-12-16 11:45 UTC",
+      "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
+      "hash": "3d2d0e926f370e79"
+    },
+    {
       "title": "The hidden cost of deciding fast: why leaders misread their own pressure",
       "url": "https://sifted.eu/articles/hidden-cost-of-deciding-fast-brnd/",
       "source": "Sifted",
@@ -319,6 +625,17 @@
       "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal...",
       "hash": "1da8f3fe2b8f0412",
       "thumb": "/assets/thumbs/1da8f3fe2b8f0412.jpg"
+    },
+    {
+      "title": "The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires",
+      "url": "https://sifted.eu/articles/the-2027-burn-list/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797417607.0,
+      "published_iso": "2026-12-16 10:40 UTC",
+      "summary": "",
+      "hash": "bf3651dfb8808a95"
     },
     {
       "title": "BSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten",
@@ -345,6 +662,28 @@
       "thumb": "/assets/thumbs/11a94563aec9dbf1.jpg"
     },
     {
+      "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+      "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797411600.0,
+      "published_iso": "2026-12-16 09:00 UTC",
+      "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and...",
+      "hash": "97e4bfb31015486b"
+    },
+    {
+      "title": "„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
+      "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1797411480.0,
+      "published_iso": "2026-12-16 08:58 UTC",
+      "summary": "Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.",
+      "hash": "92d0c9f162fbcdf0"
+    },
+    {
       "title": "Sky blue is the future of LG’s RGB LED TVs",
       "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
       "source": "The Verge",
@@ -366,346 +705,6 @@
       "published_iso": "2026-12-16 00:36 UTC",
       "summary": "",
       "hash": "fec49a11119163b3"
-    },
-    {
-      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797381000.0,
-      "published_iso": "2026-12-16 00:30 UTC",
-      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-      "hash": "a0fb9b3e4b4ff77a",
-      "thumb": "/assets/thumbs/a0fb9b3e4b4ff77a.webp"
-    },
-    {
-      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797380920.0,
-      "published_iso": "2026-12-16 00:28 UTC",
-      "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-      "hash": "2d368735e371453f",
-      "thumb": "/assets/thumbs/2d368735e371453f.jpg"
-    },
-    {
-      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1797380861.0,
-      "published_iso": "2026-12-16 00:27 UTC",
-      "summary": "Meet 'dynamic weird machine programming'",
-      "hash": "d241f61c92a91fef",
-      "thumb": "/assets/thumbs/d241f61c92a91fef.jpg"
-    },
-    {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797380819.0,
-      "published_iso": "2026-12-16 00:26 UTC",
-      "summary": "",
-      "hash": "72f28014a0a68514"
-    },
-    {
-      "title": "Drone airline Morpheus raises €10.4M and plans a fleet of 100 aircraft",
-      "url": "https://thenextweb.com/news/morpheus-drone-airline-10-4m-funding-dortmund",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797379288.0,
-      "published_iso": "2026-12-16 00:01 UTC",
-      "summary": "Morpheus Logistik, a drone airline from Dortmund, has raised €10.4 million to grow its fleet and fly abroad. It combines a €4.4 million seed round from 15 investors with a €6 million loan. The State of...",
-      "hash": "16d9a9ea22679ae0",
-      "thumb": "/assets/thumbs/16d9a9ea22679ae0.jpg"
-    },
-    {
-      "title": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
-      "url": "https://thenewstack.io/hex-duckdb-agentic-analytics/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797379240.0,
-      "published_iso": "2026-12-16 00:00 UTC",
-      "summary": "Hex CEO and co-founder Barry McCardel explains how an agent-native architecture, DuckDB, and AWS infrastructure are making AI-powered data analytics faster, less expensive and more accessible.",
-      "hash": "326d58c80235135a"
-    },
-    {
-      "title": "Computing an inverse modulo a power of two",
-      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797377803.0,
-      "published_iso": "2026-12-15 23:36 UTC",
-      "summary": "",
-      "hash": "c68c9e74d58992d0"
-    },
-    {
-      "title": "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
-      "url": "https://thenewstack.io/ai-agents-rust-migration/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797373264.0,
-      "published_iso": "2026-12-15 22:21 UTC",
-      "summary": "When autonomous software development company Blitzy rewrote the Linux Bluetooth stack, BlueZ, from C to Rust, 4,339 tests passed without",
-      "hash": "fbad12b1206678c4"
-    },
-    {
-      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1797373264.0,
-      "published_iso": "2026-12-15 22:21 UTC",
-      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-      "hash": "af3bb6386f653afe",
-      "thumb": "/assets/thumbs/af3bb6386f653afe.jpg"
-    },
-    {
-      "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
-      "url": "https://www.namtao.com/it-s-not-wasted-data",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797372149.0,
-      "published_iso": "2026-12-15 22:02 UTC",
-      "summary": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c Comments",
-      "hash": "3457c45b81e3497e"
-    },
-    {
-      "title": "Gemini’s computer use is now free on Mac",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797371114.0,
-      "published_iso": "2026-12-15 21:45 UTC",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview...",
-      "hash": "cb54ba7291cbad39",
-      "thumb": "/assets/thumbs/cb54ba7291cbad39.jpg"
-    },
-    {
-      "title": "Google makes Gemini’s computer use on Mac free, but not in Europe",
-      "url": "https://thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797366370.0,
-      "published_iso": "2026-12-15 20:26 UTC",
-      "summary": "Google is rolling out computer use in its Gemini app for Mac to free users in the US, India, Japan and South Korea, a month after launching it for paid plans. Gemini works in its own virtual display across...",
-      "hash": "7027c8798d80248d"
-    },
-    {
-      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-      "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797364882.0,
-      "published_iso": "2026-12-15 20:01 UTC",
-      "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
-      "hash": "8a878a49dcd31479",
-      "thumb": "/assets/thumbs/8a878a49dcd31479.jpg"
-    },
-    {
-      "title": "Kdenlive 26.12 released",
-      "url": "https://lwn.net/Articles/1114207/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1797361887.0,
-      "published_iso": "2026-12-15 19:11 UTC",
-      "summary": "Version 26.12 of the Kdenlive video editor has been released. Continuing the focus on stability, which has become a tradition in 2026, the team fixed 32 crashes and many bugs. This release comes with a lot...",
-      "hash": "34afa9d453b2e04b"
-    },
-    {
-      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-      "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797361430.0,
-      "published_iso": "2026-12-15 19:03 UTC",
-      "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
-      "hash": "a475a549811a89b1",
-      "thumb": "/assets/thumbs/a475a549811a89b1.jpg"
-    },
-    {
-      "title": "i-Kfz-App ist bereit für den digitalen Führerschein",
-      "url": "https://www.heise.de/news/i-Kfz-App-ist-bereit-fuer-den-digitalen-Fuehrerschein-11562136.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797357060.0,
-      "published_iso": "2026-12-15 17:51 UTC",
-      "summary": "Am Mittwoch will die Bundesregierung den digitalen Führerschein offiziell vorstellen, die i-Kfz-App ist jetzt schon so weit.",
-      "hash": "cab0b7c6aa422d2f",
-      "thumb": "/assets/thumbs/cab0b7c6aa422d2f.png"
-    },
-    {
-      "title": "One dev, a new language, three months: the story of Exact",
-      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-      "source": "Pragmatic Engineer",
-      "region": "Europa/Global",
-      "category": "software",
-      "published_ts": 1797356245.0,
-      "published_iso": "2026-12-15 17:37 UTC",
-      "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
-      "hash": "a07ea9273c66a06c",
-      "thumb": "/assets/thumbs/a07ea9273c66a06c.jpg"
-    },
-    {
-      "title": "EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht",
-      "url": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797353640.0,
-      "published_iso": "2026-12-15 16:54 UTC",
-      "summary": "Das EU-Parlament hat Zahlungsdiensteverordnung und PSD3 verabschiedet: mehr Betrugsschutz, Transparenz und Pflichten für Banken und Plattformen.",
-      "hash": "58d2c409cd937060",
-      "thumb": "/assets/thumbs/58d2c409cd937060.jpg"
-    },
-    {
-      "title": "What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
-      "url": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1797352048.0,
-      "published_iso": "2026-12-15 16:27 UTC",
-      "summary": "What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain...",
-      "hash": "4ff36e12dea00eee",
-      "thumb": "/assets/thumbs/4ff36e12dea00eee.jpg"
-    },
-    {
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "region": "EUA",
-      "category": "software",
-      "published_ts": 1797350400.0,
-      "published_iso": "2026-12-15 16:00 UTC",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
-      "hash": "e77b64fd43265927",
-      "thumb": "/assets/thumbs/e77b64fd43265927.jpg"
-    },
-    {
-      "title": "Local privilege escalation via AccountsService and shadow-utils",
-      "url": "https://lwn.net/Articles/1114185/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1797346583.0,
-      "published_iso": "2026-12-15 14:56 UTC",
-      "summary": "Alejandro Colomar has announced a local-privilege escalation (LPE) vulnerability in shadow-utils when used with the AccountsService D-Bus service. I've released publicly shadow-utils versions: 4.20.5...",
-      "hash": "2237c0ca453aaf8f"
-    },
-    {
-      "title": "Fragments: December 15",
-      "url": "https://martinfowler.com/fragments/2026-12-15.html",
-      "source": "Martin Fowler",
-      "region": "EUA/Global",
-      "category": "architecture",
-      "published_ts": 1797344940.0,
-      "published_iso": "2026-12-15 14:29 UTC",
-      "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard...",
-      "hash": "69aac4126eb02abd",
-      "thumb": "/assets/thumbs/69aac4126eb02abd.png"
-    },
-    {
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1797340200.0,
-      "published_iso": "2026-12-15 13:10 UTC",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit...",
-      "hash": "076c75a52d82ae1f",
-      "thumb": "/assets/thumbs/076c75a52d82ae1f.jpg"
-    },
-    {
-      "title": "The platform must account for what its agents do",
-      "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1797337800.0,
-      "published_iso": "2026-12-15 12:30 UTC",
-      "summary": "Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of...",
-      "hash": "5e4fed3aa03589e2",
-      "thumb": "/assets/thumbs/5e4fed3aa03589e2.jpg"
-    },
-    {
-      "title": "Efficiency over scale: How European AI startups are rethinking sovereignty",
-      "url": "https://sifted.eu/articles/european-ai-startups-rethinking-sovereignty-brnd/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797335897.0,
-      "published_iso": "2026-12-15 11:58 UTC",
-      "summary": "",
-      "hash": "27c0227f01550a71",
-      "thumb": "/assets/thumbs/27c0227f01550a71.jpg"
-    },
-    {
-      "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
-      "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797328800.0,
-      "published_iso": "2026-12-15 10:00 UTC",
-      "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open...",
-      "hash": "ae93c4f9840787c8",
-      "thumb": "/assets/thumbs/ae93c4f9840787c8.jpg"
-    },
-    {
-      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1797325202.0,
-      "published_iso": "2026-12-15 09:00 UTC",
-      "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands...",
-      "hash": "8ba9e3582c13b819",
-      "thumb": "/assets/thumbs/8ba9e3582c13b819.png"
-    },
-    {
-      "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
-      "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797325200.0,
-      "published_iso": "2026-12-15 09:00 UTC",
-      "summary": "This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through an MCP...",
-      "hash": "f3d07aaefaa517bc",
-      "thumb": "/assets/thumbs/f3d07aaefaa517bc.jpg"
-    },
-    {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1797323063.0,
-      "published_iso": "2026-12-15 08:24 UTC",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and...",
-      "hash": "47d388dc203a7173",
-      "thumb": "/assets/thumbs/47d388dc203a7173.jpg"
     }
   ]
 }
