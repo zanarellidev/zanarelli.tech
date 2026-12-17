@@ -1,9 +1,148 @@
 {
-  "updated_at": "2026-12-16 23:01 UTC",
+  "updated_at": "2026-12-17 05:44 UTC",
   "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "In data: the European hubs that won big in 2026",
+      "url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797483656.0,
+      "published_iso": "2026-12-17 05:00 UTC",
+      "summary": "",
+      "hash": "0d07f7b646698fd8",
+      "thumb": "/assets/thumbs/0d07f7b646698fd8.jpg"
+    },
+    {
+      "title": "Was 2026 a good year for European tech? Sifted’s reporters on their highs and lows",
+      "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797483632.0,
+      "published_iso": "2026-12-17 05:00 UTC",
+      "summary": "",
+      "hash": "a142d9a10b0d8f59",
+      "thumb": "/assets/thumbs/a142d9a10b0d8f59.png"
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797483204.0,
+      "published_iso": "2026-12-17 04:53 UTC",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "hash": "c98840d649ee9ede",
+      "thumb": "/assets/thumbs/c98840d649ee9ede.webp"
+    },
+    {
+      "title": "Redis recovering after attackers creamed creds, boosted backups",
+      "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797479764.0,
+      "published_iso": "2026-12-17 03:56 UTC",
+      "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
+      "hash": "ceddae29be074b66",
+      "thumb": "/assets/thumbs/ceddae29be074b66.jpg"
+    },
+    {
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797475061.0,
+      "published_iso": "2026-12-17 02:37 UTC",
+      "summary": "",
+      "hash": "49d8d1c64edea6bf"
+    },
+    {
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797470721.0,
+      "published_iso": "2026-12-17 01:25 UTC",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "hash": "e7475ce66a5223d6",
+      "thumb": "/assets/thumbs/e7475ce66a5223d6.webp"
+    },
+    {
+      "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+      "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797467356.0,
+      "published_iso": "2026-12-17 00:29 UTC",
+      "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
+      "hash": "3e1ff293785bdddf",
+      "thumb": "/assets/thumbs/3e1ff293785bdddf.jpg"
+    },
+    {
+      "title": "[$] LWN.net Weekly Edition for December 17, 2026",
+      "url": "https://lwn.net/Articles/1112856/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1797466532.0,
+      "published_iso": "2026-12-17 00:15 UTC",
+      "summary": "Inside this week's LWN.net Weekly Edition: Front : openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems. Briefs...",
+      "hash": "ba5fc95151fac57a"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797465872.0,
+      "published_iso": "2026-12-17 00:04 UTC",
+      "summary": "",
+      "hash": "0a572194eb253719",
+      "thumb": "/assets/thumbs/0a572194eb253719.png"
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php#2026-12-16-1",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797465107.0,
+      "published_iso": "2026-12-16 23:51 UTC",
+      "summary": "",
+      "hash": "c2cfd6cfa35940ab"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797464686.0,
+      "published_iso": "2026-12-16 23:44 UTC",
+      "summary": "",
+      "hash": "266671e621f53ede"
+    },
+    {
+      "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+      "url": "https://thenewstack.io/gemini-live-duplex-voice/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797462074.0,
+      "published_iso": "2026-12-16 23:01 UTC",
+      "summary": "Google on Wednesday launched Gemini Live 1 and Gemini Live Duplex 1, two new AI models for powering real-time voice",
+      "hash": "94bc1167f2fcecb0"
+    },
     {
       "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
       "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
@@ -120,7 +259,8 @@
       "published_ts": 1797452836.0,
       "published_iso": "2026-12-16 20:27 UTC",
       "summary": "Google has launched Immersive Audio Overviews in beta for Gemini Notebook, formerly NotebookLM. The new format turns a notebook’s sources into a show with music, sound effects and several voices, styled by...",
-      "hash": "081b10d543e40ed7"
+      "hash": "081b10d543e40ed7",
+      "thumb": "/assets/thumbs/081b10d543e40ed7.jpg"
     },
     {
       "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
@@ -147,6 +287,18 @@
       "thumb": "/assets/thumbs/aca19848d698d837.png"
     },
     {
+      "title": "Alexa is coming to the Amazon Photos app",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797451589.0,
+      "published_iso": "2026-12-16 20:06 UTC",
+      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort...",
+      "hash": "7595c0831db15b98",
+      "thumb": "/assets/thumbs/7595c0831db15b98.jpg"
+    },
+    {
       "title": "Own Your Phone Initiative",
       "url": "https://www.ownyourphone.org/",
       "source": "Hacker News",
@@ -167,7 +319,20 @@
       "published_ts": 1797450986.0,
       "published_iso": "2026-12-16 19:56 UTC",
       "summary": "The European Commission has accepted AliExpress’s plan to stop illegal products spreading on its marketplace, five months after fining it €550M under the Digital Services Act. AliExpress must add...",
-      "hash": "466f8f8c3cd1b902"
+      "hash": "466f8f8c3cd1b902",
+      "thumb": "/assets/thumbs/466f8f8c3cd1b902.jpg"
+    },
+    {
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797450340.0,
+      "published_iso": "2026-12-16 19:45 UTC",
+      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting...",
+      "hash": "4b8cd3e546b26449",
+      "thumb": "/assets/thumbs/4b8cd3e546b26449.jpg"
     },
     {
       "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
@@ -182,6 +347,28 @@
       "thumb": "/assets/thumbs/5eacef3801997d00.jpg"
     },
     {
+      "title": "Apple is quietly winding down sales of its Vision Pro headset",
+      "url": "https://thenextweb.com/news/apple-vision-pro-scaling-back-sales-stores-out-of-stock",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797447498.0,
+      "published_iso": "2026-12-16 18:58 UTC",
+      "summary": "Apple is scaling back sales of its $3,699 Vision Pro, Bloomberg reports. The headset can’t be ordered for pickup at 99% of US Apple stores, deliveries are pushed to February, and staff expect Apple to sell...",
+      "hash": "0fb7b09d65bd84e8"
+    },
+    {
+      "title": "Google limits its Gemini Titanium hacking model to vetted defenders",
+      "url": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797444917.0,
+      "published_iso": "2026-12-16 18:15 UTC",
+      "summary": "Google has launched Gemini Titanium, a cybersecurity model that finds, exploits and patches software flaws, through a new vetted tier called Fairwind Beacon. Testers given 48 hours reported more than 100...",
+      "hash": "288b60627025960a"
+    },
+    {
       "title": "Developers are putting AI agents to work. Can they see the full picture?",
       "url": "https://thenewstack.io/opensearchcon-2027-europe-speaker-proposals/",
       "source": "The New Stack",
@@ -191,6 +378,17 @@
       "published_iso": "2026-12-16 18:05 UTC",
       "summary": "OpenSearchCon Europe is back for another two-day event on April 7-8, 2027, in Berlin, bringing together the growing OpenSearch community",
       "hash": "be36591952bbe1c1"
+    },
+    {
+      "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+      "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797443566.0,
+      "published_iso": "2026-12-16 17:52 UTC",
+      "summary": "Five security researchers and research groups discovered and reported more than 100 zero-day vulnerabilities during 48 hours of early access",
+      "hash": "b2c57898b8fd26e3"
     },
     {
       "title": "How to use evals to make GitHub Copilot more effective",
@@ -509,202 +707,6 @@
       "published_iso": "2026-12-16 13:30 UTC",
       "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are...",
       "hash": "5f6f56d9fead80bc"
-    },
-    {
-      "title": "Nftables, named sets, and counting things (some notes)",
-      "url": "https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797426339.0,
-      "published_iso": "2026-12-16 13:05 UTC",
-      "summary": "",
-      "hash": "9978cca217743e50"
-    },
-    {
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1797426000.0,
-      "published_iso": "2026-12-16 13:00 UTC",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI...",
-      "hash": "a89db8f6c16f0d6a"
-    },
-    {
-      "title": "Klassisches Outlook bleibt bis mindestens 2035",
-      "url": "https://www.heise.de/news/Klassisches-Outlook-bleibt-bis-mindestens-2035-11563224.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797425940.0,
-      "published_iso": "2026-12-16 12:59 UTC",
-      "summary": "Seit längerem drängelt Microsoft Kunden zum „neuen Outlook“, das alle Daten in die Cloud verfrachtet. Nun folgt die Kehrtwende.",
-      "hash": "4f74c21b1ead9f65",
-      "thumb": "/assets/thumbs/4f74c21b1ead9f65.jpg"
-    },
-    {
-      "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
-      "url": "https://sigma-star.at/blog/2026/12/xenomai-intro/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797425753.0,
-      "published_iso": "2026-12-16 12:55 UTC",
-      "summary": "",
-      "hash": "ea5bb253ed340c4a",
-      "thumb": "/assets/thumbs/ea5bb253ed340c4a.png"
-    },
-    {
-      "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
-      "url": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1797424200.0,
-      "published_iso": "2026-12-16 12:30 UTC",
-      "summary": "KubeCon + CloudNativeCon North America 2026 in Salt Lake City marked an important milestone for the CNCF Neurodiversity community: one year of building connections, raising awareness, sharing experiences...",
-      "hash": "003ad1a05d5fbd17",
-      "thumb": "/assets/thumbs/003ad1a05d5fbd17.jpg"
-    },
-    {
-      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797424014.0,
-      "published_iso": "2026-12-16 12:26 UTC",
-      "summary": "",
-      "hash": "aee78a7f3426cb34"
-    },
-    {
-      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-      "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797422400.0,
-      "published_iso": "2026-12-16 12:00 UTC",
-      "summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
-      "hash": "db0434f8faaa6edd",
-      "thumb": "/assets/thumbs/db0434f8faaa6edd.jpg"
-    },
-    {
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797421500.0,
-      "published_iso": "2026-12-16 11:45 UTC",
-      "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
-      "hash": "3d2d0e926f370e79"
-    },
-    {
-      "title": "The hidden cost of deciding fast: why leaders misread their own pressure",
-      "url": "https://sifted.eu/articles/hidden-cost-of-deciding-fast-brnd/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797419499.0,
-      "published_iso": "2026-12-16 11:11 UTC",
-      "summary": "",
-      "hash": "cd109bcccacb836c",
-      "thumb": "/assets/thumbs/cd109bcccacb836c.jpg"
-    },
-    {
-      "title": "Presentation: Reliable Retrieval for Production AI Systems",
-      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797418800.0,
-      "published_iso": "2026-12-16 11:00 UTC",
-      "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal...",
-      "hash": "1da8f3fe2b8f0412",
-      "thumb": "/assets/thumbs/1da8f3fe2b8f0412.jpg"
-    },
-    {
-      "title": "The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires",
-      "url": "https://sifted.eu/articles/the-2027-burn-list/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797417607.0,
-      "published_iso": "2026-12-16 10:40 UTC",
-      "summary": "",
-      "hash": "bf3651dfb8808a95"
-    },
-    {
-      "title": "BSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten",
-      "url": "https://www.heise.de/news/BSI-zeigt-Hinweis-auf-Schadsoftware-auf-betroffenen-Geraeten-11562778.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797416820.0,
-      "published_iso": "2026-12-16 10:27 UTC",
-      "summary": "Das BSI warnt auf Geräten, die mit der Malware Keenadu infiziert sind, mit einem Pop-up vor der Infektion. Der BfDI stimmt zu.",
-      "hash": "4dcad585b9f8b3fe",
-      "thumb": "/assets/thumbs/4dcad585b9f8b3fe.png"
-    },
-    {
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797416061.0,
-      "published_iso": "2026-12-16 10:14 UTC",
-      "summary": "",
-      "hash": "11a94563aec9dbf1",
-      "thumb": "/assets/thumbs/11a94563aec9dbf1.jpg"
-    },
-    {
-      "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
-      "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797411600.0,
-      "published_iso": "2026-12-16 09:00 UTC",
-      "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and...",
-      "hash": "97e4bfb31015486b"
-    },
-    {
-      "title": "„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
-      "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797411480.0,
-      "published_iso": "2026-12-16 08:58 UTC",
-      "summary": "Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.",
-      "hash": "92d0c9f162fbcdf0"
-    },
-    {
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797382800.0,
-      "published_iso": "2026-12-16 01:00 UTC",
-      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its...",
-      "hash": "a6ff971a36aeffdb",
-      "thumb": "/assets/thumbs/a6ff971a36aeffdb.jpg"
-    },
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797381417.0,
-      "published_iso": "2026-12-16 00:36 UTC",
-      "summary": "",
-      "hash": "fec49a11119163b3"
     }
   ]
 }
