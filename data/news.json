@@ -1,9 +1,185 @@
 {
-  "updated_at": "2026-12-17 20:33 UTC",
-  "feeds_ok": 19,
+  "updated_at": "2026-12-18 05:12 UTC",
+  "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Europe’s most active deeptech investors of 2026",
+      "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797570050.0,
+      "published_iso": "2026-12-18 05:00 UTC",
+      "summary": "",
+      "hash": "a3c35e06bbbc290b",
+      "thumb": "/assets/thumbs/a3c35e06bbbc290b.jpg"
+    },
+    {
+      "title": "The European startups which became unicorns in 2026",
+      "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797570031.0,
+      "published_iso": "2026-12-18 05:00 UTC",
+      "summary": "",
+      "hash": "c33ab3fdd2eac9b4",
+      "thumb": "/assets/thumbs/c33ab3fdd2eac9b4.webp"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797559315.0,
+      "published_iso": "2026-12-18 02:01 UTC",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents...",
+      "hash": "9f85da13e9371d8e",
+      "thumb": "/assets/thumbs/9f85da13e9371d8e.jpg"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797557545.0,
+      "published_iso": "2026-12-18 01:32 UTC",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "hash": "2a479877d2b07d12",
+      "thumb": "/assets/thumbs/2a479877d2b07d12.webp"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797555720.0,
+      "published_iso": "2026-12-18 01:02 UTC",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "hash": "019c9b4a2a8a02e5",
+      "thumb": "/assets/thumbs/019c9b4a2a8a02e5.jpg"
+    },
+    {
+      "title": "Enforcing causally-ordered message delivery on the sender’s side",
+      "url": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797551992.0,
+      "published_iso": "2026-12-17 23:59 UTC",
+      "summary": "",
+      "hash": "5e912d5ee40b4781"
+    },
+    {
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797551564.0,
+      "published_iso": "2026-12-17 23:52 UTC",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies...",
+      "hash": "91969b34ea7fca89",
+      "thumb": "/assets/thumbs/91969b34ea7fca89.jpg"
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "region": "EUA",
+      "category": "software",
+      "published_ts": 1797550450.0,
+      "published_iso": "2026-12-17 23:34 UTC",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+      "hash": "9cbec51ba202a55e",
+      "thumb": "/assets/thumbs/9cbec51ba202a55e.png"
+    },
+    {
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797549488.0,
+      "published_iso": "2026-12-17 23:18 UTC",
+      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+      "hash": "e7161e36b56f5ba1",
+      "thumb": "/assets/thumbs/e7161e36b56f5ba1.jpg"
+    },
+    {
+      "title": "Renovate celebrates its 10th anniversary",
+      "url": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797548047.0,
+      "published_iso": "2026-12-17 22:54 UTC",
+      "summary": "",
+      "hash": "b273e6ba07196296",
+      "thumb": "/assets/thumbs/b273e6ba07196296.png"
+    },
+    {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797542382.0,
+      "published_iso": "2026-12-17 21:19 UTC",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "hash": "b732dedf231d0a69",
+      "thumb": "/assets/thumbs/b732dedf231d0a69.jpg"
+    },
+    {
+      "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+      "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797541635.0,
+      "published_iso": "2026-12-17 21:07 UTC",
+      "summary": "OpenCode 2.6.0, released Thursday, replaces Electron with a native Rust desktop application built on Rune. OpenCode claims performance improvements of",
+      "hash": "3e44f5390e74e7d6"
+    },
+    {
+      "title": "Google-Suche: Ohne Login nur noch 30 Treffer",
+      "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1797541200.0,
+      "published_iso": "2026-12-17 21:00 UTC",
+      "summary": "Google schränkt die Ausgabe von Suchergebnissen auf Computern ein. Ohne Login ist nach 30 Treffern Schluss.",
+      "hash": "9e998be2ba7a48b5",
+      "thumb": "/assets/thumbs/9e998be2ba7a48b5.png"
+    },
+    {
+      "title": "HeyOpen brings 200+ AI models and privacy by choice to one platform",
+      "url": "https://thenextweb.com/news/heyopen-brings-200-ai-models-and-privacy-by-choice-to-one-platform",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797541111.0,
+      "published_iso": "2026-12-17 20:58 UTC",
+      "summary": "Launched by OpenLedger, HeyOpen is building a single point of access to more than 200 AI models, designed around what people intend to achieve rather than what they know how to ask. The defining...",
+      "hash": "adb23f12dc28fff9"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797540295.0,
+      "published_iso": "2026-12-17 20:44 UTC",
+      "summary": "",
+      "hash": "2ea3de41600aa857"
+    },
     {
       "title": "Magnolia, a free post-quantum CA operated in Europe",
       "url": "https://blog.magnolia-ca.eu/hello/",
@@ -37,7 +213,8 @@
       "published_ts": 1797537841.0,
       "published_iso": "2026-12-17 20:04 UTC",
       "summary": "Anthropic has extended Enterprise Frontier Safeguards so companies building products on Claude can offer zero data retention to their eligible customers. Data stays in the customer’s or product company’s...",
-      "hash": "e40408bc8651b296"
+      "hash": "e40408bc8651b296",
+      "thumb": "/assets/thumbs/e40408bc8651b296.jpg"
     },
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -71,7 +248,19 @@
       "published_ts": 1797536992.0,
       "published_iso": "2026-12-17 19:49 UTC",
       "summary": "OpenAI says it banned nearly 10,000 accounts worldwide in 2026 for trying to use its tools for election interference or related cyber activity, most outside the US. It turned more than 1M election images...",
-      "hash": "c4000b5f558552ac"
+      "hash": "c4000b5f558552ac",
+      "thumb": "/assets/thumbs/c4000b5f558552ac.jpg"
+    },
+    {
+      "title": "Tired of roaming fees and travel eSIMs? This carrier phone plan works in 100+ countries",
+      "url": "https://thenextweb.com/news/fonus-global-phone-plan-100-countries-travel-esim",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797536317.0,
+      "published_iso": "2026-12-17 19:38 UTC",
+      "summary": "Three countries in two weeks now routinely means three travel eSIMs. Travelers pick a data package for their first stop, estimate how many days of coverage they will need, scan a QR code, and toggle...",
+      "hash": "62de3d79afb6c141"
     },
     {
       "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
@@ -107,6 +296,17 @@
       "published_iso": "2026-12-17 19:27 UTC",
       "summary": "In research published Wednesday, Letta found that an agent swarm combining Anthropic’s Claude Opus 5.5 and Google’s Gemini 4 Carbon",
       "hash": "36a2bee0da9967d0"
+    },
+    {
+      "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+      "url": "https://thenewstack.io/hydrolix-searchable-security-data/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797535540.0,
+      "published_iso": "2026-12-17 19:25 UTC",
+      "summary": "Hydrolix Field CISO Matteo Rebeschini explains why affordable access to historical security data is becoming essential to effective threat detection, incident investigation, and agentic security operations.",
+      "hash": "7e21c5b91a9d9302"
     },
     {
       "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
@@ -193,6 +393,18 @@
       "thumb": "/assets/thumbs/aa9e7b463cddf2c1.jpg"
     },
     {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797529422.0,
+      "published_iso": "2026-12-17 17:43 UTC",
+      "summary": "",
+      "hash": "293e9cf8213772ef",
+      "thumb": "/assets/thumbs/293e9cf8213772ef.png"
+    },
+    {
       "title": "Technical analysis of the November 2026 security incident",
       "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
       "source": "Lobste.rs",
@@ -201,7 +413,8 @@
       "published_ts": 1797528592.0,
       "published_iso": "2026-12-17 17:29 UTC",
       "summary": "",
-      "hash": "1368821cdd5d7606"
+      "hash": "1368821cdd5d7606",
+      "thumb": "/assets/thumbs/1368821cdd5d7606.webp"
     },
     {
       "title": "Claude Conjectures",
@@ -237,6 +450,18 @@
       "published_iso": "2026-12-17 15:53 UTC",
       "summary": "Systemd v263 has been released. Noteworthy new features include the addition of a pseudo-TTY broker, ability to restrict display of boot menu items using UKI profiles with systemd-boot , new metrics...",
       "hash": "b1fe4da2e87c44a2"
+    },
+    {
+      "title": "Neun Fritzboxen erhalten FritzOS 8.55",
+      "url": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1797521520.0,
+      "published_iso": "2026-12-17 15:32 UTC",
+      "summary": "Fritz schließt eine kritische Sicherheitslücke per FritzOS-Update. Neun Modelle erhalten es in einem Schwung, darunter die Fritzbox 5690 Pro und 7590 (AX).",
+      "hash": "deedce35b008234f",
+      "thumb": "/assets/thumbs/deedce35b008234f.jpg"
     },
     {
       "title": "[$] The trouble with FUSE mounts in user namespaces",
@@ -484,227 +709,6 @@
       "summary": "Key takeaways Spring Boot’s spring-boot-starter-opentelemetry and the OpenTelemetry community’s opentelemetry-spring-boot-starter configure different instrumentation paths, so choose one before copying...",
       "hash": "1dbb463733fe5afd",
       "thumb": "/assets/thumbs/1dbb463733fe5afd.jpg"
-    },
-    {
-      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
-      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797508800.0,
-      "published_iso": "2026-12-17 12:00 UTC",
-      "summary": "Now-patched vulnerabilities potentially exposed WeChat’s 1.4 billion users to a remote attack that new research ties to the spyware firm Candiru.",
-      "hash": "7ec643d495fd5638",
-      "thumb": "/assets/thumbs/7ec643d495fd5638.jpg"
-    },
-    {
-      "title": "Human Advantages of Technology Teams in the Age of AI",
-      "url": "https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797508380.0,
-      "published_iso": "2026-12-17 11:53 UTC",
-      "summary": "Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better. When we use AI, we should check our assumptions and be curious. Factors like the environment...",
-      "hash": "da3704cb699c6f61",
-      "thumb": "/assets/thumbs/da3704cb699c6f61.jpg"
-    },
-    {
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1797505200.0,
-      "published_iso": "2026-12-17 11:00 UTC",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda?...",
-      "hash": "ea0ff1a2a76b4aa1",
-      "thumb": "/assets/thumbs/ea0ff1a2a76b4aa1.jpg"
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1797500409.0,
-      "published_iso": "2026-12-17 09:40 UTC",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the...",
-      "hash": "da82f599e542f574"
-    },
-    {
-      "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
-      "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797498000.0,
-      "published_iso": "2026-12-17 09:00 UTC",
-      "summary": "Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems. The project targets the gap between the speed of AI driven attacks and the time...",
-      "hash": "f81d887ee47eef26"
-    },
-    {
-      "title": "In data: the European hubs that won big in 2026",
-      "url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797483656.0,
-      "published_iso": "2026-12-17 05:00 UTC",
-      "summary": "",
-      "hash": "0d07f7b646698fd8",
-      "thumb": "/assets/thumbs/0d07f7b646698fd8.jpg"
-    },
-    {
-      "title": "Was 2026 a good year for European tech? Sifted’s reporters on their highs and lows",
-      "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797483632.0,
-      "published_iso": "2026-12-17 05:00 UTC",
-      "summary": "",
-      "hash": "a142d9a10b0d8f59",
-      "thumb": "/assets/thumbs/a142d9a10b0d8f59.png"
-    },
-    {
-      "title": "‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn",
-      "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797483605.0,
-      "published_iso": "2026-12-17 05:00 UTC",
-      "summary": "",
-      "hash": "28c613cee57513d0",
-      "thumb": "/assets/thumbs/28c613cee57513d0.png"
-    },
-    {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797483204.0,
-      "published_iso": "2026-12-17 04:53 UTC",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "hash": "c98840d649ee9ede",
-      "thumb": "/assets/thumbs/c98840d649ee9ede.webp"
-    },
-    {
-      "title": "Redis recovering after attackers creamed creds, boosted backups",
-      "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1797479764.0,
-      "published_iso": "2026-12-17 03:56 UTC",
-      "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
-      "hash": "ceddae29be074b66",
-      "thumb": "/assets/thumbs/ceddae29be074b66.jpg"
-    },
-    {
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797475061.0,
-      "published_iso": "2026-12-17 02:37 UTC",
-      "summary": "",
-      "hash": "49d8d1c64edea6bf"
-    },
-    {
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797470721.0,
-      "published_iso": "2026-12-17 01:25 UTC",
-      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-      "hash": "e7475ce66a5223d6",
-      "thumb": "/assets/thumbs/e7475ce66a5223d6.webp"
-    },
-    {
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797469928.0,
-      "published_iso": "2026-12-17 01:12 UTC",
-      "summary": "",
-      "hash": "2786623d50990ac8"
-    },
-    {
-      "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-      "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1797467356.0,
-      "published_iso": "2026-12-17 00:29 UTC",
-      "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
-      "hash": "3e1ff293785bdddf",
-      "thumb": "/assets/thumbs/3e1ff293785bdddf.jpg"
-    },
-    {
-      "title": "[$] LWN.net Weekly Edition for December 17, 2026",
-      "url": "https://lwn.net/Articles/1112856/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1797466532.0,
-      "published_iso": "2026-12-17 00:15 UTC",
-      "summary": "Inside this week's LWN.net Weekly Edition: Front : openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems. Briefs...",
-      "hash": "ba5fc95151fac57a"
-    },
-    {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797465872.0,
-      "published_iso": "2026-12-17 00:04 UTC",
-      "summary": "",
-      "hash": "0a572194eb253719",
-      "thumb": "/assets/thumbs/0a572194eb253719.png"
-    },
-    {
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php#2026-12-16-1",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797465107.0,
-      "published_iso": "2026-12-16 23:51 UTC",
-      "summary": "",
-      "hash": "c2cfd6cfa35940ab"
-    },
-    {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797464686.0,
-      "published_iso": "2026-12-16 23:44 UTC",
-      "summary": "",
-      "hash": "266671e621f53ede"
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797462145.0,
-      "published_iso": "2026-12-16 23:02 UTC",
-      "summary": "",
-      "hash": "0779379bd84fb704",
-      "thumb": "/assets/thumbs/0779379bd84fb704.png"
     }
   ]
 }
