@@ -1,9 +1,219 @@
 {
-  "updated_at": "2026-12-18 14:58 UTC",
+  "updated_at": "2026-12-18 20:29 UTC",
   "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Amazon will use Zipline’s drones for 30-minute deliveries from 2027",
+      "url": "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797622700.0,
+      "published_iso": "2026-12-18 19:38 UTC",
+      "summary": "Amazon has signed a deal with drone delivery company Zipline to fly some orders from 2027, mostly for its 30-minute Amazon Now service. It is the first time Amazon has used a rival’s drones, Bloomberg...",
+      "hash": "f6694be5bd6c9178"
+    },
+    {
+      "title": "Nocera: BlueZ news 2026",
+      "url": "https://lwn.net/Articles/1115151/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1797622584.0,
+      "published_iso": "2026-12-18 19:36 UTC",
+      "summary": "Bastien Nocera has written a blog post about some of the things he's been working on for the BlueZ Linux Bluetooth stack, as well as what's next. He notes the trouble the project has had with the old .org...",
+      "hash": "a1033ad8d48ff7d8"
+    },
+    {
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797622150.0,
+      "published_iso": "2026-12-18 19:29 UTC",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "hash": "18dafe687ba87e87",
+      "thumb": "/assets/thumbs/18dafe687ba87e87.jpg"
+    },
+    {
+      "title": "Why JetBrains is betting on a future beyond the IDE",
+      "url": "https://thenewstack.io/jetbrains-ai-technical-debt/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797621232.0,
+      "published_iso": "2026-12-18 19:13 UTC",
+      "summary": "JetBrains VP of Strategy Anastasia Zemskova explains why scaling AI across engineering organizations requires more than coding agents, faster code generation and generous token budgets.",
+      "hash": "21b6409845f33372"
+    },
+    {
+      "title": "Microsoft moves its post-quantum encryption deadline forward to 2027",
+      "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797621177.0,
+      "published_iso": "2026-12-18 19:12 UTC",
+      "summary": "Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, Bloomberg reported on Friday. Its previous target was 2029. The company fears AI could find...",
+      "hash": "78c7f8e25fb71176"
+    },
+    {
+      "title": "Powering Progress With Renewable Energy",
+      "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1797620401.0,
+      "published_iso": "2026-12-18 19:00 UTC",
+      "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s...",
+      "hash": "db3b23ddd3061213",
+      "thumb": "/assets/thumbs/db3b23ddd3061213.jpg"
+    },
+    {
+      "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+      "url": "https://thenewstack.io/openai-gpt-live-video/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797617453.0,
+      "published_iso": "2026-12-18 18:10 UTC",
+      "summary": "By the time you finish correcting an AI voice agent, it may have already written the wrong information to your",
+      "hash": "0acc98f2d5332cca"
+    },
+    {
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797617164.0,
+      "published_iso": "2026-12-18 18:06 UTC",
+      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+      "hash": "33fc4dcdafb2ce92",
+      "thumb": "/assets/thumbs/33fc4dcdafb2ce92.jpg"
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797617161.0,
+      "published_iso": "2026-12-18 18:06 UTC",
+      "summary": "",
+      "hash": "35137318e647d858"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "Ars Technica",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797614632.0,
+      "published_iso": "2026-12-18 17:23 UTC",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "hash": "076321db589fdd4c",
+      "thumb": "/assets/thumbs/076321db589fdd4c.jpg"
+    },
+    {
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797613455.0,
+      "published_iso": "2026-12-18 17:04 UTC",
+      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "hash": "8aba922f1f88c8e1",
+      "thumb": "/assets/thumbs/8aba922f1f88c8e1.jpg"
+    },
+    {
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare Blog",
+      "region": "EUA",
+      "category": "infra",
+      "published_ts": 1797612308.0,
+      "published_iso": "2026-12-18 16:45 UTC",
+      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest...",
+      "hash": "fbdbf84a44f17930",
+      "thumb": "/assets/thumbs/fbdbf84a44f17930.png"
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797611592.0,
+      "published_iso": "2026-12-18 16:33 UTC",
+      "summary": "",
+      "hash": "bbc9f70e777a5d3f",
+      "thumb": "/assets/thumbs/bbc9f70e777a5d3f.png"
+    },
+    {
+      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+      "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797611026.0,
+      "published_iso": "2026-12-18 16:23 UTC",
+      "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
+      "hash": "47bd10ed057b7e1f",
+      "thumb": "/assets/thumbs/47bd10ed057b7e1f.jpg"
+    },
+    {
+      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+      "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797610680.0,
+      "published_iso": "2026-12-18 16:18 UTC",
+      "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote...",
+      "hash": "df08110b1080d738",
+      "thumb": "/assets/thumbs/df08110b1080d738.jpg"
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797609600.0,
+      "published_iso": "2026-12-18 16:00 UTC",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "hash": "6e12ba497a8fa948",
+      "thumb": "/assets/thumbs/6e12ba497a8fa948.jpg"
+    },
+    {
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "source": "GitHub Blog",
+      "region": "EUA",
+      "category": "software",
+      "published_ts": 1797609600.0,
+      "published_iso": "2026-12-18 16:00 UTC",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
+      "hash": "0e5303179f5d3997",
+      "thumb": "/assets/thumbs/0e5303179f5d3997.png"
+    },
+    {
+      "title": "007 First Light is getting a sequel",
+      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797607084.0,
+      "published_iso": "2026-12-18 15:18 UTC",
+      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to...",
+      "hash": "78a985cb4048d108",
+      "thumb": "/assets/thumbs/78a985cb4048d108.jpg"
+    },
     {
       "title": "[$] Git prepares for its 3.0 release",
       "url": "https://lwn.net/Articles/1113183/",
@@ -24,7 +234,8 @@
       "published_ts": 1797605075.0,
       "published_iso": "2026-12-18 14:44 UTC",
       "summary": "Games and consoles helped lift British retail sales in November, the month Grand Theft Auto VI went on sale. Sales volumes in Great Britain rose 0.3% from October. The Office for National Statistics...",
-      "hash": "1ac71e2e27675163"
+      "hash": "1ac71e2e27675163",
+      "thumb": "/assets/thumbs/1ac71e2e27675163.jpg"
     },
     {
       "title": "The Snap Specs are a disaster",
@@ -70,7 +281,8 @@
       "published_ts": 1797604003.0,
       "published_iso": "2026-12-18 14:26 UTC",
       "summary": "TP-Link Systems, the US company that sells TP-Link routers, has changed its corporate name to Arqorem. Customers and partners kept confusing it with China-based TP-LINK Technologies, the Irvine, California...",
-      "hash": "affb28b9ed83513f"
+      "hash": "affb28b9ed83513f",
+      "thumb": "/assets/thumbs/affb28b9ed83513f.jpg"
     },
     {
       "title": "The first live-action Zelda movie footage is coming next week",
@@ -83,6 +295,29 @@
       "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend...",
       "hash": "ecface114b8dc26f",
       "thumb": "/assets/thumbs/ecface114b8dc26f.jpg"
+    },
+    {
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1115133/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1797603601.0,
+      "published_iso": "2026-12-18 14:20 UTC",
+      "summary": "Security updates have been issued by AlmaLinux (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7)...",
+      "hash": "54a4c55eef9313be"
+    },
+    {
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797603508.0,
+      "published_iso": "2026-12-18 14:18 UTC",
+      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to...",
+      "hash": "3bbb431df6768a53",
+      "thumb": "/assets/thumbs/3bbb431df6768a53.jpg"
     },
     {
       "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
@@ -154,6 +389,18 @@
       "summary": "Not much Christmas cheer for staff at chipmaker's datacenter business",
       "hash": "c18545a35493e13d",
       "thumb": "/assets/thumbs/c18545a35493e13d.jpg"
+    },
+    {
+      "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
+      "url": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797600310.0,
+      "published_iso": "2026-12-18 13:25 UTC",
+      "summary": "",
+      "hash": "3c322741bef39c31",
+      "thumb": "/assets/thumbs/3c322741bef39c31.jpg"
     },
     {
       "title": "What are you doing this weekend?",
@@ -239,6 +486,28 @@
       "thumb": "/assets/thumbs/cdad49cf9370fcc8.jpg"
     },
     {
+      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+      "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797593400.0,
+      "published_iso": "2026-12-18 11:30 UTC",
+      "summary": "Sand and water have more in common than you may think.",
+      "hash": "3b922ac7f56ea98e"
+    },
+    {
+      "title": "Linux-Lücke „Dirty Wrap“ ermöglicht Rechteausweitung",
+      "url": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1797593400.0,
+      "published_iso": "2026-12-18 11:30 UTC",
+      "summary": "Lokale Nutzer können sich unter Linux aufgrund einer Schwachstelle Root-Rechte verschaffen. Der Entdecker nennt sie „Dirty Wrap“.",
+      "hash": "d30595003d73a3ed"
+    },
+    {
       "title": "The Best Internet and Cell Phone Bundles (2026)",
       "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
       "source": "Wired",
@@ -251,6 +520,28 @@
       "thumb": "/assets/thumbs/60dca86e159d0dda.jpg"
     },
     {
+      "title": "Presentation: Use For",
+      "url": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797591600.0,
+      "published_iso": "2026-12-18 11:00 UTC",
+      "summary": "Ethan Brierley shares an origin-based model for mastering Rust lifetimes using Polonius and sets of loans. Moving beyond basic scope lines, he breaks down the mechanics of referencing, covariance...",
+      "hash": "31571da7f32c8b72"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1797588000.0,
+      "published_iso": "2026-12-18 10:00 UTC",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers...",
+      "hash": "0c2f70b222ec0409"
+    },
+    {
       "title": "Why people aren’t always onboard with longevity research",
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "source": "MIT Tech Review",
@@ -261,6 +552,17 @@
       "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical...",
       "hash": "6b8acd2a1d0146d5",
       "thumb": "/assets/thumbs/6b8acd2a1d0146d5.jpg"
+    },
+    {
+      "title": "VirtualBox vor dem Aus? Ehemalige Entwickler planen die Rettung",
+      "url": "https://www.heise.de/news/VirtualBox-vor-dem-Aus-Ehemalige-Entwickler-planen-die-Rettung-11565606.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1797586380.0,
+      "published_iso": "2026-12-18 09:33 UTC",
+      "summary": "Wie tot ist VirtualBox wirklich? Nach dem Abgang wichtiger Entwickler bricht die Aktivität bei Oracle ein. Ehemalige Teammitglieder planen nun einen Fork.",
+      "hash": "aa11a3b711b11b6e"
     },
     {
       "title": "Europe’s most active deeptech investors of 2026",
@@ -404,312 +706,6 @@
       "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "hash": "7229c1f3964c7c45",
       "thumb": "/assets/thumbs/7229c1f3964c7c45.webp"
-    },
-    {
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797542382.0,
-      "published_iso": "2026-12-17 21:19 UTC",
-      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "hash": "b732dedf231d0a69",
-      "thumb": "/assets/thumbs/b732dedf231d0a69.jpg"
-    },
-    {
-      "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
-      "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797541635.0,
-      "published_iso": "2026-12-17 21:07 UTC",
-      "summary": "OpenCode 2.6.0, released Thursday, replaces Electron with a native Rust desktop application built on Rune. OpenCode claims performance improvements of",
-      "hash": "3e44f5390e74e7d6"
-    },
-    {
-      "title": "Google-Suche: Ohne Login nur noch 30 Treffer",
-      "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797541200.0,
-      "published_iso": "2026-12-17 21:00 UTC",
-      "summary": "Google schränkt die Ausgabe von Suchergebnissen auf Computern ein. Ohne Login ist nach 30 Treffern Schluss.",
-      "hash": "9e998be2ba7a48b5",
-      "thumb": "/assets/thumbs/9e998be2ba7a48b5.png"
-    },
-    {
-      "title": "HeyOpen brings 200+ AI models and privacy by choice to one platform",
-      "url": "https://thenextweb.com/news/heyopen-brings-200-ai-models-and-privacy-by-choice-to-one-platform",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797541111.0,
-      "published_iso": "2026-12-17 20:58 UTC",
-      "summary": "Launched by OpenLedger, HeyOpen is building a single point of access to more than 200 AI models, designed around what people intend to achieve rather than what they know how to ask. The defining...",
-      "hash": "adb23f12dc28fff9",
-      "thumb": "/assets/thumbs/adb23f12dc28fff9.jpg"
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797540295.0,
-      "published_iso": "2026-12-17 20:44 UTC",
-      "summary": "",
-      "hash": "2ea3de41600aa857"
-    },
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797538874.0,
-      "published_iso": "2026-12-17 20:21 UTC",
-      "summary": "",
-      "hash": "5b36d5beb01f796d",
-      "thumb": "/assets/thumbs/5b36d5beb01f796d.png"
-    },
-    {
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797538500.0,
-      "published_iso": "2026-12-17 20:15 UTC",
-      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent...",
-      "hash": "10b5460ef58a222e",
-      "thumb": "/assets/thumbs/10b5460ef58a222e.jpg"
-    },
-    {
-      "title": "Anthropic lets Claude-based apps offer customers zero data retention",
-      "url": "https://thenextweb.com/news/anthropic-zero-data-retention-efs-customers-products",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797537841.0,
-      "published_iso": "2026-12-17 20:04 UTC",
-      "summary": "Anthropic has extended Enterprise Frontier Safeguards so companies building products on Claude can offer zero data retention to their eligible customers. Data stays in the customer’s or product company’s...",
-      "hash": "e40408bc8651b296",
-      "thumb": "/assets/thumbs/e40408bc8651b296.jpg"
-    },
-    {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797537341.0,
-      "published_iso": "2026-12-17 19:55 UTC",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "hash": "7c15b92f8f920c91",
-      "thumb": "/assets/thumbs/7c15b92f8f920c91.webp"
-    },
-    {
-      "title": "How enterprises can close the data compliance gap in the age of AI",
-      "url": "https://thenewstack.io/data-masking-compliance-exceptions/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797537004.0,
-      "published_iso": "2026-12-17 19:50 UTC",
-      "summary": "Most large enterprises aren’t short on data privacy policy. They have formal mandates, established compliance programs, and leaders who understand",
-      "hash": "b1d1fc5cc58f6643"
-    },
-    {
-      "title": "OpenAI banned nearly 10,000 accounts over election interference attempts",
-      "url": "https://thenextweb.com/news/openai-election-report-10000-bans-cartoonified-images",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797536992.0,
-      "published_iso": "2026-12-17 19:49 UTC",
-      "summary": "OpenAI says it banned nearly 10,000 accounts worldwide in 2026 for trying to use its tools for election interference or related cyber activity, most outside the US. It turned more than 1M election images...",
-      "hash": "c4000b5f558552ac",
-      "thumb": "/assets/thumbs/c4000b5f558552ac.jpg"
-    },
-    {
-      "title": "Tired of roaming fees and travel eSIMs? This carrier phone plan works in 100+ countries",
-      "url": "https://thenextweb.com/news/fonus-global-phone-plan-100-countries-travel-esim",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797536317.0,
-      "published_iso": "2026-12-17 19:38 UTC",
-      "summary": "Three countries in two weeks now routinely means three travel eSIMs. Travelers pick a data package for their first stop, estimate how many days of coverage they will need, scan a QR code, and toggle...",
-      "hash": "62de3d79afb6c141"
-    },
-    {
-      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-      "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797536209.0,
-      "published_iso": "2026-12-17 19:36 UTC",
-      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
-      "hash": "a1a0430e6f40c92d",
-      "thumb": "/assets/thumbs/a1a0430e6f40c92d.jpg"
-    },
-    {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797535832.0,
-      "published_iso": "2026-12-17 19:30 UTC",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the...",
-      "hash": "73e1e7dda6881f0a",
-      "thumb": "/assets/thumbs/73e1e7dda6881f0a.webp"
-    },
-    {
-      "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
-      "url": "https://thenewstack.io/letta-multi-model-swarm/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797535674.0,
-      "published_iso": "2026-12-17 19:27 UTC",
-      "summary": "In research published Wednesday, Letta found that an agent swarm combining Anthropic’s Claude Opus 5.5 and Google’s Gemini 4 Carbon",
-      "hash": "36a2bee0da9967d0"
-    },
-    {
-      "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
-      "url": "https://thenewstack.io/hydrolix-searchable-security-data/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797535540.0,
-      "published_iso": "2026-12-17 19:25 UTC",
-      "summary": "Hydrolix Field CISO Matteo Rebeschini explains why affordable access to historical security data is becoming essential to effective threat detection, incident investigation, and agentic security operations.",
-      "hash": "7e21c5b91a9d9302"
-    },
-    {
-      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
-      "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797534156.0,
-      "published_iso": "2026-12-17 19:02 UTC",
-      "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
-      "hash": "3dc75053c8d2812f",
-      "thumb": "/assets/thumbs/3dc75053c8d2812f.jpg"
-    },
-    {
-      "title": "Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android",
-      "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797534000.0,
-      "published_iso": "2026-12-17 19:00 UTC",
-      "summary": "Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks...",
-      "hash": "b439167ec8f160ec",
-      "thumb": "/assets/thumbs/b439167ec8f160ec.jpg"
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797533588.0,
-      "published_iso": "2026-12-17 18:53 UTC",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover...",
-      "hash": "5b22c12081187622",
-      "thumb": "/assets/thumbs/5b22c12081187622.jpg"
-    },
-    {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797532437.0,
-      "published_iso": "2026-12-17 18:33 UTC",
-      "summary": "",
-      "hash": "12be5a024826a820",
-      "thumb": "/assets/thumbs/12be5a024826a820.jpg"
-    },
-    {
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1797532217.0,
-      "published_iso": "2026-12-17 18:30 UTC",
-      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her...",
-      "hash": "a9fccf7865d28726",
-      "thumb": "/assets/thumbs/a9fccf7865d28726.jpg"
-    },
-    {
-      "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
-      "source": "Pragmatic Engineer",
-      "region": "Europa/Global",
-      "category": "software",
-      "published_ts": 1797531786.0,
-      "published_iso": "2026-12-17 18:23 UTC",
-      "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
-      "hash": "70abe34753ccddb7",
-      "thumb": "/assets/thumbs/70abe34753ccddb7.png"
-    },
-    {
-      "title": "Kapazitätsmarkt soll drohende Stromlücken ab 2032 abfedern",
-      "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797529920.0,
-      "published_iso": "2026-12-17 17:52 UTC",
-      "summary": "Die Bundesnetzagentur sieht bis 2037 steigende Risiken bei Dunkelflauten und Netzengpässen. Die Regierung setzt auf Ausschreibungen und einen Kapazitätsmarkt.",
-      "hash": "aa9e7b463cddf2c1",
-      "thumb": "/assets/thumbs/aa9e7b463cddf2c1.jpg"
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797529422.0,
-      "published_iso": "2026-12-17 17:43 UTC",
-      "summary": "",
-      "hash": "293e9cf8213772ef",
-      "thumb": "/assets/thumbs/293e9cf8213772ef.png"
-    },
-    {
-      "title": "Technical analysis of the November 2026 security incident",
-      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797528592.0,
-      "published_iso": "2026-12-17 17:29 UTC",
-      "summary": "",
-      "hash": "1368821cdd5d7606",
-      "thumb": "/assets/thumbs/1368821cdd5d7606.webp"
-    },
-    {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797527134.0,
-      "published_iso": "2026-12-17 17:05 UTC",
-      "summary": "",
-      "hash": "699859a80f98f8df",
-      "thumb": "/assets/thumbs/699859a80f98f8df.jpg"
     }
   ]
 }
