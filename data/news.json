@@ -1,9 +1,174 @@
 {
-  "updated_at": "2026-12-18 20:29 UTC",
-  "feeds_ok": 20,
+  "updated_at": "2026-12-19 05:01 UTC",
+  "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797648300.0,
+      "published_iso": "2026-12-19 02:45 UTC",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "hash": "167c705623fc5bd0",
+      "thumb": "/assets/thumbs/167c705623fc5bd0.webp"
+    },
+    {
+      "title": "What Was AlphaFold?",
+      "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797646537.0,
+      "published_iso": "2026-12-19 02:15 UTC",
+      "summary": "",
+      "hash": "d1a0a21bcf1aa557"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797646046.0,
+      "published_iso": "2026-12-19 02:07 UTC",
+      "summary": "",
+      "hash": "d6aa18c5f02ff355",
+      "thumb": "/assets/thumbs/d6aa18c5f02ff355.jpg"
+    },
+    {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797642618.0,
+      "published_iso": "2026-12-19 01:10 UTC",
+      "summary": "The dire wolf story is coming apart.",
+      "hash": "5847de9b28c5f81e",
+      "thumb": "/assets/thumbs/5847de9b28c5f81e.webp"
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797637662.0,
+      "published_iso": "2026-12-18 23:47 UTC",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers...",
+      "hash": "1169268bea83ed9d",
+      "thumb": "/assets/thumbs/1169268bea83ed9d.jpg"
+    },
+    {
+      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797637316.0,
+      "published_iso": "2026-12-18 23:41 UTC",
+      "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+      "hash": "569e04c8c77c553d",
+      "thumb": "/assets/thumbs/569e04c8c77c553d.jpg"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797635844.0,
+      "published_iso": "2026-12-18 23:17 UTC",
+      "summary": "",
+      "hash": "316b1e8d862ccac3",
+      "thumb": "/assets/thumbs/316b1e8d862ccac3.png"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797635048.0,
+      "published_iso": "2026-12-18 23:04 UTC",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also...",
+      "hash": "a6e5a764e5dc6f4a",
+      "thumb": "/assets/thumbs/a6e5a764e5dc6f4a.jpg"
+    },
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "source": "Ars Technica",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797634508.0,
+      "published_iso": "2026-12-18 22:55 UTC",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "hash": "c8b29c540f5d4524",
+      "thumb": "/assets/thumbs/c8b29c540f5d4524.jpg"
+    },
+    {
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "url": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797633000.0,
+      "published_iso": "2026-12-18 22:30 UTC",
+      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+      "hash": "2ca2479f0264f7da",
+      "thumb": "/assets/thumbs/2ca2479f0264f7da.jpg"
+    },
+    {
+      "title": "Immich v4.0",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797630706.0,
+      "published_iso": "2026-12-18 21:51 UTC",
+      "summary": "",
+      "hash": "b38d954d2d6ce4ec"
+    },
+    {
+      "title": "Perplexity's new agent collaborates with a medley of models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797629057.0,
+      "published_iso": "2026-12-18 21:24 UTC",
+      "summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
+      "hash": "0b7ae54550edbe4d",
+      "thumb": "/assets/thumbs/0b7ae54550edbe4d.jpg"
+    },
+    {
+      "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+      "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797627600.0,
+      "published_iso": "2026-12-18 21:00 UTC",
+      "summary": "On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in",
+      "hash": "9269746e8ba529ce"
+    },
+    {
+      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797626821.0,
+      "published_iso": "2026-12-18 20:47 UTC",
+      "summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
+      "hash": "da54c68ceb5755ff",
+      "thumb": "/assets/thumbs/da54c68ceb5755ff.jpg"
+    },
     {
       "title": "Amazon will use Zipline’s drones for 30-minute deliveries from 2027",
       "url": "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
@@ -13,7 +178,8 @@
       "published_ts": 1797622700.0,
       "published_iso": "2026-12-18 19:38 UTC",
       "summary": "Amazon has signed a deal with drone delivery company Zipline to fly some orders from 2027, mostly for its 30-minute Amazon Now service. It is the first time Amazon has used a rival’s drones, Bloomberg...",
-      "hash": "f6694be5bd6c9178"
+      "hash": "f6694be5bd6c9178",
+      "thumb": "/assets/thumbs/f6694be5bd6c9178.jpg"
     },
     {
       "title": "Nocera: BlueZ news 2026",
@@ -58,7 +224,8 @@
       "published_ts": 1797621177.0,
       "published_iso": "2026-12-18 19:12 UTC",
       "summary": "Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, Bloomberg reported on Friday. Its previous target was 2029. The company fears AI could find...",
-      "hash": "78c7f8e25fb71176"
+      "hash": "78c7f8e25fb71176",
+      "thumb": "/assets/thumbs/78c7f8e25fb71176.jpg"
     },
     {
       "title": "Powering Progress With Renewable Energy",
@@ -71,6 +238,28 @@
       "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s...",
       "hash": "db3b23ddd3061213",
       "thumb": "/assets/thumbs/db3b23ddd3061213.jpg"
+    },
+    {
+      "title": "US blacklists Megaspeed’s Indonesian unit and 46 more firms",
+      "url": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797619628.0,
+      "published_iso": "2026-12-18 18:47 UTC",
+      "summary": "The US Commerce Department has put Megaspeed’s Indonesian company and 46 other entities on its trade blacklist. The move came a day after senators questioned Commerce Secretary Howard Lutnick over the...",
+      "hash": "8587ca1b12b06526"
+    },
+    {
+      "title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%",
+      "url": "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797619570.0,
+      "published_iso": "2026-12-18 18:46 UTC",
+      "summary": "Nasdaq-listed Australian AI cloud Sharon AI has signed a loan of up to $400M from Brookfield, secured on its Nvidia GPUs and customer contracts. It carries a fixed 12.67% rate, an SEC filing shows, against...",
+      "hash": "3dedec0909afceb4"
     },
     {
       "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
@@ -105,6 +294,17 @@
       "published_iso": "2026-12-18 18:06 UTC",
       "summary": "",
       "hash": "35137318e647d858"
+    },
+    {
+      "title": "How to choose the best coding LLM for your team",
+      "url": "https://thenewstack.io/choose-best-coding-llm/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797616800.0,
+      "published_iso": "2026-12-18 18:00 UTC",
+      "summary": "The tests passed. Would you merge the code? When METR asked four open source maintainers to review 296 AI-generated pull",
+      "hash": "f61882e664ddce35"
     },
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -167,6 +367,18 @@
       "thumb": "/assets/thumbs/47bd10ed057b7e1f.jpg"
     },
     {
+      "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 14 – Dec. 18)",
+      "url": "https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-14-dec-18/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797610763.0,
+      "published_iso": "2026-12-18 16:19 UTC",
+      "summary": "This article is visible for CLUB members only. If you are already a member but don’t see the content of this article, please login here. If you’re not a CLUB member yet, but you’d like to read members-only...",
+      "hash": "f1a6d4abe63bcf35",
+      "thumb": "/assets/thumbs/f1a6d4abe63bcf35.png"
+    },
+    {
       "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
       "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
@@ -201,6 +413,18 @@
       "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
       "hash": "0e5303179f5d3997",
       "thumb": "/assets/thumbs/0e5303179f5d3997.png"
+    },
+    {
+      "title": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
+      "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797608719.0,
+      "published_iso": "2026-12-18 15:45 UTC",
+      "summary": "simpleclub, a German AI-powered platform for professional development, has received an additional €10 million in growth capital from Mayfair Equity Partners in order to accelerate AI product development and...",
+      "hash": "cdaea0e53cc05576",
+      "thumb": "/assets/thumbs/cdaea0e53cc05576.png"
     },
     {
       "title": "007 First Light is getting a sequel",
@@ -484,228 +708,6 @@
       "summary": "",
       "hash": "cdad49cf9370fcc8",
       "thumb": "/assets/thumbs/cdad49cf9370fcc8.jpg"
-    },
-    {
-      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
-      "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797593400.0,
-      "published_iso": "2026-12-18 11:30 UTC",
-      "summary": "Sand and water have more in common than you may think.",
-      "hash": "3b922ac7f56ea98e"
-    },
-    {
-      "title": "Linux-Lücke „Dirty Wrap“ ermöglicht Rechteausweitung",
-      "url": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797593400.0,
-      "published_iso": "2026-12-18 11:30 UTC",
-      "summary": "Lokale Nutzer können sich unter Linux aufgrund einer Schwachstelle Root-Rechte verschaffen. Der Entdecker nennt sie „Dirty Wrap“.",
-      "hash": "d30595003d73a3ed"
-    },
-    {
-      "title": "The Best Internet and Cell Phone Bundles (2026)",
-      "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797593400.0,
-      "published_iso": "2026-12-18 11:30 UTC",
-      "summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
-      "hash": "60dca86e159d0dda",
-      "thumb": "/assets/thumbs/60dca86e159d0dda.jpg"
-    },
-    {
-      "title": "Presentation: Use For",
-      "url": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797591600.0,
-      "published_iso": "2026-12-18 11:00 UTC",
-      "summary": "Ethan Brierley shares an origin-based model for mastering Rust lifetimes using Polonius and sets of loans. Moving beyond basic scope lines, he breaks down the mechanics of referencing, covariance...",
-      "hash": "31571da7f32c8b72"
-    },
-    {
-      "title": "The shocking methane math of the data center boom",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1797588000.0,
-      "published_iso": "2026-12-18 10:00 UTC",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers...",
-      "hash": "0c2f70b222ec0409"
-    },
-    {
-      "title": "Why people aren’t always onboard with longevity research",
-      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1797588000.0,
-      "published_iso": "2026-12-18 10:00 UTC",
-      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical...",
-      "hash": "6b8acd2a1d0146d5",
-      "thumb": "/assets/thumbs/6b8acd2a1d0146d5.jpg"
-    },
-    {
-      "title": "VirtualBox vor dem Aus? Ehemalige Entwickler planen die Rettung",
-      "url": "https://www.heise.de/news/VirtualBox-vor-dem-Aus-Ehemalige-Entwickler-planen-die-Rettung-11565606.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797586380.0,
-      "published_iso": "2026-12-18 09:33 UTC",
-      "summary": "Wie tot ist VirtualBox wirklich? Nach dem Abgang wichtiger Entwickler bricht die Aktivität bei Oracle ein. Ehemalige Teammitglieder planen nun einen Fork.",
-      "hash": "aa11a3b711b11b6e"
-    },
-    {
-      "title": "Europe’s most active deeptech investors of 2026",
-      "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797570050.0,
-      "published_iso": "2026-12-18 05:00 UTC",
-      "summary": "",
-      "hash": "a3c35e06bbbc290b",
-      "thumb": "/assets/thumbs/a3c35e06bbbc290b.jpg"
-    },
-    {
-      "title": "The European startups which became unicorns in 2026",
-      "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797570031.0,
-      "published_iso": "2026-12-18 05:00 UTC",
-      "summary": "",
-      "hash": "c33ab3fdd2eac9b4",
-      "thumb": "/assets/thumbs/c33ab3fdd2eac9b4.webp"
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797559315.0,
-      "published_iso": "2026-12-18 02:01 UTC",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents...",
-      "hash": "9f85da13e9371d8e",
-      "thumb": "/assets/thumbs/9f85da13e9371d8e.jpg"
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797557545.0,
-      "published_iso": "2026-12-18 01:32 UTC",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "hash": "2a479877d2b07d12",
-      "thumb": "/assets/thumbs/2a479877d2b07d12.webp"
-    },
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797555720.0,
-      "published_iso": "2026-12-18 01:02 UTC",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "hash": "019c9b4a2a8a02e5",
-      "thumb": "/assets/thumbs/019c9b4a2a8a02e5.jpg"
-    },
-    {
-      "title": "Enforcing causally-ordered message delivery on the sender’s side",
-      "url": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797551992.0,
-      "published_iso": "2026-12-17 23:59 UTC",
-      "summary": "",
-      "hash": "5e912d5ee40b4781"
-    },
-    {
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797551564.0,
-      "published_iso": "2026-12-17 23:52 UTC",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies...",
-      "hash": "91969b34ea7fca89",
-      "thumb": "/assets/thumbs/91969b34ea7fca89.jpg"
-    },
-    {
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "source": "GitHub Blog",
-      "region": "EUA",
-      "category": "software",
-      "published_ts": 1797550450.0,
-      "published_iso": "2026-12-17 23:34 UTC",
-      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
-      "hash": "9cbec51ba202a55e",
-      "thumb": "/assets/thumbs/9cbec51ba202a55e.png"
-    },
-    {
-      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-      "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797549488.0,
-      "published_iso": "2026-12-17 23:18 UTC",
-      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
-      "hash": "e7161e36b56f5ba1",
-      "thumb": "/assets/thumbs/e7161e36b56f5ba1.jpg"
-    },
-    {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797548145.0,
-      "published_iso": "2026-12-17 22:55 UTC",
-      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "hash": "80cc93c197182272",
-      "thumb": "/assets/thumbs/80cc93c197182272.jpg"
-    },
-    {
-      "title": "Renovate celebrates its 10th anniversary",
-      "url": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797548047.0,
-      "published_iso": "2026-12-17 22:54 UTC",
-      "summary": "",
-      "hash": "b273e6ba07196296",
-      "thumb": "/assets/thumbs/b273e6ba07196296.png"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797545796.0,
-      "published_iso": "2026-12-17 22:16 UTC",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "hash": "7229c1f3964c7c45",
-      "thumb": "/assets/thumbs/7229c1f3964c7c45.webp"
     }
   ]
 }
