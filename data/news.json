@@ -1,9 +1,150 @@
 {
-  "updated_at": "2026-12-19 05:01 UTC",
+  "updated_at": "2026-12-19 14:05 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797688800.0,
+      "published_iso": "2026-12-19 14:00 UTC",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US...",
+      "hash": "b17f2fbfd07a386d",
+      "thumb": "/assets/thumbs/b17f2fbfd07a386d.jpg"
+    },
+    {
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797688800.0,
+      "published_iso": "2026-12-19 14:00 UTC",
+      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name...",
+      "hash": "d33c5a1448ac8770",
+      "thumb": "/assets/thumbs/d33c5a1448ac8770.jpg"
+    },
+    {
+      "title": "Progress on Fearless SIMD since v1.0",
+      "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797687168.0,
+      "published_iso": "2026-12-19 13:32 UTC",
+      "summary": "",
+      "hash": "e1c2250e568990d8"
+    },
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797685200.0,
+      "published_iso": "2026-12-19 13:00 UTC",
+      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "hash": "7d29e0d96432db83",
+      "thumb": "/assets/thumbs/7d29e0d96432db83.jpg"
+    },
+    {
+      "title": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
+      "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1797684660.0,
+      "published_iso": "2026-12-19 12:51 UTC",
+      "summary": "Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären.",
+      "hash": "1a884e9a9654a578",
+      "thumb": "/assets/thumbs/1a884e9a9654a578.jpg"
+    },
+    {
+      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+      "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797683400.0,
+      "published_iso": "2026-12-19 12:30 UTC",
+      "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
+      "hash": "9f3957fcb9cc60ba",
+      "thumb": "/assets/thumbs/9f3957fcb9cc60ba.jpg"
+    },
+    {
+      "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+      "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1797680940.0,
+      "published_iso": "2026-12-19 11:49 UTC",
+      "summary": "Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen.",
+      "hash": "5e5e01ff4d01edc4",
+      "thumb": "/assets/thumbs/5e5e01ff4d01edc4.jpg"
+    },
+    {
+      "title": "Now you can change GNOME default terminal",
+      "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797679000.0,
+      "published_iso": "2026-12-19 11:16 UTC",
+      "summary": "",
+      "hash": "115d4a977bc99a3f",
+      "thumb": "/assets/thumbs/115d4a977bc99a3f.png"
+    },
+    {
+      "title": "Commvault says post-quantum fixes can’t save traffic already intercepted",
+      "url": "https://thenextweb.com/news/commvault-post-quantum-backups-vidya-shankaran-interview",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1797678225.0,
+      "published_iso": "2026-12-19 11:03 UTC",
+      "summary": "No upgrade can protect backup traffic that already crossed networks under quantum-vulnerable encryption, Commvault’s Vidya Shankaran told TNW. Upgrading the software also cannot reach security anchors built...",
+      "hash": "ceff709569be30e4"
+    },
+    {
+      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797676140.0,
+      "published_iso": "2026-12-19 10:29 UTC",
+      "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for...",
+      "hash": "516fea0809fa4216",
+      "thumb": "/assets/thumbs/516fea0809fa4216.jpg"
+    },
+    {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797667499.0,
+      "published_iso": "2026-12-19 08:04 UTC",
+      "summary": "",
+      "hash": "266671e621f53ede"
+    },
+    {
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797657430.0,
+      "published_iso": "2026-12-19 05:17 UTC",
+      "summary": "",
+      "hash": "366e647eb4ad9d87",
+      "thumb": "/assets/thumbs/366e647eb4ad9d87.png"
+    },
     {
       "title": "Cybersecurity leaders are not alright",
       "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
@@ -64,6 +205,18 @@
       "thumb": "/assets/thumbs/1169268bea83ed9d.jpg"
     },
     {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797637407.0,
+      "published_iso": "2026-12-18 23:43 UTC",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "hash": "ea2adad4b04c4692",
+      "thumb": "/assets/thumbs/ea2adad4b04c4692.webp"
+    },
+    {
       "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
       "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
       "source": "Wired",
@@ -110,6 +263,18 @@
       "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
       "hash": "c8b29c540f5d4524",
       "thumb": "/assets/thumbs/c8b29c540f5d4524.jpg"
+    },
+    {
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797633013.0,
+      "published_iso": "2026-12-18 22:30 UTC",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "hash": "bddf97344797569b",
+      "thumb": "/assets/thumbs/bddf97344797569b.webp"
     },
     {
       "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
@@ -248,7 +413,8 @@
       "published_ts": 1797619628.0,
       "published_iso": "2026-12-18 18:47 UTC",
       "summary": "The US Commerce Department has put Megaspeed’s Indonesian company and 46 other entities on its trade blacklist. The move came a day after senators questioned Commerce Secretary Howard Lutnick over the...",
-      "hash": "8587ca1b12b06526"
+      "hash": "8587ca1b12b06526",
+      "thumb": "/assets/thumbs/8587ca1b12b06526.jpg"
     },
     {
       "title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%",
@@ -259,7 +425,8 @@
       "published_ts": 1797619570.0,
       "published_iso": "2026-12-18 18:46 UTC",
       "summary": "Nasdaq-listed Australian AI cloud Sharon AI has signed a loan of up to $400M from Brookfield, secured on its Nvidia GPUs and customer contracts. It carries a fixed 12.67% rate, an SEC filing shows, against...",
-      "hash": "3dedec0909afceb4"
+      "hash": "3dedec0909afceb4",
+      "thumb": "/assets/thumbs/3dedec0909afceb4.jpg"
     },
     {
       "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
@@ -542,172 +709,6 @@
       "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to...",
       "hash": "3bbb431df6768a53",
       "thumb": "/assets/thumbs/3bbb431df6768a53.jpg"
-    },
-    {
-      "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
-      "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797603360.0,
-      "published_iso": "2026-12-18 14:16 UTC",
-      "summary": "LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime. The approach uses short-lived records, bidirectional replication, and...",
-      "hash": "40dea8bf33f35a20",
-      "thumb": "/assets/thumbs/40dea8bf33f35a20.jpg"
-    },
-    {
-      "title": "Why Tonga Is Betting on Underwater Volcano Power",
-      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1797602401.0,
-      "published_iso": "2026-12-18 14:00 UTC",
-      "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building...",
-      "hash": "58b31395e20b6827",
-      "thumb": "/assets/thumbs/58b31395e20b6827.jpg"
-    },
-    {
-      "title": "The irony behind Anna's Archive shutdown",
-      "url": "https://carette.xyz/posts/money_vs_justice/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797601831.0,
-      "published_iso": "2026-12-18 13:50 UTC",
-      "summary": "",
-      "hash": "ed2a2ffdb5b31993"
-    },
-    {
-      "title": "Ist Reverse Engineering wirklich so einfach? | c't 3003",
-      "url": "https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797601440.0,
-      "published_iso": "2026-12-18 13:44 UTC",
-      "summary": "„Minecraft“ in „Elden Ring“ oder PhotoCraft: KI-gestütztes Reverse Engineering macht es möglich. c't 3003 hat ausprobiert, wie einfach das wirklich ist.",
-      "hash": "ec3fd0322177f472",
-      "thumb": "/assets/thumbs/ec3fd0322177f472.jpg"
-    },
-    {
-      "title": "Windows-Update-Fehler „0x800f081f“: Reparatur oder Überinstallation empfohlen",
-      "url": "https://www.heise.de/news/Windows-Update-Fehler-0x800f081f-Reparatur-oder-Ueberinstallation-empfohlen-11566169.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1797601260.0,
-      "published_iso": "2026-12-18 13:41 UTC",
-      "summary": "Die Installation der Dezember-Updates für Windows kann mit Fehler „0x800f081f“ abbrechen. Reparatur oder Reinstallation sollen helfen.",
-      "hash": "d83d93188e314f9e",
-      "thumb": "/assets/thumbs/d83d93188e314f9e.jpg"
-    },
-    {
-      "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
-      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1797600540.0,
-      "published_iso": "2026-12-18 13:29 UTC",
-      "summary": "Not much Christmas cheer for staff at chipmaker's datacenter business",
-      "hash": "c18545a35493e13d",
-      "thumb": "/assets/thumbs/c18545a35493e13d.jpg"
-    },
-    {
-      "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
-      "url": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797600310.0,
-      "published_iso": "2026-12-18 13:25 UTC",
-      "summary": "",
-      "hash": "3c322741bef39c31",
-      "thumb": "/assets/thumbs/3c322741bef39c31.jpg"
-    },
-    {
-      "title": "What are you doing this weekend?",
-      "url": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797599673.0,
-      "published_iso": "2026-12-18 13:14 UTC",
-      "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
-      "hash": "9de52aeeb7af72c8"
-    },
-    {
-      "title": "The Download: Changing Hollywood’s longevity narrative",
-      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1797599400.0,
-      "published_iso": "2026-12-18 13:10 UTC",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip...",
-      "hash": "37791492fad4c711",
-      "thumb": "/assets/thumbs/37791492fad4c711.jpg"
-    },
-    {
-      "title": "Istio PQC Update",
-      "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1797597000.0,
-      "published_iso": "2026-12-18 12:30 UTC",
-      "summary": "Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight...",
-      "hash": "d94191697cfedcb5",
-      "thumb": "/assets/thumbs/d94191697cfedcb5.png"
-    },
-    {
-      "title": "Show HN: Everything Is Shit Now",
-      "url": "https://enshittification.peng.ly/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797596645.0,
-      "published_iso": "2026-12-18 12:24 UTC",
-      "summary": "",
-      "hash": "90a75c5a4b98b038",
-      "thumb": "/assets/thumbs/90a75c5a4b98b038.png"
-    },
-    {
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797595200.0,
-      "published_iso": "2026-12-18 12:00 UTC",
-      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-      "hash": "f2a3f60e9dbbebc7",
-      "thumb": "/assets/thumbs/f2a3f60e9dbbebc7.jpg"
-    },
-    {
-      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
-      "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797595200.0,
-      "published_iso": "2026-12-18 12:00 UTC",
-      "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
-      "hash": "9b9373a31c3f8dd1",
-      "thumb": "/assets/thumbs/9b9373a31c3f8dd1.jpg"
-    },
-    {
-      "title": "IP address retention by ISPs approved in Germany",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797593432.0,
-      "published_iso": "2026-12-18 11:30 UTC",
-      "summary": "",
-      "hash": "cdad49cf9370fcc8",
-      "thumb": "/assets/thumbs/cdad49cf9370fcc8.jpg"
     }
   ]
 }
