@@ -1,9 +1,136 @@
 {
-  "updated_at": "2026-12-19 14:05 UTC",
+  "updated_at": "2026-12-19 19:48 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
+      "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797707733.0,
+      "published_iso": "2026-12-19 19:15 UTC",
+      "summary": "",
+      "hash": "a9213d3108e241db"
+    },
+    {
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797703200.0,
+      "published_iso": "2026-12-19 18:00 UTC",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "hash": "090e4bd968018f92",
+      "thumb": "/assets/thumbs/090e4bd968018f92.webp"
+    },
+    {
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797703200.0,
+      "published_iso": "2026-12-19 18:00 UTC",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts...",
+      "hash": "a653e8f5d852eb30",
+      "thumb": "/assets/thumbs/a653e8f5d852eb30.jpg"
+    },
+    {
+      "title": "Linear scan register allocation in Datalog",
+      "url": "https://bernsteinbear.com/blog/lsra-datalog/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797703196.0,
+      "published_iso": "2026-12-19 17:59 UTC",
+      "summary": "",
+      "hash": "7c6b7cf78135964b"
+    },
+    {
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797700998.0,
+      "published_iso": "2026-12-19 17:23 UTC",
+      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "hash": "742810aacef37802",
+      "thumb": "/assets/thumbs/742810aacef37802.webp"
+    },
+    {
+      "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+      "url": "https://thenewstack.io/ai-code-review-rubric-2/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797697800.0,
+      "published_iso": "2026-12-19 16:30 UTC",
+      "summary": "When AI writes most of the syntax, the scarce skill on an engineering team changes. Producing a working endpoint is",
+      "hash": "75df43caa1a8fa47"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797696891.0,
+      "published_iso": "2026-12-19 16:14 UTC",
+      "summary": "",
+      "hash": "da8a37e0b4973d67",
+      "thumb": "/assets/thumbs/da8a37e0b4973d67.png"
+    },
+    {
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797695913.0,
+      "published_iso": "2026-12-19 15:58 UTC",
+      "summary": "",
+      "hash": "946100f682f1d1b9"
+    },
+    {
+      "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+      "url": "https://thenewstack.io/ai-agent-observability-decisions/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797694200.0,
+      "published_iso": "2026-12-19 15:30 UTC",
+      "summary": "Your agent answers a question. The answer is wrong. Every dashboard shows green. By every traditional measure, it worked. The",
+      "hash": "3942b82af950a132"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797692400.0,
+      "published_iso": "2026-12-19 15:00 UTC",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from...",
+      "hash": "a077186f78fc98de",
+      "thumb": "/assets/thumbs/a077186f78fc98de.jpg"
+    },
+    {
+      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797689820.0,
+      "published_iso": "2026-12-19 14:17 UTC",
+      "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about...",
+      "hash": "eadb47193f172a04",
+      "thumb": "/assets/thumbs/eadb47193f172a04.jpg"
+    },
     {
       "title": "Of course AI can’t make GTA VI",
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -76,6 +203,18 @@
       "thumb": "/assets/thumbs/9f3957fcb9cc60ba.jpg"
     },
     {
+      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+      "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797681600.0,
+      "published_iso": "2026-12-19 12:00 UTC",
+      "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
+      "hash": "39d6ec7008bc9efa",
+      "thumb": "/assets/thumbs/39d6ec7008bc9efa.jpg"
+    },
+    {
       "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
       "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
       "source": "Heise Online",
@@ -86,6 +225,18 @@
       "summary": "Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen.",
       "hash": "5e5e01ff4d01edc4",
       "thumb": "/assets/thumbs/5e5e01ff4d01edc4.jpg"
+    },
+    {
+      "title": "Best AT&T Plan (2026): From Value to Elite",
+      "url": "https://www.wired.com/story/best-atandt-plan/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797679800.0,
+      "published_iso": "2026-12-19 11:30 UTC",
+      "summary": "We explain all the options and highlight the best AT&T plans for different folks.",
+      "hash": "3dbc9c94471a87f1",
+      "thumb": "/assets/thumbs/3dbc9c94471a87f1.jpg"
     },
     {
       "title": "Now you can change GNOME default terminal",
@@ -108,7 +259,20 @@
       "published_ts": 1797678225.0,
       "published_iso": "2026-12-19 11:03 UTC",
       "summary": "No upgrade can protect backup traffic that already crossed networks under quantum-vulnerable encryption, Commvault’s Vidya Shankaran told TNW. Upgrading the software also cannot reach security anchors built...",
-      "hash": "ceff709569be30e4"
+      "hash": "ceff709569be30e4",
+      "thumb": "/assets/thumbs/ceff709569be30e4.jpg"
+    },
+    {
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797676740.0,
+      "published_iso": "2026-12-19 10:39 UTC",
+      "summary": "Turntag is the tenth known strain of ICS malware",
+      "hash": "105b3d9c81fbd079",
+      "thumb": "/assets/thumbs/105b3d9c81fbd079.jpg"
     },
     {
       "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
@@ -121,6 +285,30 @@
       "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for...",
       "hash": "516fea0809fa4216",
       "thumb": "/assets/thumbs/516fea0809fa4216.jpg"
+    },
+    {
+      "title": "Handyticket.de-Ausfall: Deutschlandticket-App wieder lauffähig – Rest noch nicht",
+      "url": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1797672360.0,
+      "published_iso": "2026-12-19 09:26 UTC",
+      "summary": "Init Cloud Solutions hat ihre Deutschlandticket-App wieder zum Laufen gebracht. Es fehlen weiter Informationen über die Hintergründe des Ausfalls.",
+      "hash": "b7d1064f8f12d016",
+      "thumb": "/assets/thumbs/b7d1064f8f12d016.png"
+    },
+    {
+      "title": "British space worms splash down to help long-term space missions",
+      "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1797671940.0,
+      "published_iso": "2026-12-19 09:19 UTC",
+      "summary": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight",
+      "hash": "d91e3460f58e16af",
+      "thumb": "/assets/thumbs/d91e3460f58e16af.jpg"
     },
     {
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
@@ -520,195 +708,6 @@
       "summary": "",
       "hash": "bbc9f70e777a5d3f",
       "thumb": "/assets/thumbs/bbc9f70e777a5d3f.png"
-    },
-    {
-      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-      "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1797611026.0,
-      "published_iso": "2026-12-18 16:23 UTC",
-      "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
-      "hash": "47bd10ed057b7e1f",
-      "thumb": "/assets/thumbs/47bd10ed057b7e1f.jpg"
-    },
-    {
-      "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 14 – Dec. 18)",
-      "url": "https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-14-dec-18/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797610763.0,
-      "published_iso": "2026-12-18 16:19 UTC",
-      "summary": "This article is visible for CLUB members only. If you are already a member but don’t see the content of this article, please login here. If you’re not a CLUB member yet, but you’d like to read members-only...",
-      "hash": "f1a6d4abe63bcf35",
-      "thumb": "/assets/thumbs/f1a6d4abe63bcf35.png"
-    },
-    {
-      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
-      "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797610680.0,
-      "published_iso": "2026-12-18 16:18 UTC",
-      "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote...",
-      "hash": "df08110b1080d738",
-      "thumb": "/assets/thumbs/df08110b1080d738.jpg"
-    },
-    {
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797609600.0,
-      "published_iso": "2026-12-18 16:00 UTC",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "hash": "6e12ba497a8fa948",
-      "thumb": "/assets/thumbs/6e12ba497a8fa948.jpg"
-    },
-    {
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "source": "GitHub Blog",
-      "region": "EUA",
-      "category": "software",
-      "published_ts": 1797609600.0,
-      "published_iso": "2026-12-18 16:00 UTC",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
-      "hash": "0e5303179f5d3997",
-      "thumb": "/assets/thumbs/0e5303179f5d3997.png"
-    },
-    {
-      "title": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
-      "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1797608719.0,
-      "published_iso": "2026-12-18 15:45 UTC",
-      "summary": "simpleclub, a German AI-powered platform for professional development, has received an additional €10 million in growth capital from Mayfair Equity Partners in order to accelerate AI product development and...",
-      "hash": "cdaea0e53cc05576",
-      "thumb": "/assets/thumbs/cdaea0e53cc05576.png"
-    },
-    {
-      "title": "007 First Light is getting a sequel",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797607084.0,
-      "published_iso": "2026-12-18 15:18 UTC",
-      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to...",
-      "hash": "78a985cb4048d108",
-      "thumb": "/assets/thumbs/78a985cb4048d108.jpg"
-    },
-    {
-      "title": "[$] Git prepares for its 3.0 release",
-      "url": "https://lwn.net/Articles/1113183/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1797605617.0,
-      "published_iso": "2026-12-18 14:53 UTC",
-      "summary": "Junio C. Hamano announced the second release candidate for Git v2.98.0 on December 15. The new version adds a number of new features, and includes a good amount of preparatory work for version 3.0 , which...",
-      "hash": "479dd5de50f4bf9e"
-    },
-    {
-      "title": "British retail sales rose 0.3% in November as GTA VI boosted consoles",
-      "url": "https://thenextweb.com/news/british-retail-sales-gta-vi-consoles-november-ons",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797605075.0,
-      "published_iso": "2026-12-18 14:44 UTC",
-      "summary": "Games and consoles helped lift British retail sales in November, the month Grand Theft Auto VI went on sale. Sales volumes in Great Britain rose 0.3% from October. The Office for National Statistics...",
-      "hash": "1ac71e2e27675163",
-      "thumb": "/assets/thumbs/1ac71e2e27675163.jpg"
-    },
-    {
-      "title": "The Snap Specs are a disaster",
-      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797604772.0,
-      "published_iso": "2026-12-18 14:39 UTC",
-      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and...",
-      "hash": "d2998be2b517b340",
-      "thumb": "/assets/thumbs/d2998be2b517b340.jpg"
-    },
-    {
-      "title": "Linux Mint 27 released",
-      "url": "https://lwn.net/Articles/1115134/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1797604511.0,
-      "published_iso": "2026-12-18 14:35 UTC",
-      "summary": "Linux Mint 27 (\"Adrien\") has been released. This is a long-term-support release that will be updated through 2031. Notable changes include a new calendar application called \" Clockenstein \", a number of new...",
-      "hash": "b6fe963bb88d693d"
-    },
-    {
-      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1797604020.0,
-      "published_iso": "2026-12-18 14:27 UTC",
-      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-      "hash": "2134ee52dfd1c03f",
-      "thumb": "/assets/thumbs/2134ee52dfd1c03f.jpg"
-    },
-    {
-      "title": "TP-Link Systems becomes Arqorem while its new routers wait for US approval",
-      "url": "https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797604003.0,
-      "published_iso": "2026-12-18 14:26 UTC",
-      "summary": "TP-Link Systems, the US company that sells TP-Link routers, has changed its corporate name to Arqorem. Customers and partners kept confusing it with China-based TP-LINK Technologies, the Irvine, California...",
-      "hash": "affb28b9ed83513f",
-      "thumb": "/assets/thumbs/affb28b9ed83513f.jpg"
-    },
-    {
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797603699.0,
-      "published_iso": "2026-12-18 14:21 UTC",
-      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend...",
-      "hash": "ecface114b8dc26f",
-      "thumb": "/assets/thumbs/ecface114b8dc26f.jpg"
-    },
-    {
-      "title": "Security updates for Friday",
-      "url": "https://lwn.net/Articles/1115133/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1797603601.0,
-      "published_iso": "2026-12-18 14:20 UTC",
-      "summary": "Security updates have been issued by AlmaLinux (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7)...",
-      "hash": "54a4c55eef9313be"
-    },
-    {
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797603508.0,
-      "published_iso": "2026-12-18 14:18 UTC",
-      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to...",
-      "hash": "3bbb431df6768a53",
-      "thumb": "/assets/thumbs/3bbb431df6768a53.jpg"
     }
   ]
 }
