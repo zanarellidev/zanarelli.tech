@@ -1,9 +1,55 @@
 {
-  "updated_at": "2026-12-19 19:48 UTC",
+  "updated_at": "2026-12-19 22:58 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797715602.0,
+      "published_iso": "2026-12-19 21:26 UTC",
+      "summary": "NYC passed a separate ban on December 12.",
+      "hash": "1597f496f4566aad",
+      "thumb": "/assets/thumbs/1597f496f4566aad.webp"
+    },
+    {
+      "title": "Nitrokey is now FIDO Level 2 certified",
+      "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797714879.0,
+      "published_iso": "2026-12-19 21:14 UTC",
+      "summary": "Very nice to have this in open hardware. That means you can really build and inspect this from scratch. Comments",
+      "hash": "3e2c1e63b4c95d99"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797713008.0,
+      "published_iso": "2026-12-19 20:43 UTC",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "hash": "ab0fb5c294ff6c65",
+      "thumb": "/assets/thumbs/ab0fb5c294ff6c65.webp"
+    },
+    {
+      "title": "Stable kernels for Saturday",
+      "url": "https://lwn.net/Articles/1115166/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1797710446.0,
+      "published_iso": "2026-12-19 20:00 UTC",
+      "summary": "The 7.3.10 , 6.18.69 , 6.12.123 , 6.6.166 , and 6.1.196 stable kernel updates have been released; each contains another set of important fixes.",
+      "hash": "ae4bd8ae789367e1"
+    },
     {
       "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
       "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
@@ -49,6 +95,17 @@
       "published_iso": "2026-12-19 17:59 UTC",
       "summary": "",
       "hash": "7c6b7cf78135964b"
+    },
+    {
+      "title": "Are we over Electron yet?",
+      "url": "https://areweoverelectronyet.com",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797703012.0,
+      "published_iso": "2026-12-19 17:56 UTC",
+      "summary": "",
+      "hash": "2a7621f17efde700"
     },
     {
       "title": "The best gadgets to make traveling easier this holiday season",
@@ -97,6 +154,17 @@
       "hash": "946100f682f1d1b9"
     },
     {
+      "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1797694200.0,
+      "published_iso": "2026-12-19 15:30 UTC",
+      "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering",
+      "hash": "fcc3a1bf71a3471a"
+    },
+    {
       "title": "Your agent’s answer was wrong. Every dashboard showed green.",
       "url": "https://thenewstack.io/ai-agent-observability-decisions/",
       "source": "The New Stack",
@@ -106,6 +174,18 @@
       "published_iso": "2026-12-19 15:30 UTC",
       "summary": "Your agent answers a question. The answer is wrong. Every dashboard shows green. By every traditional measure, it worked. The",
       "hash": "3942b82af950a132"
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797693345.0,
+      "published_iso": "2026-12-19 15:15 UTC",
+      "summary": "",
+      "hash": "2134ee52dfd1c03f",
+      "thumb": "/assets/thumbs/2134ee52dfd1c03f.jpg"
     },
     {
       "title": "The year AI got better, and the backlash got worse",
@@ -130,6 +210,18 @@
       "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about...",
       "hash": "eadb47193f172a04",
       "thumb": "/assets/thumbs/eadb47193f172a04.jpg"
+    },
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1797688801.0,
+      "published_iso": "2026-12-19 14:00 UTC",
+      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm...",
+      "hash": "d0f49b9a079a8ef4",
+      "thumb": "/assets/thumbs/d0f49b9a079a8ef4.png"
     },
     {
       "title": "Of course AI can’t make GTA VI",
@@ -615,99 +707,6 @@
       "summary": "Nasdaq-listed Australian AI cloud Sharon AI has signed a loan of up to $400M from Brookfield, secured on its Nvidia GPUs and customer contracts. It carries a fixed 12.67% rate, an SEC filing shows, against...",
       "hash": "3dedec0909afceb4",
       "thumb": "/assets/thumbs/3dedec0909afceb4.jpg"
-    },
-    {
-      "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
-      "url": "https://thenewstack.io/openai-gpt-live-video/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797617453.0,
-      "published_iso": "2026-12-18 18:10 UTC",
-      "summary": "By the time you finish correcting an AI voice agent, it may have already written the wrong information to your",
-      "hash": "0acc98f2d5332cca"
-    },
-    {
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1797617164.0,
-      "published_iso": "2026-12-18 18:06 UTC",
-      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-      "hash": "33fc4dcdafb2ce92",
-      "thumb": "/assets/thumbs/33fc4dcdafb2ce92.jpg"
-    },
-    {
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797617161.0,
-      "published_iso": "2026-12-18 18:06 UTC",
-      "summary": "",
-      "hash": "35137318e647d858"
-    },
-    {
-      "title": "How to choose the best coding LLM for your team",
-      "url": "https://thenewstack.io/choose-best-coding-llm/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797616800.0,
-      "published_iso": "2026-12-18 18:00 UTC",
-      "summary": "The tests passed. Would you merge the code? When METR asked four open source maintainers to review 296 AI-generated pull",
-      "hash": "f61882e664ddce35"
-    },
-    {
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "source": "Ars Technica",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797614632.0,
-      "published_iso": "2026-12-18 17:23 UTC",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "hash": "076321db589fdd4c",
-      "thumb": "/assets/thumbs/076321db589fdd4c.jpg"
-    },
-    {
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797613455.0,
-      "published_iso": "2026-12-18 17:04 UTC",
-      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "hash": "8aba922f1f88c8e1",
-      "thumb": "/assets/thumbs/8aba922f1f88c8e1.jpg"
-    },
-    {
-      "title": "Observing BGP during an RPKI outage",
-      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "source": "Cloudflare Blog",
-      "region": "EUA",
-      "category": "infra",
-      "published_ts": 1797612308.0,
-      "published_iso": "2026-12-18 16:45 UTC",
-      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest...",
-      "hash": "fbdbf84a44f17930",
-      "thumb": "/assets/thumbs/fbdbf84a44f17930.png"
-    },
-    {
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797611592.0,
-      "published_iso": "2026-12-18 16:33 UTC",
-      "summary": "",
-      "hash": "bbc9f70e777a5d3f",
-      "thumb": "/assets/thumbs/bbc9f70e777a5d3f.png"
     }
   ]
 }
