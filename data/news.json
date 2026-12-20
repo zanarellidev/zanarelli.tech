@@ -1,9 +1,55 @@
 {
-  "updated_at": "2026-12-19 22:58 UTC",
+  "updated_at": "2026-12-20 04:52 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Adobe Must Die",
+      "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797740006.0,
+      "published_iso": "2026-12-20 04:13 UTC",
+      "summary": "",
+      "hash": "72f28014a0a68514"
+    },
+    {
+      "title": "Is this a pigeon? (×300)",
+      "url": "https://johnlian.net/posts/wingdex/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797733847.0,
+      "published_iso": "2026-12-20 02:30 UTC",
+      "summary": "",
+      "hash": "0173972ba149d112",
+      "thumb": "/assets/thumbs/0173972ba149d112.jpg"
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797732993.0,
+      "published_iso": "2026-12-20 02:16 UTC",
+      "summary": "",
+      "hash": "0d088d3d71c2f9b6",
+      "thumb": "/assets/thumbs/0d088d3d71c2f9b6.jpg"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797720427.0,
+      "published_iso": "2026-12-19 22:47 UTC",
+      "summary": "",
+      "hash": "c26f7d3e6897d4dc"
+    },
     {
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
       "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
@@ -38,6 +84,18 @@
       "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
       "hash": "ab0fb5c294ff6c65",
       "thumb": "/assets/thumbs/ab0fb5c294ff6c65.webp"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797710757.0,
+      "published_iso": "2026-12-19 20:05 UTC",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "hash": "0a7cb7050698551f",
+      "thumb": "/assets/thumbs/0a7cb7050698551f.webp"
     },
     {
       "title": "Stable kernels for Saturday",
@@ -648,65 +706,6 @@
       "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
       "hash": "18dafe687ba87e87",
       "thumb": "/assets/thumbs/18dafe687ba87e87.jpg"
-    },
-    {
-      "title": "Why JetBrains is betting on a future beyond the IDE",
-      "url": "https://thenewstack.io/jetbrains-ai-technical-debt/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797621232.0,
-      "published_iso": "2026-12-18 19:13 UTC",
-      "summary": "JetBrains VP of Strategy Anastasia Zemskova explains why scaling AI across engineering organizations requires more than coding agents, faster code generation and generous token budgets.",
-      "hash": "21b6409845f33372"
-    },
-    {
-      "title": "Microsoft moves its post-quantum encryption deadline forward to 2027",
-      "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797621177.0,
-      "published_iso": "2026-12-18 19:12 UTC",
-      "summary": "Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, Bloomberg reported on Friday. Its previous target was 2029. The company fears AI could find...",
-      "hash": "78c7f8e25fb71176",
-      "thumb": "/assets/thumbs/78c7f8e25fb71176.jpg"
-    },
-    {
-      "title": "Powering Progress With Renewable Energy",
-      "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1797620401.0,
-      "published_iso": "2026-12-18 19:00 UTC",
-      "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s...",
-      "hash": "db3b23ddd3061213",
-      "thumb": "/assets/thumbs/db3b23ddd3061213.jpg"
-    },
-    {
-      "title": "US blacklists Megaspeed’s Indonesian unit and 46 more firms",
-      "url": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797619628.0,
-      "published_iso": "2026-12-18 18:47 UTC",
-      "summary": "The US Commerce Department has put Megaspeed’s Indonesian company and 46 other entities on its trade blacklist. The move came a day after senators questioned Commerce Secretary Howard Lutnick over the...",
-      "hash": "8587ca1b12b06526",
-      "thumb": "/assets/thumbs/8587ca1b12b06526.jpg"
-    },
-    {
-      "title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%",
-      "url": "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797619570.0,
-      "published_iso": "2026-12-18 18:46 UTC",
-      "summary": "Nasdaq-listed Australian AI cloud Sharon AI has signed a loan of up to $400M from Brookfield, secured on its Nvidia GPUs and customer contracts. It carries a fixed 12.67% rate, an SEC filing shows, against...",
-      "hash": "3dedec0909afceb4",
-      "thumb": "/assets/thumbs/3dedec0909afceb4.jpg"
     }
   ]
 }
