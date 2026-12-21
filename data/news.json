@@ -1,9 +1,102 @@
 {
-  "updated_at": "2026-12-20 23:28 UTC",
+  "updated_at": "2026-12-21 05:27 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Pattern Matching for C++29",
+      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797830736.0,
+      "published_iso": "2026-12-21 05:25 UTC",
+      "summary": "",
+      "hash": "955cd453aa6c1a6f"
+    },
+    {
+      "title": "These European scaleups haven’t raised since 2021-22. What are their 2027 plans?",
+      "url": "https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797829238.0,
+      "published_iso": "2026-12-21 05:00 UTC",
+      "summary": "",
+      "hash": "ab00dcb4d995df20",
+      "thumb": "/assets/thumbs/ab00dcb4d995df20.jpg"
+    },
+    {
+      "title": "The real Hope for Britain? Its thriving tech sector",
+      "url": "https://sifted.eu/articles/the-real-hope-for-britain-its-thriving-tech-sector/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1797829215.0,
+      "published_iso": "2026-12-21 05:00 UTC",
+      "summary": "",
+      "hash": "c1c3435c8b5b137e",
+      "thumb": "/assets/thumbs/c1c3435c8b5b137e.jpg"
+    },
+    {
+      "title": "We're probably looking at the end of running \"stable versions\"",
+      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1797819183.0,
+      "published_iso": "2026-12-21 02:13 UTC",
+      "summary": "",
+      "hash": "aa4d6dd82dc1fcb0"
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797818584.0,
+      "published_iso": "2026-12-21 02:03 UTC",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model...",
+      "hash": "07e44abd1b4fe77c",
+      "thumb": "/assets/thumbs/07e44abd1b4fe77c.jpg"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797816652.0,
+      "published_iso": "2026-12-21 01:30 UTC",
+      "summary": "",
+      "hash": "cc6ba3c13bfe226c",
+      "thumb": "/assets/thumbs/cc6ba3c13bfe226c.jpg"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1797814800.0,
+      "published_iso": "2026-12-21 01:00 UTC",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "hash": "6533b85e72a4e380",
+      "thumb": "/assets/thumbs/6533b85e72a4e380.webp"
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1797814208.0,
+      "published_iso": "2026-12-21 00:50 UTC",
+      "summary": "",
+      "hash": "c4a09bbe00e8fdee"
+    },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -130,7 +223,8 @@
       "published_ts": 1797789699.0,
       "published_iso": "2026-12-20 18:01 UTC",
       "summary": "Anthropic closed above $2tn in market value for the first time on Friday, ahead of its entry into the Nasdaq 100 on Monday. It was the stock’s sixth straight daily gain, CNBC reported. The shares rose 12.8%...",
-      "hash": "7572d4ef5d02120e"
+      "hash": "7572d4ef5d02120e",
+      "thumb": "/assets/thumbs/7572d4ef5d02120e.jpg"
     },
     {
       "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
@@ -176,7 +270,8 @@
       "published_ts": 1797789425.0,
       "published_iso": "2026-12-20 17:57 UTC",
       "summary": "A week after OpenAI released GPT-6.3 Astra, people are using it to recover things others meant to keep hidden. Viral clips show the model rebuilding shredded paper, guessing phone PINs without seeing the...",
-      "hash": "fdd7c8d79f0e7c27"
+      "hash": "fdd7c8d79f0e7c27",
+      "thumb": "/assets/thumbs/fdd7c8d79f0e7c27.jpg"
     },
     {
       "title": "Stable kernel for Sunday with one fix",
@@ -606,99 +701,6 @@
       "published_iso": "2026-12-19 16:30 UTC",
       "summary": "When AI writes most of the syntax, the scarce skill on an engineering team changes. Producing a working endpoint is",
       "hash": "75df43caa1a8fa47"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797696891.0,
-      "published_iso": "2026-12-19 16:14 UTC",
-      "summary": "",
-      "hash": "da8a37e0b4973d67",
-      "thumb": "/assets/thumbs/da8a37e0b4973d67.png"
-    },
-    {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797695913.0,
-      "published_iso": "2026-12-19 15:58 UTC",
-      "summary": "",
-      "hash": "946100f682f1d1b9"
-    },
-    {
-      "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
-      "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797694200.0,
-      "published_iso": "2026-12-19 15:30 UTC",
-      "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering",
-      "hash": "fcc3a1bf71a3471a"
-    },
-    {
-      "title": "Your agent’s answer was wrong. Every dashboard showed green.",
-      "url": "https://thenewstack.io/ai-agent-observability-decisions/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1797694200.0,
-      "published_iso": "2026-12-19 15:30 UTC",
-      "summary": "Your agent answers a question. The answer is wrong. Every dashboard shows green. By every traditional measure, it worked. The",
-      "hash": "3942b82af950a132"
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797693345.0,
-      "published_iso": "2026-12-19 15:15 UTC",
-      "summary": "",
-      "hash": "2134ee52dfd1c03f",
-      "thumb": "/assets/thumbs/2134ee52dfd1c03f.jpg"
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797692400.0,
-      "published_iso": "2026-12-19 15:00 UTC",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from...",
-      "hash": "a077186f78fc98de",
-      "thumb": "/assets/thumbs/a077186f78fc98de.jpg"
-    },
-    {
-      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797689820.0,
-      "published_iso": "2026-12-19 14:17 UTC",
-      "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about...",
-      "hash": "eadb47193f172a04",
-      "thumb": "/assets/thumbs/eadb47193f172a04.jpg"
-    },
-    {
-      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-      "url": "https://spectrum.ieee.org/california-deepfake-law",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1797688801.0,
-      "published_iso": "2026-12-19 14:00 UTC",
-      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm...",
-      "hash": "d0f49b9a079a8ef4",
-      "thumb": "/assets/thumbs/d0f49b9a079a8ef4.png"
     }
   ]
 }
