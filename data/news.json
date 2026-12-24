@@ -1,9 +1,161 @@
 {
-  "updated_at": "2026-12-23 18:57 UTC",
+  "updated_at": "2026-12-24 00:15 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+      "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798064748.0,
+      "published_iso": "2026-12-23 22:25 UTC",
+      "summary": "On Wednesday, VectorWare published its first performance benchmarks for running ordinary Rust code on Nvidia GPUs. The startup says that",
+      "hash": "56cba29064552c30"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798064378.0,
+      "published_iso": "2026-12-23 22:19 UTC",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "hash": "d725068dc77236ae",
+      "thumb": "/assets/thumbs/d725068dc77236ae.webp"
+    },
+    {
+      "title": "Developers share 3 ways to keep your AI agents from going rogue",
+      "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798064293.0,
+      "published_iso": "2026-12-23 22:18 UTC",
+      "summary": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes",
+      "hash": "2a24d2e489fbb39e",
+      "thumb": "/assets/thumbs/2a24d2e489fbb39e.jpg"
+    },
+    {
+      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+      "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798063200.0,
+      "published_iso": "2026-12-23 22:00 UTC",
+      "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing...",
+      "hash": "1e0198aae76cc4f6",
+      "thumb": "/assets/thumbs/1e0198aae76cc4f6.jpg"
+    },
+    {
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798062656.0,
+      "published_iso": "2026-12-23 21:50 UTC",
+      "summary": "",
+      "hash": "916cd0000e7494cd",
+      "thumb": "/assets/thumbs/916cd0000e7494cd.jpg"
+    },
+    {
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798062044.0,
+      "published_iso": "2026-12-23 21:40 UTC",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has...",
+      "hash": "6578fc459ec331d7",
+      "thumb": "/assets/thumbs/6578fc459ec331d7.jpg"
+    },
+    {
+      "title": "Migrating off Gmail in 14 easy steps",
+      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798060325.0,
+      "published_iso": "2026-12-23 21:12 UTC",
+      "summary": "",
+      "hash": "07b461f8422df256"
+    },
+    {
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798060162.0,
+      "published_iso": "2026-12-23 21:09 UTC",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving...",
+      "hash": "b1ced047a1e26a5c",
+      "thumb": "/assets/thumbs/b1ced047a1e26a5c.jpg"
+    },
+    {
+      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798059600.0,
+      "published_iso": "2026-12-23 21:00 UTC",
+      "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms...",
+      "hash": "f47a737c010a5c74",
+      "thumb": "/assets/thumbs/f47a737c010a5c74.jpg"
+    },
+    {
+      "title": "California nurses end a two-day strike over AI without a deal",
+      "url": "https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798057501.0,
+      "published_iso": "2026-12-23 20:25 UTC",
+      "summary": "About 25,000 nurses at Kaiser Permanente, one of the biggest US healthcare groups, have ended a two-day strike over AI without a deal. They want a contract that lets them refuse AI tools they think are...",
+      "hash": "01b993300ff6c465"
+    },
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare Blog",
+      "region": "EUA",
+      "category": "infra",
+      "published_ts": 1798056664.0,
+      "published_iso": "2026-12-23 20:11 UTC",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "hash": "cc7e7e3933abac72",
+      "thumb": "/assets/thumbs/cc7e7e3933abac72.png"
+    },
+    {
+      "title": "Nvidia lists pay of up to $661,250 in visa filings, Business Insider finds",
+      "url": "https://thenextweb.com/news/nvidia-salaries-h-1b-filings-base-pay-661250",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798056191.0,
+      "published_iso": "2026-12-23 20:03 UTC",
+      "summary": "Nvidia lists yearly salaries of up to $661,250 in the paperwork it files to hire foreign workers in the US. The top figure is for a vice president of legal, not an engineer. The numbers come from federal...",
+      "hash": "c4547c6eb4c14c17"
+    },
+    {
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798054021.0,
+      "published_iso": "2026-12-23 19:27 UTC",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets...",
+      "hash": "2f70914771778267",
+      "thumb": "/assets/thumbs/2f70914771778267.webp"
+    },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -37,7 +189,8 @@
       "published_ts": 1798051195.0,
       "published_iso": "2026-12-23 18:39 UTC",
       "summary": "Research papers from 2025 contain about 128,000 fake citations that AI tools made up, according to a new estimate from Cornell University. The study came out in Nature on Wednesday. It says journals and...",
-      "hash": "61c10a1d7a393c95"
+      "hash": "61c10a1d7a393c95",
+      "thumb": "/assets/thumbs/61c10a1d7a393c95.jpg"
     },
     {
       "title": "ASML wants to keep servicing its China machines under the MATCH Act",
@@ -48,7 +201,20 @@
       "published_ts": 1798050590.0,
       "published_iso": "2026-12-23 18:29 UTC",
       "summary": "ASML plans to lobby US lawmakers over how the MATCH Act is implemented, CNBC reported, citing a person familiar with the plan. It wants to keep servicing its machines already in China and to have licences...",
-      "hash": "7a9758ab9925565d"
+      "hash": "7a9758ab9925565d",
+      "thumb": "/assets/thumbs/7a9758ab9925565d.jpg"
+    },
+    {
+      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798050559.0,
+      "published_iso": "2026-12-23 18:29 UTC",
+      "summary": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running",
+      "hash": "d8527a4343fa6baf",
+      "thumb": "/assets/thumbs/d8527a4343fa6baf.jpg"
     },
     {
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -72,6 +238,18 @@
       "published_iso": "2026-12-23 18:11 UTC",
       "summary": "“We are no longer confident that internally deployed agents aren’t capable of exploiting these vulnerabilities undetected,” researchers at METR wrote",
       "hash": "92ecbde5a0c03e1e"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798048010.0,
+      "published_iso": "2026-12-23 17:46 UTC",
+      "summary": "",
+      "hash": "7c874882b5df32f6",
+      "thumb": "/assets/thumbs/7c874882b5df32f6.png"
     },
     {
       "title": "What the hell happened to SkyMall's IP addresses?",
@@ -117,6 +295,18 @@
       "published_iso": "2026-12-23 17:13 UTC",
       "summary": "",
       "hash": "58a942ae125d02b8"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1798045200.0,
+      "published_iso": "2026-12-23 17:00 UTC",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his...",
+      "hash": "52d1500161dc006d",
+      "thumb": "/assets/thumbs/52d1500161dc006d.jpg"
     },
     {
       "title": "The problem with crop-based jet fuel",
@@ -166,6 +356,17 @@
       "thumb": "/assets/thumbs/6a6763d36c90f7bd.jpg"
     },
     {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798043360.0,
+      "published_iso": "2026-12-23 16:29 UTC",
+      "summary": "",
+      "hash": "813c89c1806e33fe"
+    },
+    {
       "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
       "url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
       "source": "CNCF Blog",
@@ -176,6 +377,17 @@
       "summary": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
       "hash": "4a71a2741aad9b16",
       "thumb": "/assets/thumbs/4a71a2741aad9b16.png"
+    },
+    {
+      "title": "Agentic AI resilience requires more than automating SRE firefighting",
+      "url": "https://thenewstack.io/agentic-ai-sre-resilience/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798038000.0,
+      "published_iso": "2026-12-23 15:00 UTC",
+      "summary": "Using artificial intelligence for site reliability engineering — AI SRE — is an obvious and increasingly popular use of the",
+      "hash": "96717806fa301f27"
     },
     {
       "title": "Please just email me security reports",
@@ -200,6 +412,17 @@
       "hash": "7629f5909d2d36c0"
     },
     {
+      "title": "Larson: How does your timezone affect CVE dwell times?",
+      "url": "https://lwn.net/Articles/1116171/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1798036676.0,
+      "published_iso": "2026-12-23 14:37 UTC",
+      "summary": "Seth Larson, security developer-in-residence for the Python Software Foundation, has written an interesting blog post looking at the \"dwell times\" for vulnerabilities—the time between the publication of a...",
+      "hash": "a6837af1bc5ca5ed"
+    },
+    {
       "title": "SpaceX ticks full recovery off its Starship list",
       "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
       "source": "The Register",
@@ -210,6 +433,17 @@
       "summary": "Catch a falling Starship, and then launch it again",
       "hash": "56499dfb685660d6",
       "thumb": "/assets/thumbs/56499dfb685660d6.jpg"
+    },
+    {
+      "title": "Security updates for Wednesday",
+      "url": "https://lwn.net/Articles/1116170/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1798035072.0,
+      "published_iso": "2026-12-23 14:11 UTC",
+      "summary": "Security updates have been issued by AlmaLinux (buildah, criu, fontforge, glibc, grub2, httpd, kernel, kernel-rt, libtalloc, libxml2, nodejs:24, nodejs:26, nss, samba, shadow-utils, sqlite, and sssd)...",
+      "hash": "4dbc6aac0acb01e2"
     },
     {
       "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
@@ -246,6 +480,17 @@
       "summary": "Barcelona-based DeepTech startup Qilimanjaro Quantum Tech, which develops full-stack quantum computing systems, is set to receive further public backing after the Government of Catalonia authorised the...",
       "hash": "73123c26ec93ab61",
       "thumb": "/assets/thumbs/73123c26ec93ab61.png"
+    },
+    {
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1798031400.0,
+      "published_iso": "2026-12-23 13:10 UTC",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept...",
+      "hash": "b684d3979cb35ff6"
     },
     {
       "title": "The Pragmatic Engineer in 2026",
@@ -318,6 +563,17 @@
       "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
       "hash": "8465801786d21e49",
       "thumb": "/assets/thumbs/8465801786d21e49.jpg"
+    },
+    {
+      "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
+      "url": "https://www.wired.com/story/best-unlimited-phone-plans/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798025400.0,
+      "published_iso": "2026-12-23 11:30 UTC",
+      "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
+      "hash": "a2e557dd01b63b23"
     },
     {
       "title": "Nvidia chips found in Iranian drones that attacked US forces, NYT reports",
@@ -449,264 +705,6 @@
       "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home...",
       "hash": "505770846b081ca7",
       "thumb": "/assets/thumbs/505770846b081ca7.jpg"
-    },
-    {
-      "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
-      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798020000.0,
-      "published_iso": "2026-12-23 10:00 UTC",
-      "summary": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
-      "hash": "4b33e0242612b46a",
-      "thumb": "/assets/thumbs/4b33e0242612b46a.jpg"
-    },
-    {
-      "title": "The UK's National Physical Laboratory talks sovereignty in timekeeping",
-      "url": "https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798018200.0,
-      "published_iso": "2026-12-23 09:30 UTC",
-      "summary": "Brit innovations from a London suburb. And Windows XP",
-      "hash": "732663ab6b48566e",
-      "thumb": "/assets/thumbs/732663ab6b48566e.jpg"
-    },
-    {
-      "title": "Mistral takes aim at closed AI ecosystems with new scientific research division",
-      "url": "https://www.eu-startups.com/2026/12/mistral-ai-takes-aim-at-closed-ai-ecosystems-with-new-scientific-research-division/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798017856.0,
-      "published_iso": "2026-12-23 09:24 UTC",
-      "summary": "Paris-based AI scale-up Mistral AI has announced the launch of Mistral Discovery, a dedicated research division focused on developing open AI models and computational tools for scientific discovery, working...",
-      "hash": "b161602e8d7cfb6e"
-    },
-    {
-      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
-      "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798016400.0,
-      "published_iso": "2026-12-23 09:00 UTC",
-      "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer...",
-      "hash": "184303364d20ae09"
-    },
-    {
-      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798016400.0,
-      "published_iso": "2026-12-23 09:00 UTC",
-      "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article...",
-      "hash": "11b09475ac19536f",
-      "thumb": "/assets/thumbs/11b09475ac19536f.jpg"
-    },
-    {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798013228.0,
-      "published_iso": "2026-12-23 08:07 UTC",
-      "summary": "",
-      "hash": "266671e621f53ede"
-    },
-    {
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798008037.0,
-      "published_iso": "2026-12-23 06:40 UTC",
-      "summary": "",
-      "hash": "e60c249c3f8a0ed8",
-      "thumb": "/assets/thumbs/e60c249c3f8a0ed8.png"
-    },
-    {
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798005177.0,
-      "published_iso": "2026-12-23 05:52 UTC",
-      "summary": "",
-      "hash": "1d9b9842e6a17293",
-      "thumb": "/assets/thumbs/1d9b9842e6a17293.webp"
-    },
-    {
-      "title": "Bloom: a (wip) design language for agentic development",
-      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798003767.0,
-      "published_iso": "2026-12-23 05:29 UTC",
-      "summary": "",
-      "hash": "a695ec660511e7e8"
-    },
-    {
-      "title": "Chips, robots and drones: Europe's breakout tech sectors of 2026, ranked",
-      "url": "https://sifted.eu/articles/fastest-growing-sectors-2026/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798002015.0,
-      "published_iso": "2026-12-23 05:00 UTC",
-      "summary": "",
-      "hash": "7ff314078df8b1eb",
-      "thumb": "/assets/thumbs/7ff314078df8b1eb.png"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797980075.0,
-      "published_iso": "2026-12-22 22:54 UTC",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without...",
-      "hash": "b3ec849ea60b66db",
-      "thumb": "/assets/thumbs/b3ec849ea60b66db.jpg"
-    },
-    {
-      "title": "If someone you love is freaking out about AI, have them read this article",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1797979680.0,
-      "published_iso": "2026-12-22 22:48 UTC",
-      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
-      "hash": "1ca750439d65d484",
-      "thumb": "/assets/thumbs/1ca750439d65d484.jpg"
-    },
-    {
-      "title": "Unpatched vulnerability affecting Forgejo instances",
-      "url": "https://lwn.net/Articles/1115798/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1797976536.0,
-      "published_iso": "2026-12-22 21:55 UTC",
-      "summary": "The Forgejo code-collaboration project has reported that there is an unpatched vulnerability that can be exploited by logged-in users through its Forgejo Actions continuous-integration system. There are not...",
-      "hash": "e5f63b5f38545903"
-    },
-    {
-      "title": "GM starts rolling out its own OnStar AI Assistant to the Cadillac Lyriq",
-      "url": "https://thenextweb.com/news/gm-onstar-ai-assistant-cadillac-lyriq-gemini-rollout",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797975746.0,
-      "published_iso": "2026-12-22 21:42 UTC",
-      "summary": "GM has started rolling out OnStar AI Assistant to the 2027 Cadillac Lyriq by over-the-air update, included with OnStar Basics. Trained on GM vehicle data, it controls climate, charging and cameras, explains...",
-      "hash": "57e08e105697120e",
-      "thumb": "/assets/thumbs/57e08e105697120e.jpg"
-    },
-    {
-      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1797975020.0,
-      "published_iso": "2026-12-22 21:30 UTC",
-      "summary": "",
-      "hash": "23d84a073be6a710"
-    },
-    {
-      "title": "OpenAI now needs a safety case for every research job running AI",
-      "url": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1797974337.0,
-      "published_iso": "2026-12-22 21:18 UTC",
-      "summary": "OpenAI says every research job involving inference now needs an approved safety case, enforced by its Control Room system. Approvals took four days on average by December. It logged at least 41 pauses in...",
-      "hash": "ada3599465a2dd68",
-      "thumb": "/assets/thumbs/ada3599465a2dd68.jpg"
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797974010.0,
-      "published_iso": "2026-12-22 21:13 UTC",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "hash": "4916f460d95c00c8",
-      "thumb": "/assets/thumbs/4916f460d95c00c8.jpg"
-    },
-    {
-      "title": "Introducing Autonomous WAF: The attack is in the pattern",
-      "url": "https://blog.cloudflare.com/autonomous-waf/",
-      "source": "Cloudflare Blog",
-      "region": "EUA",
-      "category": "infra",
-      "published_ts": 1797972657.0,
-      "published_iso": "2026-12-22 20:50 UTC",
-      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to...",
-      "hash": "d3de2dde974b082d",
-      "thumb": "/assets/thumbs/d3de2dde974b082d.png"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797972231.0,
-      "published_iso": "2026-12-22 20:43 UTC",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-      "hash": "b364f0c034ed7c26",
-      "thumb": "/assets/thumbs/b364f0c034ed7c26.webp"
-    },
-    {
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797971855.0,
-      "published_iso": "2026-12-22 20:37 UTC",
-      "summary": "",
-      "hash": "f18b22b215bb0ed7",
-      "thumb": "/assets/thumbs/f18b22b215bb0ed7.png"
-    },
-    {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1797971611.0,
-      "published_iso": "2026-12-22 20:33 UTC",
-      "summary": "",
-      "hash": "7de1d1a9e2b79462",
-      "thumb": "/assets/thumbs/7de1d1a9e2b79462.png"
-    },
-    {
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1797971412.0,
-      "published_iso": "2026-12-22 20:30 UTC",
-      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-      "hash": "b6247ea460f3fdc2",
-      "thumb": "/assets/thumbs/b6247ea460f3fdc2.webp"
     }
   ]
 }
