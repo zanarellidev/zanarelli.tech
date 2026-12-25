@@ -1,9 +1,120 @@
 {
-  "updated_at": "2026-12-25 15:40 UTC",
+  "updated_at": "2026-12-25 21:17 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Robots could assemble IKEA furniture within a year, Sergey Levine says",
+      "url": "https://thenextweb.com/news/sergey-levine-robots-ikea-furniture-dwarkesh-podcast",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798230479.0,
+      "published_iso": "2026-12-25 20:27 UTC",
+      "summary": "A robot could put together a piece of IKEA furniture within a year, Sergey Levine believes. Cleaning up a holiday flat between guests will take much longer. The Physical Intelligence co-founder and UC...",
+      "hash": "98706e09ed132651"
+    },
+    {
+      "title": "Open-source AI backers plan Washington push against ID checks for models",
+      "url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798229976.0,
+      "published_iso": "2026-12-25 20:19 UTC",
+      "summary": "Supporters of open-source AI are organising to influence the next US Congress, Semafor reported on Wednesday. Hugging Face chief executive Clément Delangue, Firefox maker Mozilla, and several non-profit...",
+      "hash": "a1d941de45f375e6"
+    },
+    {
+      "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+      "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798229367.0,
+      "published_iso": "2026-12-25 20:09 UTC",
+      "summary": "AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent’s shell tool waits for",
+      "hash": "357282f8ead54bae"
+    },
+    {
+      "title": "Dev Mystery Hunt",
+      "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798221775.0,
+      "published_iso": "2026-12-25 18:02 UTC",
+      "summary": "Hey all! I'm excited to announce Dev Mystery Hunt! It is a set of eight leisurely programming puzzles set in a silly retro MMO world, which you can solve in any programming language you want, in any order...",
+      "hash": "72f28014a0a68514"
+    },
+    {
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798221716.0,
+      "published_iso": "2026-12-25 18:01 UTC",
+      "summary": "",
+      "hash": "122c968d7950af2b",
+      "thumb": "/assets/thumbs/122c968d7950af2b.png"
+    },
+    {
+      "title": "What makes a Quantum Programming Language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798219942.0,
+      "published_iso": "2026-12-25 17:32 UTC",
+      "summary": "",
+      "hash": "18fd0cca96e0123c"
+    },
+    {
+      "title": "Ruby 4.1 released",
+      "url": "https://lwn.net/Articles/1116502/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1798219531.0,
+      "published_iso": "2026-12-25 17:25 UTC",
+      "summary": "As is customary, the Ruby project has made its annual Christmas release. Version 4.1.0 of Ruby is now available. Notable changes in this release include reduced memory usage, post-quantum cryptography (PQC)...",
+      "hash": "fc04ee9e9b132127"
+    },
+    {
+      "title": "Anacron backdoor discovered in Debian",
+      "url": "https://lwn.net/Articles/1116500/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1798219111.0,
+      "published_iso": "2026-12-25 17:18 UTC",
+      "summary": "Charlie Schaezlein reported a backdoor in anacron in Debian packages, affecting versions 2.3-46 through 2.3-53, that was added in December 2025 as a bug fix . His announcement contains details on the...",
+      "hash": "7bcdf2896d442e9a"
+    },
+    {
+      "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+      "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798215402.0,
+      "published_iso": "2026-12-25 16:16 UTC",
+      "summary": "Earendil’s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ships without sandboxing.",
+      "hash": "fd961eea564437d0"
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798213794.0,
+      "published_iso": "2026-12-25 15:49 UTC",
+      "summary": "",
+      "hash": "7f368674fb07eba2"
+    },
     {
       "title": "Put people before machines, King Charles and Pope Leo say at Christmas",
       "url": "https://thenextweb.com/news/king-charles-pope-leo-ai-christmas-messages",
@@ -13,7 +124,8 @@
       "published_ts": 1798212948.0,
       "published_iso": "2026-12-25 15:35 UTC",
       "summary": "King Charles and Pope Leo both used Christmas Day to speak about the risks of new technology. The pope named artificial intelligence in his homily. The King did not, but a palace aide linked his words to...",
-      "hash": "e7d7aed770bfc563"
+      "hash": "e7d7aed770bfc563",
+      "thumb": "/assets/thumbs/e7d7aed770bfc563.jpg"
     },
     {
       "title": "Anthropic-backed AI consultancy raises £20.2M, UK filings show",
@@ -24,7 +136,8 @@
       "published_ts": 1798211305.0,
       "published_iso": "2026-12-25 15:08 UTC",
       "summary": "Resonance, the new European AI consultancy backed by Anthropic and private equity firm Hg, has sold £20.2 million of shares to investors. The figure comes from UK company filings dated 13 November. They...",
-      "hash": "5e7ffbb95ef456eb"
+      "hash": "5e7ffbb95ef456eb",
+      "thumb": "/assets/thumbs/5e7ffbb95ef456eb.jpg"
     },
     {
       "title": "Security updates for Friday",
@@ -96,6 +209,18 @@
       "thumb": "/assets/thumbs/268d7cd4a5e04815.jpg"
     },
     {
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798200000.0,
+      "published_iso": "2026-12-25 12:00 UTC",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether...",
+      "hash": "e52401df81743746",
+      "thumb": "/assets/thumbs/e52401df81743746.jpg"
+    },
+    {
       "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
       "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
       "source": "Wired",
@@ -156,6 +281,30 @@
       "thumb": "/assets/thumbs/5655d1806c3d3f81.jpg"
     },
     {
+      "title": "Folding Phones Finally Broke Through in 2026",
+      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798196400.0,
+      "published_iso": "2026-12-25 11:00 UTC",
+      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "hash": "932c993d28323e67",
+      "thumb": "/assets/thumbs/932c993d28323e67.jpg"
+    },
+    {
+      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798196400.0,
+      "published_iso": "2026-12-25 11:00 UTC",
+      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "hash": "5cbb322a5acfba62",
+      "thumb": "/assets/thumbs/5cbb322a5acfba62.jpg"
+    },
+    {
       "title": "Presentation: All Tech Debt is NOT Created Equal",
       "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
@@ -202,6 +351,18 @@
       "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades...",
       "hash": "46fe245fc8359e84",
       "thumb": "/assets/thumbs/46fe245fc8359e84.jpg"
+    },
+    {
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798178760.0,
+      "published_iso": "2026-12-25 06:06 UTC",
+      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and...",
+      "hash": "84ece1eca718adfd",
+      "thumb": "/assets/thumbs/84ece1eca718adfd.jpg"
     },
     {
       "title": "Scheme Index (R7RS large + SRFIs)",
@@ -391,6 +552,17 @@
       "thumb": "/assets/thumbs/efa3881786e59294.jpg"
     },
     {
+      "title": "IEEE Commemorates 150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1798138803.0,
+      "published_iso": "2026-12-24 19:00 UTC",
+      "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter...",
+      "hash": "e3376dc5835b46ac"
+    },
+    {
       "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
       "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
       "source": "The Register",
@@ -529,183 +701,6 @@
       "published_iso": "2026-12-24 15:42 UTC",
       "summary": "",
       "hash": "880ae4e5da57b40a"
-    },
-    {
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798126817.0,
-      "published_iso": "2026-12-24 15:40 UTC",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "hash": "62bc3d8a33c84b0d",
-      "thumb": "/assets/thumbs/62bc3d8a33c84b0d.webp"
-    },
-    {
-      "title": "Announcing Rust 1.101.0",
-      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798125211.0,
-      "published_iso": "2026-12-24 15:13 UTC",
-      "summary": "",
-      "hash": "a1666b5bcc08dcdc",
-      "thumb": "/assets/thumbs/a1666b5bcc08dcdc.jpg"
-    },
-    {
-      "title": "[$] The beginning of the 7.5 merge window",
-      "url": "https://lwn.net/Articles/1115624/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1798122362.0,
-      "published_iso": "2026-12-24 14:26 UTC",
-      "summary": "In the 7.4 kernel release announcement , Linus Torvalds said, with regard to the next development cycle: \" I've got about a hundred pull requests already pending in my mailbox, but I'll be merging them...",
-      "hash": "92622a35659ed301"
-    },
-    {
-      "title": "GNU coreutils 9.13 released",
-      "url": "https://lwn.net/Articles/1116407/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1798122336.0,
-      "published_iso": "2026-12-24 14:25 UTC",
-      "summary": "Version 9.13 of GNU coreutils has been released with 450 commits by 25 people since the last release. Notable changes include performance improvements for several utilities, addition of a -q (quiet) option...",
-      "hash": "dcd106a86bc567b1"
-    },
-    {
-      "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
-      "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798121940.0,
-      "published_iso": "2026-12-24 14:19 UTC",
-      "summary": "Wegen schwerer DSGVO-Verstöße und Risiken für die Privatsphäre stoppt ein Gericht in Amsterdam den Verkauf von Metas smarten Brillen.",
-      "hash": "98f6462dfe84e8a2",
-      "thumb": "/assets/thumbs/98f6462dfe84e8a2.jpg"
-    },
-    {
-      "title": "Security updates for Thursday",
-      "url": "https://lwn.net/Articles/1116405/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1798121034.0,
-      "published_iso": "2026-12-24 14:03 UTC",
-      "summary": "Security updates have been issued by AlmaLinux (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), Debian (haproxy, spip, sssd, and sudo), Fedora (apptainer, asnmap, chromium, firefox, gopls, hplip...",
-      "hash": "6d66e3e099632851"
-    },
-    {
-      "title": "Humanoid Robots Take a Step Back From Legs",
-      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1798120803.0,
-      "published_iso": "2026-12-24 14:00 UTC",
-      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite...",
-      "hash": "2f1792d1573d1c2b",
-      "thumb": "/assets/thumbs/2f1792d1573d1c2b.jpg"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798117683.0,
-      "published_iso": "2026-12-24 13:08 UTC",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One...",
-      "hash": "82d3a79dd2bc06d7",
-      "thumb": "/assets/thumbs/82d3a79dd2bc06d7.jpg"
-    },
-    {
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798117200.0,
-      "published_iso": "2026-12-24 13:00 UTC",
-      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something...",
-      "hash": "113c9e0952367058",
-      "thumb": "/assets/thumbs/113c9e0952367058.jpg"
-    },
-    {
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798115695.0,
-      "published_iso": "2026-12-24 12:34 UTC",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it...",
-      "hash": "f316dda5f9c36a5e",
-      "thumb": "/assets/thumbs/f316dda5f9c36a5e.jpg"
-    },
-    {
-      "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
-      "url": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798113600.0,
-      "published_iso": "2026-12-24 12:00 UTC",
-      "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
-      "hash": "f529e0ca29cfdae1",
-      "thumb": "/assets/thumbs/f529e0ca29cfdae1.jpg"
-    },
-    {
-      "title": "Testing AI Systems: Same Techniques on a Different Landscape",
-      "url": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798112520.0,
-      "published_iso": "2026-12-24 11:42 UTC",
-      "summary": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from single-run...",
-      "hash": "d87c959edc59845a",
-      "thumb": "/assets/thumbs/d87c959edc59845a.jpg"
-    },
-    {
-      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798111800.0,
-      "published_iso": "2026-12-24 11:30 UTC",
-      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-      "hash": "93833e8ac607c4c2",
-      "thumb": "/assets/thumbs/93833e8ac607c4c2.jpg"
-    },
-    {
-      "title": "The rules of the internet are made by people who show up. You should show up",
-      "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798111080.0,
-      "published_iso": "2026-12-24 11:18 UTC",
-      "summary": "The governance community is welcoming, engaging, and wants your help",
-      "hash": "b708e7498a022e11",
-      "thumb": "/assets/thumbs/b708e7498a022e11.jpg"
-    },
-    {
-      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798110120.0,
-      "published_iso": "2026-12-24 11:02 UTC",
-      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-      "hash": "c28853ddea8fb9c2",
-      "thumb": "/assets/thumbs/c28853ddea8fb9c2.jpg"
     }
   ]
 }
