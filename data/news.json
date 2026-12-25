@@ -1,9 +1,159 @@
 {
-  "updated_at": "2026-12-24 18:41 UTC",
+  "updated_at": "2026-12-25 00:10 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "New Floating Point Parsing/Formatting Implementation",
+      "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798156054.0,
+      "published_iso": "2026-12-24 23:47 UTC",
+      "summary": "",
+      "hash": "a20e4cbfeeaa5e90"
+    },
+    {
+      "title": "Unitree brings humanoid robots to a car parts line as it pivots to industry",
+      "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798155364.0,
+      "published_iso": "2026-12-24 23:36 UTC",
+      "summary": "Unitree says its dual-arm G1-D humanoids are working on a production line at an unnamed Chinese maker of car seats and headrests. It called the results preliminary trials and gave no robot count or...",
+      "hash": "36ddb0052fa41dd6"
+    },
+    {
+      "title": "SK Hynix will put $10B into an outside AI and chip fund next year",
+      "url": "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798153982.0,
+      "published_iso": "2026-12-24 23:13 UTC",
+      "summary": "SK Hynix’s board approved a 13.4 trillion won ($10B) cash commitment to an external AI and semiconductor fund, paid quarterly through 2027. The amount and timing may change, and the fund’s base and targets...",
+      "hash": "b3f6f83e9473b63c"
+    },
+    {
+      "title": "I Got an E-Ink Keychain Thing",
+      "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798152468.0,
+      "published_iso": "2026-12-24 22:47 UTC",
+      "summary": "",
+      "hash": "a3cc41901f8ab153",
+      "thumb": "/assets/thumbs/a3cc41901f8ab153.jpg"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798151562.0,
+      "published_iso": "2026-12-24 22:32 UTC",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "hash": "125c1291bcb99fb7",
+      "thumb": "/assets/thumbs/125c1291bcb99fb7.jpg"
+    },
+    {
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798146000.0,
+      "published_iso": "2026-12-24 21:00 UTC",
+      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task...",
+      "hash": "b6e592b10c2cf091",
+      "thumb": "/assets/thumbs/b6e592b10c2cf091.jpg"
+    },
+    {
+      "title": "How to build your own DBaaS",
+      "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+      "source": "CNCF Blog",
+      "region": "Global",
+      "category": "cloud",
+      "published_ts": 1798143881.0,
+      "published_iso": "2026-12-24 20:24 UTC",
+      "summary": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead...",
+      "hash": "9abdf70ee6ec97c7",
+      "thumb": "/assets/thumbs/9abdf70ee6ec97c7.jpg"
+    },
+    {
+      "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+      "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798143429.0,
+      "published_iso": "2026-12-24 20:17 UTC",
+      "summary": "Moonshot AI’s Kimi K3.1 Pro passed only three out of 45 trials on Letta’s FrontierMemory benchmark, with or without access",
+      "hash": "c7f10c05ac46ee87"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798142533.0,
+      "published_iso": "2026-12-24 20:02 UTC",
+      "summary": "",
+      "hash": "99c1cc26f3ee8195",
+      "thumb": "/assets/thumbs/99c1cc26f3ee8195.png"
+    },
+    {
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798141685.0,
+      "published_iso": "2026-12-24 19:48 UTC",
+      "summary": "",
+      "hash": "ba7dd503c22ae71f"
+    },
+    {
+      "title": "Dutch court bans Meta 'pervert glasses'",
+      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798141608.0,
+      "published_iso": "2026-12-24 19:46 UTC",
+      "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
+      "hash": "a6ab2807b9522b98",
+      "thumb": "/assets/thumbs/a6ab2807b9522b98.jpg"
+    },
+    {
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798140262.0,
+      "published_iso": "2026-12-24 19:24 UTC",
+      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+      "hash": "46fe1229d011bcb5",
+      "thumb": "/assets/thumbs/46fe1229d011bcb5.jpg"
+    },
+    {
+      "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+      "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798139342.0,
+      "published_iso": "2026-12-24 19:09 UTC",
+      "summary": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab’s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model’s",
+      "hash": "39111cf4c1cd974b"
+    },
     {
       "title": "AI coding startup Factory acquires browser-agent maker Composite",
       "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
@@ -13,7 +163,8 @@
       "published_ts": 1798135743.0,
       "published_iso": "2026-12-24 18:09 UTC",
       "summary": "Factory, which builds AI coding agents for enterprises, has bought Composite, a browser-automation startup founded in 2025. Co-founder Charlie Deane and his team will help Factory’s Droids work across the...",
-      "hash": "a25ad81977c9c3d7"
+      "hash": "a25ad81977c9c3d7",
+      "thumb": "/assets/thumbs/a25ad81977c9c3d7.jpg"
     },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -36,7 +187,8 @@
       "published_ts": 1798132291.0,
       "published_iso": "2026-12-24 17:11 UTC",
       "summary": "OpenAI has added text-to-audio generation to ChatGPT and Codex, Digital Trends reported, for sound effects, ambient noise, backing tracks and speech. It needs a paid plan from Go up and Work mode on web or...",
-      "hash": "abceac1cfd0a93ad"
+      "hash": "abceac1cfd0a93ad",
+      "thumb": "/assets/thumbs/abceac1cfd0a93ad.jpg"
     },
     {
       "title": "Apply mitigations now for this unpatched Windows SMB bug",
@@ -131,6 +283,18 @@
       "hash": "880ae4e5da57b40a"
     },
     {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798126817.0,
+      "published_iso": "2026-12-24 15:40 UTC",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "hash": "62bc3d8a33c84b0d",
+      "thumb": "/assets/thumbs/62bc3d8a33c84b0d.webp"
+    },
+    {
       "title": "Announcing Rust 1.101.0",
       "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
       "source": "Lobste.rs",
@@ -154,6 +318,17 @@
       "hash": "92622a35659ed301"
     },
     {
+      "title": "GNU coreutils 9.13 released",
+      "url": "https://lwn.net/Articles/1116407/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1798122336.0,
+      "published_iso": "2026-12-24 14:25 UTC",
+      "summary": "Version 9.13 of GNU coreutils has been released with 450 commits by 25 people since the last release. Notable changes include performance improvements for several utilities, addition of a -q (quiet) option...",
+      "hash": "dcd106a86bc567b1"
+    },
+    {
       "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
       "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
       "source": "Heise Online",
@@ -164,6 +339,17 @@
       "summary": "Wegen schwerer DSGVO-Verstöße und Risiken für die Privatsphäre stoppt ein Gericht in Amsterdam den Verkauf von Metas smarten Brillen.",
       "hash": "98f6462dfe84e8a2",
       "thumb": "/assets/thumbs/98f6462dfe84e8a2.jpg"
+    },
+    {
+      "title": "Security updates for Thursday",
+      "url": "https://lwn.net/Articles/1116405/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1798121034.0,
+      "published_iso": "2026-12-24 14:03 UTC",
+      "summary": "Security updates have been issued by AlmaLinux (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), Debian (haproxy, spip, sssd, and sudo), Fedora (apptainer, asnmap, chromium, firefox, gopls, hplip...",
+      "hash": "6d66e3e099632851"
     },
     {
       "title": "Humanoid Robots Take a Step Back From Legs",
@@ -188,6 +374,30 @@
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One...",
       "hash": "82d3a79dd2bc06d7",
       "thumb": "/assets/thumbs/82d3a79dd2bc06d7.jpg"
+    },
+    {
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798117200.0,
+      "published_iso": "2026-12-24 13:00 UTC",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something...",
+      "hash": "113c9e0952367058",
+      "thumb": "/assets/thumbs/113c9e0952367058.jpg"
+    },
+    {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798115695.0,
+      "published_iso": "2026-12-24 12:34 UTC",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it...",
+      "hash": "f316dda5f9c36a5e",
+      "thumb": "/assets/thumbs/f316dda5f9c36a5e.jpg"
     },
     {
       "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
@@ -496,217 +706,6 @@
       "published_iso": "2026-12-23 21:12 UTC",
       "summary": "",
       "hash": "07b461f8422df256"
-    },
-    {
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798060162.0,
-      "published_iso": "2026-12-23 21:09 UTC",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving...",
-      "hash": "b1ced047a1e26a5c",
-      "thumb": "/assets/thumbs/b1ced047a1e26a5c.jpg"
-    },
-    {
-      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
-      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798059600.0,
-      "published_iso": "2026-12-23 21:00 UTC",
-      "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms...",
-      "hash": "f47a737c010a5c74",
-      "thumb": "/assets/thumbs/f47a737c010a5c74.jpg"
-    },
-    {
-      "title": "California nurses end a two-day strike over AI without a deal",
-      "url": "https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798057501.0,
-      "published_iso": "2026-12-23 20:25 UTC",
-      "summary": "About 25,000 nurses at Kaiser Permanente, one of the biggest US healthcare groups, have ended a two-day strike over AI without a deal. They want a contract that lets them refuse AI tools they think are...",
-      "hash": "01b993300ff6c465",
-      "thumb": "/assets/thumbs/01b993300ff6c465.jpg"
-    },
-    {
-      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "source": "Cloudflare Blog",
-      "region": "EUA",
-      "category": "infra",
-      "published_ts": 1798056664.0,
-      "published_iso": "2026-12-23 20:11 UTC",
-      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
-      "hash": "cc7e7e3933abac72",
-      "thumb": "/assets/thumbs/cc7e7e3933abac72.png"
-    },
-    {
-      "title": "Nvidia lists pay of up to $661,250 in visa filings, Business Insider finds",
-      "url": "https://thenextweb.com/news/nvidia-salaries-h-1b-filings-base-pay-661250",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798056191.0,
-      "published_iso": "2026-12-23 20:03 UTC",
-      "summary": "Nvidia lists yearly salaries of up to $661,250 in the paperwork it files to hire foreign workers in the US. The top figure is for a vice president of legal, not an engineer. The numbers come from federal...",
-      "hash": "c4547c6eb4c14c17",
-      "thumb": "/assets/thumbs/c4547c6eb4c14c17.jpg"
-    },
-    {
-      "title": "Palo Alto Networks to buy Terra Security, reportedly for $550m",
-      "url": "https://thenextweb.com/news/palo-alto-networks-terra-security-acquisition-550m",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798055059.0,
-      "published_iso": "2026-12-23 19:44 UTC",
-      "summary": "Palo Alto Networks has agreed to buy Terra Security, an Israeli startup whose AI agents break into a company’s systems to show where they are weak. The US cybersecurity company announced the deal on...",
-      "hash": "ad734271f3aa608d"
-    },
-    {
-      "title": "Astronauts plan a Christmas Eve spacewalk to fix space station cooling",
-      "url": "https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798054134.0,
-      "published_iso": "2026-12-23 19:28 UTC",
-      "summary": "Two astronauts will step outside the International Space Station on Christmas Eve to begin fixing its cooling system. One of the station’s two cooling loops shut down without warning on Monday. The crew is...",
-      "hash": "aebaedf037cf6766"
-    },
-    {
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798054021.0,
-      "published_iso": "2026-12-23 19:27 UTC",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets...",
-      "hash": "2f70914771778267",
-      "thumb": "/assets/thumbs/2f70914771778267.webp"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798051870.0,
-      "published_iso": "2026-12-23 18:51 UTC",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded...",
-      "hash": "e6b031edacd42ec5",
-      "thumb": "/assets/thumbs/e6b031edacd42ec5.webp"
-    },
-    {
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798051655.0,
-      "published_iso": "2026-12-23 18:47 UTC",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right...",
-      "hash": "bbd694cad8aed0be",
-      "thumb": "/assets/thumbs/bbd694cad8aed0be.jpg"
-    },
-    {
-      "title": "AI put 128,000 fake citations into 2025 research papers, study estimates",
-      "url": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798051195.0,
-      "published_iso": "2026-12-23 18:39 UTC",
-      "summary": "Research papers from 2025 contain about 128,000 fake citations that AI tools made up, according to a new estimate from Cornell University. The study came out in Nature on Wednesday. It says journals and...",
-      "hash": "61c10a1d7a393c95",
-      "thumb": "/assets/thumbs/61c10a1d7a393c95.jpg"
-    },
-    {
-      "title": "ASML wants to keep servicing its China machines under the MATCH Act",
-      "url": "https://thenextweb.com/news/asml-lobby-match-act-servicing-machines-china",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798050590.0,
-      "published_iso": "2026-12-23 18:29 UTC",
-      "summary": "ASML plans to lobby US lawmakers over how the MATCH Act is implemented, CNBC reported, citing a person familiar with the plan. It wants to keep servicing its machines already in China and to have licences...",
-      "hash": "7a9758ab9925565d",
-      "thumb": "/assets/thumbs/7a9758ab9925565d.jpg"
-    },
-    {
-      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798050559.0,
-      "published_iso": "2026-12-23 18:29 UTC",
-      "summary": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running",
-      "hash": "d8527a4343fa6baf",
-      "thumb": "/assets/thumbs/d8527a4343fa6baf.jpg"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798049530.0,
-      "published_iso": "2026-12-23 18:12 UTC",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "hash": "d3cd5d84a6bbe43a",
-      "thumb": "/assets/thumbs/d3cd5d84a6bbe43a.webp"
-    },
-    {
-      "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
-      "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798049518.0,
-      "published_iso": "2026-12-23 18:11 UTC",
-      "summary": "“We are no longer confident that internally deployed agents aren’t capable of exploiting these vulnerabilities undetected,” researchers at METR wrote",
-      "hash": "92ecbde5a0c03e1e"
-    },
-    {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798048010.0,
-      "published_iso": "2026-12-23 17:46 UTC",
-      "summary": "",
-      "hash": "7c874882b5df32f6",
-      "thumb": "/assets/thumbs/7c874882b5df32f6.png"
-    },
-    {
-      "title": "What the hell happened to SkyMall's IP addresses?",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798047091.0,
-      "published_iso": "2026-12-23 17:31 UTC",
-      "summary": "",
-      "hash": "ac00329a4f2ae1d7"
-    },
-    {
-      "title": "[$] LWN's 2026 retrospective",
-      "url": "https://lwn.net/Articles/1113188/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1798047002.0,
-      "published_iso": "2026-12-23 17:30 UTC",
-      "summary": "It is nearing the end of December and, despite everything, we would appear to have survived another year. So it must be time to return to the predictions we made at the beginning of the year and laugh at...",
-      "hash": "b47e0487c51ccb21"
     }
   ]
 }
