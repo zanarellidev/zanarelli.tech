@@ -1,9 +1,32 @@
 {
-  "updated_at": "2026-12-25 00:10 UTC",
-  "feeds_ok": 21,
+  "updated_at": "2026-12-25 06:05 UTC",
+  "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Scheme Index (R7RS large + SRFIs)",
+      "url": "https://scheme-index.aartaka.me/r7rs_all.html",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798168852.0,
+      "published_iso": "2026-12-25 03:20 UTC",
+      "summary": "",
+      "hash": "28d174d6a51b6881"
+    },
+    {
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798165813.0,
+      "published_iso": "2026-12-25 02:30 UTC",
+      "summary": "",
+      "hash": "8232f7f66b686370",
+      "thumb": "/assets/thumbs/8232f7f66b686370.webp"
+    },
     {
       "title": "New Floating Point Parsing/Formatting Implementation",
       "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
@@ -24,7 +47,8 @@
       "published_ts": 1798155364.0,
       "published_iso": "2026-12-24 23:36 UTC",
       "summary": "Unitree says its dual-arm G1-D humanoids are working on a production line at an unnamed Chinese maker of car seats and headrests. It called the results preliminary trials and gave no robot count or...",
-      "hash": "36ddb0052fa41dd6"
+      "hash": "36ddb0052fa41dd6",
+      "thumb": "/assets/thumbs/36ddb0052fa41dd6.jpg"
     },
     {
       "title": "SK Hynix will put $10B into an outside AI and chip fund next year",
@@ -35,7 +59,8 @@
       "published_ts": 1798153982.0,
       "published_iso": "2026-12-24 23:13 UTC",
       "summary": "SK Hynix’s board approved a 13.4 trillion won ($10B) cash commitment to an external AI and semiconductor fund, paid quarterly through 2027. The amount and timing may change, and the fund’s base and targets...",
-      "hash": "b3f6f83e9473b63c"
+      "hash": "b3f6f83e9473b63c",
+      "thumb": "/assets/thumbs/b3f6f83e9473b63c.jpg"
     },
     {
       "title": "I Got an E-Ink Keychain Thing",
@@ -153,6 +178,29 @@
       "published_iso": "2026-12-24 19:09 UTC",
       "summary": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab’s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model’s",
       "hash": "39111cf4c1cd974b"
+    },
+    {
+      "title": "CALB raises $99.3M from Xiaomi for a 20GWh battery plant in Xiamen",
+      "url": "https://thenextweb.com/news/xiaomi-calb-99m-investment-catl-battery-share",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798139036.0,
+      "published_iso": "2026-12-24 19:03 UTC",
+      "summary": "Xiaomi will invest HK$778.2M ($99.3M) in Chinese battery maker CALB, its second bet on the company, the South China Morning Post reported on Thursday. CALB will issue more than 73.8M new Hong Kong-listed...",
+      "hash": "efa3881786e59294"
+    },
+    {
+      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798136896.0,
+      "published_iso": "2026-12-24 18:28 UTC",
+      "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years",
+      "hash": "d366fb18c7ed8188",
+      "thumb": "/assets/thumbs/d366fb18c7ed8188.jpg"
     },
     {
       "title": "AI coding startup Factory acquires browser-agent maker Composite",
@@ -659,53 +707,6 @@
       "summary": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes",
       "hash": "2a24d2e489fbb39e",
       "thumb": "/assets/thumbs/2a24d2e489fbb39e.jpg"
-    },
-    {
-      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
-      "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798063200.0,
-      "published_iso": "2026-12-23 22:00 UTC",
-      "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing...",
-      "hash": "1e0198aae76cc4f6",
-      "thumb": "/assets/thumbs/1e0198aae76cc4f6.jpg"
-    },
-    {
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798062656.0,
-      "published_iso": "2026-12-23 21:50 UTC",
-      "summary": "",
-      "hash": "916cd0000e7494cd",
-      "thumb": "/assets/thumbs/916cd0000e7494cd.jpg"
-    },
-    {
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798062044.0,
-      "published_iso": "2026-12-23 21:40 UTC",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has...",
-      "hash": "6578fc459ec331d7",
-      "thumb": "/assets/thumbs/6578fc459ec331d7.jpg"
-    },
-    {
-      "title": "Migrating off Gmail in 14 easy steps",
-      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798060325.0,
-      "published_iso": "2026-12-23 21:12 UTC",
-      "summary": "",
-      "hash": "07b461f8422df256"
     }
   ]
 }
