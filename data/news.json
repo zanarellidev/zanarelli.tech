@@ -1,9 +1,67 @@
 {
-  "updated_at": "2026-12-26 20:06 UTC",
-  "feeds_ok": 20,
+  "updated_at": "2026-12-26 23:39 UTC",
+  "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
+      "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798322536.0,
+      "published_iso": "2026-12-26 22:02 UTC",
+      "summary": "",
+      "hash": "da642c60597fed6a"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798320632.0,
+      "published_iso": "2026-12-26 21:30 UTC",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "hash": "61370bd397a66a47",
+      "thumb": "/assets/thumbs/61370bd397a66a47.webp"
+    },
+    {
+      "title": "Nursing home software PointClickCare confirms a security incident",
+      "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798319659.0,
+      "published_iso": "2026-12-26 21:14 UTC",
+      "summary": "PointClickCare has confirmed that a security incident is behind the outage of its nursing home software. The company switched the platform off on Christmas Day. On Saturday, it said it was bringing it back...",
+      "hash": "41e830a1cb1bb404"
+    },
+    {
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798318598.0,
+      "published_iso": "2026-12-26 20:56 UTC",
+      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "hash": "6de3175d0fe43fb9",
+      "thumb": "/assets/thumbs/6de3175d0fe43fb9.webp"
+    },
+    {
+      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798316340.0,
+      "published_iso": "2026-12-26 20:19 UTC",
+      "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300...",
+      "hash": "f7ffdba48720b3fb",
+      "thumb": "/assets/thumbs/f7ffdba48720b3fb.jpg"
+    },
     {
       "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
@@ -37,7 +95,19 @@
       "published_ts": 1798311700.0,
       "published_iso": "2026-12-26 19:01 UTC",
       "summary": "Officials in Texas and Ohio have kept issuing AI data centre approvals in their last weeks in office. The governors who replace them in January want to pause new projects, or set conditions on them. Texas...",
-      "hash": "d5124a946f22af5c"
+      "hash": "d5124a946f22af5c",
+      "thumb": "/assets/thumbs/d5124a946f22af5c.jpg"
+    },
+    {
+      "title": "Building A Skateboard That Talks Trash When You Don’t Land Your Tricks",
+      "url": "https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798311360.0,
+      "published_iso": "2026-12-26 18:56 UTC",
+      "summary": "",
+      "hash": "f1a925320e862200"
     },
     {
       "title": "China plans solar and battery capacity controls in 2027, without saying how",
@@ -48,7 +118,8 @@
       "published_ts": 1798309928.0,
       "published_iso": "2026-12-26 18:32 UTC",
       "summary": "China plans to control production capacity in its solar and lithium battery industries next year. Its industry ministry has not said how, or by how much. The Ministry of Industry and Information Technology...",
-      "hash": "2ac1965f89eb733f"
+      "hash": "2ac1965f89eb733f",
+      "thumb": "/assets/thumbs/2ac1965f89eb733f.jpg"
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -61,6 +132,29 @@
       "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "hash": "c342217317bff1db",
       "thumb": "/assets/thumbs/c342217317bff1db.webp"
+    },
+    {
+      "title": "Canadian telecom Rogers warns of its second customer data breach this year",
+      "url": "https://thenextweb.com/news/rogers-data-breach-internet-tv-customers-canada",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798308735.0,
+      "published_iso": "2026-12-26 18:12 UTC",
+      "summary": "Canadian telecoms company Rogers has warned some internet and TV customers that someone broke into an internal system. The Rogers data breach may have exposed their names, addresses, email addresses, phone...",
+      "hash": "c25b768207b1f1b9"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798301959.0,
+      "published_iso": "2026-12-26 16:19 UTC",
+      "summary": "",
+      "hash": "45cdc552181d9f31",
+      "thumb": "/assets/thumbs/45cdc552181d9f31.png"
     },
     {
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -96,6 +190,17 @@
       "published_iso": "2026-12-26 15:00 UTC",
       "summary": "While investigating the reason why Perplexity’s web app was running slower in Safari, one of the company’s coding agents exposed",
       "hash": "1cbe44188312411b"
+    },
+    {
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798296699.0,
+      "published_iso": "2026-12-26 14:51 UTC",
+      "summary": "",
+      "hash": "abf7fd7c871abb0c"
     },
     {
       "title": "How BART works",
@@ -596,114 +701,6 @@
       "summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your...",
       "hash": "268d7cd4a5e04815",
       "thumb": "/assets/thumbs/268d7cd4a5e04815.jpg"
-    },
-    {
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798200000.0,
-      "published_iso": "2026-12-25 12:00 UTC",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether...",
-      "hash": "e52401df81743746",
-      "thumb": "/assets/thumbs/e52401df81743746.jpg"
-    },
-    {
-      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798200000.0,
-      "published_iso": "2026-12-25 12:00 UTC",
-      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
-      "hash": "0aa8da4987274dd0",
-      "thumb": "/assets/thumbs/0aa8da4987274dd0.jpg"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798200000.0,
-      "published_iso": "2026-12-25 12:00 UTC",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it...",
-      "hash": "ffe6db58d84e6bd3",
-      "thumb": "/assets/thumbs/ffe6db58d84e6bd3.jpg"
-    },
-    {
-      "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
-      "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1798200000.0,
-      "published_iso": "2026-12-25 12:00 UTC",
-      "summary": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different...",
-      "hash": "595e07d77872a717",
-      "thumb": "/assets/thumbs/595e07d77872a717.jpg"
-    },
-    {
-      "title": "I built a live commentator for my kids' table hockey game",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798199738.0,
-      "published_iso": "2026-12-25 11:55 UTC",
-      "summary": "",
-      "hash": "6ba3a1856ff2b09b",
-      "thumb": "/assets/thumbs/6ba3a1856ff2b09b.jpg"
-    },
-    {
-      "title": "Element Roku TV Smart Projector Review: Simply Budget",
-      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798197300.0,
-      "published_iso": "2026-12-25 11:15 UTC",
-      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
-      "hash": "5655d1806c3d3f81",
-      "thumb": "/assets/thumbs/5655d1806c3d3f81.jpg"
-    },
-    {
-      "title": "Folding Phones Finally Broke Through in 2026",
-      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798196400.0,
-      "published_iso": "2026-12-25 11:00 UTC",
-      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-      "hash": "932c993d28323e67",
-      "thumb": "/assets/thumbs/932c993d28323e67.jpg"
-    },
-    {
-      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798196400.0,
-      "published_iso": "2026-12-25 11:00 UTC",
-      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-      "hash": "5cbb322a5acfba62",
-      "thumb": "/assets/thumbs/5cbb322a5acfba62.jpg"
-    },
-    {
-      "title": "Presentation: All Tech Debt is NOT Created Equal",
-      "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798196400.0,
-      "published_iso": "2026-12-25 11:00 UTC",
-      "summary": "Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection. She walks through six key evaluation questions, and shows how to translate...",
-      "hash": "0f61f03871cb6415",
-      "thumb": "/assets/thumbs/0f61f03871cb6415.jpg"
     }
   ]
 }
