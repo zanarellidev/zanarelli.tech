@@ -1,9 +1,102 @@
 {
-  "updated_at": "2026-12-25 21:17 UTC",
+  "updated_at": "2026-12-26 05:44 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798261740.0,
+      "published_iso": "2026-12-26 05:09 UTC",
+      "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized...",
+      "hash": "492c8d2e759cab67",
+      "thumb": "/assets/thumbs/492c8d2e759cab67.jpg"
+    },
+    {
+      "title": "Handwritten Digit Recognition",
+      "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798260698.0,
+      "published_iso": "2026-12-26 04:51 UTC",
+      "summary": "",
+      "hash": "ce4bb7d0c8c3b820"
+    },
+    {
+      "title": "Comparing parallel functional array languages: Programming and performance",
+      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798260651.0,
+      "published_iso": "2026-12-26 04:50 UTC",
+      "summary": "",
+      "hash": "30ebe92e9ad166bc"
+    },
+    {
+      "title": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
+      "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1798245540.0,
+      "published_iso": "2026-12-26 00:39 UTC",
+      "summary": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen.",
+      "hash": "0c12c1226048ff19",
+      "thumb": "/assets/thumbs/0c12c1226048ff19.png"
+    },
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798242300.0,
+      "published_iso": "2026-12-25 23:45 UTC",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "hash": "b45f6d284ed2ea57",
+      "thumb": "/assets/thumbs/b45f6d284ed2ea57.webp"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798241129.0,
+      "published_iso": "2026-12-25 23:25 UTC",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027...",
+      "hash": "b41328d61c54e820",
+      "thumb": "/assets/thumbs/b41328d61c54e820.webp"
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798240627.0,
+      "published_iso": "2026-12-25 23:17 UTC",
+      "summary": "",
+      "hash": "e08f68b6135e64a0",
+      "thumb": "/assets/thumbs/e08f68b6135e64a0.png"
+    },
+    {
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798234197.0,
+      "published_iso": "2026-12-25 21:29 UTC",
+      "summary": "",
+      "hash": "e7303f4598385f62"
+    },
     {
       "title": "Robots could assemble IKEA furniture within a year, Sergey Levine says",
       "url": "https://thenextweb.com/news/sergey-levine-robots-ikea-furniture-dwarkesh-podcast",
@@ -13,7 +106,8 @@
       "published_ts": 1798230479.0,
       "published_iso": "2026-12-25 20:27 UTC",
       "summary": "A robot could put together a piece of IKEA furniture within a year, Sergey Levine believes. Cleaning up a holiday flat between guests will take much longer. The Physical Intelligence co-founder and UC...",
-      "hash": "98706e09ed132651"
+      "hash": "98706e09ed132651",
+      "thumb": "/assets/thumbs/98706e09ed132651.jpg"
     },
     {
       "title": "Open-source AI backers plan Washington push against ID checks for models",
@@ -24,7 +118,19 @@
       "published_ts": 1798229976.0,
       "published_iso": "2026-12-25 20:19 UTC",
       "summary": "Supporters of open-source AI are organising to influence the next US Congress, Semafor reported on Wednesday. Hugging Face chief executive Clément Delangue, Firefox maker Mozilla, and several non-profit...",
-      "hash": "a1d941de45f375e6"
+      "hash": "a1d941de45f375e6",
+      "thumb": "/assets/thumbs/a1d941de45f375e6.jpg"
+    },
+    {
+      "title": "DAZN explores a sale and talks to Disney, Reuters reports",
+      "url": "https://thenextweb.com/news/dazn-explores-sale-merger-disney-talks",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798229642.0,
+      "published_iso": "2026-12-25 20:14 UTC",
+      "summary": "Sports streaming service DAZN is looking at options that could include selling the business, Reuters reported on Wednesday, citing three people familiar with the matter. A merger, partnerships, and a stock...",
+      "hash": "d6a3365fd89244ac"
     },
     {
       "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
@@ -36,6 +142,17 @@
       "published_iso": "2026-12-25 20:09 UTC",
       "summary": "AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent’s shell tool waits for",
       "hash": "357282f8ead54bae"
+    },
+    {
+      "title": "UK judge publishes AI prompts after chatbot-written claims slow tribunals",
+      "url": "https://thenextweb.com/news/employment-tribunals-ai-prompts-guidance-uk-judge",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798229317.0,
+      "published_iso": "2026-12-25 20:08 UTC",
+      "summary": "The judge who leads employment tribunals in England and Wales has published ready-made AI prompts for people who have no lawyer. Judge Barry Clarke says that long, inaccurate documents written with AI are...",
+      "hash": "5eb725e864f5ca69"
     },
     {
       "title": "Dev Mystery Hunt",
@@ -585,122 +702,6 @@
       "summary": "Factory, which builds AI coding agents for enterprises, has bought Composite, a browser-automation startup founded in 2025. Co-founder Charlie Deane and his team will help Factory’s Droids work across the...",
       "hash": "a25ad81977c9c3d7",
       "thumb": "/assets/thumbs/a25ad81977c9c3d7.jpg"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798135200.0,
-      "published_iso": "2026-12-24 18:00 UTC",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating...",
-      "hash": "3a72219d3dbc15ac",
-      "thumb": "/assets/thumbs/3a72219d3dbc15ac.jpg"
-    },
-    {
-      "title": "ChatGPT can now generate sound effects for your videos and games",
-      "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798132291.0,
-      "published_iso": "2026-12-24 17:11 UTC",
-      "summary": "OpenAI has added text-to-audio generation to ChatGPT and Codex, Digital Trends reported, for sound effects, ambient noise, backing tracks and speech. It needs a paid plan from Go up and Work mode on web or...",
-      "hash": "abceac1cfd0a93ad",
-      "thumb": "/assets/thumbs/abceac1cfd0a93ad.jpg"
-    },
-    {
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798130905.0,
-      "published_iso": "2026-12-24 16:48 UTC",
-      "summary": "Publicly disclosed, but no known exploitation - yet",
-      "hash": "e42d67affd5e7bea",
-      "thumb": "/assets/thumbs/e42d67affd5e7bea.jpg"
-    },
-    {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798130282.0,
-      "published_iso": "2026-12-24 16:38 UTC",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "hash": "ff5b40b3e41cf568",
-      "thumb": "/assets/thumbs/ff5b40b3e41cf568.webp"
-    },
-    {
-      "title": "Rust version 1.101.0 released",
-      "url": "https://lwn.net/Articles/1116414/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1798128202.0,
-      "published_iso": "2026-12-24 16:03 UTC",
-      "summary": "The Rust project has announced version 1.101.0 of the language. Notable changes include new annotations to change the compiler's optimization settings on a per-function basis and a new SyncView wrapper type...",
-      "hash": "4b428557a380bc93"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798128088.0,
-      "published_iso": "2026-12-24 16:01 UTC",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "hash": "f04b1baec72bcfd8",
-      "thumb": "/assets/thumbs/f04b1baec72bcfd8.webp"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798127906.0,
-      "published_iso": "2026-12-24 15:58 UTC",
-      "summary": "",
-      "hash": "266671e621f53ede"
-    },
-    {
-      "title": "Happy Holidays to you and all of your folks",
-      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798127089.0,
-      "published_iso": "2026-12-24 15:44 UTC",
-      "summary": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice...",
-      "hash": "21528b87d7975e71"
-    },
-    {
-      "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-      "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798127040.0,
-      "published_iso": "2026-12-24 15:44 UTC",
-      "summary": "Teenage trundlebot likes a nap or two, but still sending home the science",
-      "hash": "3e86811ea5a95ef1",
-      "thumb": "/assets/thumbs/3e86811ea5a95ef1.jpg"
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798126971.0,
-      "published_iso": "2026-12-24 15:42 UTC",
-      "summary": "",
-      "hash": "880ae4e5da57b40a"
     }
   ]
 }
