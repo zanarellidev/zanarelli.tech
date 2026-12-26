@@ -1,9 +1,138 @@
 {
-  "updated_at": "2026-12-26 05:44 UTC",
+  "updated_at": "2026-12-26 14:52 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "How BART works",
+      "url": "https://gaissmai.github.io/bart/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798295911.0,
+      "published_iso": "2026-12-26 14:38 UTC",
+      "summary": "",
+      "hash": "d8674f092e79b405"
+    },
+    {
+      "title": "Cyberattacks on luxury yachts are rising, lawyers and advisers tell FT",
+      "url": "https://thenextweb.com/news/luxury-yacht-cyberattacks-cctv-blackmail-ft",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798295306.0,
+      "published_iso": "2026-12-26 14:28 UTC",
+      "summary": "Hackers are going after luxury yachts, and the number of incidents is rising, lawyers and advisers told the Financial Times. In some cases, outsiders took control of technology on board. In others, they...",
+      "hash": "f1164be63b79e36d"
+    },
+    {
+      "title": "Amazon Leo ends 2026 with half its planned launches, far behind Starlink",
+      "url": "https://thenextweb.com/news/amazon-leo-launches-2026-half-planned-behind-starlink",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798294143.0,
+      "published_iso": "2026-12-26 14:09 UTC",
+      "summary": "Amazon planned more than 20 launches this year for Leo, its satellite internet network. It flew 10, and one of those rockets failed. The company is falling further behind SpaceX’s Starlink, the Financial...",
+      "hash": "49393ce572b66a08"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798292499.0,
+      "published_iso": "2026-12-26 13:41 UTC",
+      "summary": "",
+      "hash": "cd251f954f62c890",
+      "thumb": "/assets/thumbs/cd251f954f62c890.jpg"
+    },
+    {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798290000.0,
+      "published_iso": "2026-12-26 13:00 UTC",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other...",
+      "hash": "5033ff6cca0bb966",
+      "thumb": "/assets/thumbs/5033ff6cca0bb966.jpg"
+    },
+    {
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798286400.0,
+      "published_iso": "2026-12-26 12:00 UTC",
+      "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+      "hash": "eb6c84a05777593f",
+      "thumb": "/assets/thumbs/eb6c84a05777593f.jpg"
+    },
+    {
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798286400.0,
+      "published_iso": "2026-12-26 12:00 UTC",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you...",
+      "hash": "a1864552dfcfb50c",
+      "thumb": "/assets/thumbs/a1864552dfcfb50c.jpg"
+    },
+    {
+      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+      "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798284660.0,
+      "published_iso": "2026-12-26 11:31 UTC",
+      "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
+      "hash": "548181bf31fdc8f0",
+      "thumb": "/assets/thumbs/548181bf31fdc8f0.png"
+    },
+    {
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798279200.0,
+      "published_iso": "2026-12-26 10:00 UTC",
+      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency...",
+      "hash": "42508ba3872b5b28",
+      "thumb": "/assets/thumbs/42508ba3872b5b28.jpg"
+    },
+    {
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798273920.0,
+      "published_iso": "2026-12-26 08:32 UTC",
+      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind",
+      "hash": "0932fea61136986e",
+      "thumb": "/assets/thumbs/0932fea61136986e.jpg"
+    },
+    {
+      "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798268820.0,
+      "published_iso": "2026-12-26 07:07 UTC",
+      "summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-quantum...",
+      "hash": "68797fc3ed0d84e1",
+      "thumb": "/assets/thumbs/68797fc3ed0d84e1.jpg"
+    },
     {
       "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
       "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -130,7 +259,8 @@
       "published_ts": 1798229642.0,
       "published_iso": "2026-12-25 20:14 UTC",
       "summary": "Sports streaming service DAZN is looking at options that could include selling the business, Reuters reported on Wednesday, citing three people familiar with the matter. A merger, partnerships, and a stock...",
-      "hash": "d6a3365fd89244ac"
+      "hash": "d6a3365fd89244ac",
+      "thumb": "/assets/thumbs/d6a3365fd89244ac.jpg"
     },
     {
       "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
@@ -152,7 +282,30 @@
       "published_ts": 1798229317.0,
       "published_iso": "2026-12-25 20:08 UTC",
       "summary": "The judge who leads employment tribunals in England and Wales has published ready-made AI prompts for people who have no lawyer. Judge Barry Clarke says that long, inaccurate documents written with AI are...",
-      "hash": "5eb725e864f5ca69"
+      "hash": "5eb725e864f5ca69",
+      "thumb": "/assets/thumbs/5eb725e864f5ca69.jpg"
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798229139.0,
+      "published_iso": "2026-12-25 20:05 UTC",
+      "summary": "",
+      "hash": "438c1b43d44ad662"
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798228400.0,
+      "published_iso": "2026-12-25 19:53 UTC",
+      "summary": "",
+      "hash": "266671e621f53ede"
     },
     {
       "title": "Dev Mystery Hunt",
@@ -550,158 +703,6 @@
       "summary": "",
       "hash": "a3cc41901f8ab153",
       "thumb": "/assets/thumbs/a3cc41901f8ab153.jpg"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798151562.0,
-      "published_iso": "2026-12-24 22:32 UTC",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "hash": "125c1291bcb99fb7",
-      "thumb": "/assets/thumbs/125c1291bcb99fb7.jpg"
-    },
-    {
-      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
-      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798146000.0,
-      "published_iso": "2026-12-24 21:00 UTC",
-      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task...",
-      "hash": "b6e592b10c2cf091",
-      "thumb": "/assets/thumbs/b6e592b10c2cf091.jpg"
-    },
-    {
-      "title": "How to build your own DBaaS",
-      "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1798143881.0,
-      "published_iso": "2026-12-24 20:24 UTC",
-      "summary": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead...",
-      "hash": "9abdf70ee6ec97c7",
-      "thumb": "/assets/thumbs/9abdf70ee6ec97c7.jpg"
-    },
-    {
-      "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
-      "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798143429.0,
-      "published_iso": "2026-12-24 20:17 UTC",
-      "summary": "Moonshot AI’s Kimi K3.1 Pro passed only three out of 45 trials on Letta’s FrontierMemory benchmark, with or without access",
-      "hash": "c7f10c05ac46ee87"
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798142533.0,
-      "published_iso": "2026-12-24 20:02 UTC",
-      "summary": "",
-      "hash": "99c1cc26f3ee8195",
-      "thumb": "/assets/thumbs/99c1cc26f3ee8195.png"
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798141685.0,
-      "published_iso": "2026-12-24 19:48 UTC",
-      "summary": "",
-      "hash": "ba7dd503c22ae71f"
-    },
-    {
-      "title": "Dutch court bans Meta 'pervert glasses'",
-      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798141608.0,
-      "published_iso": "2026-12-24 19:46 UTC",
-      "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
-      "hash": "a6ab2807b9522b98",
-      "thumb": "/assets/thumbs/a6ab2807b9522b98.jpg"
-    },
-    {
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798140262.0,
-      "published_iso": "2026-12-24 19:24 UTC",
-      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
-      "hash": "46fe1229d011bcb5",
-      "thumb": "/assets/thumbs/46fe1229d011bcb5.jpg"
-    },
-    {
-      "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
-      "url": "https://thenewstack.io/fermion-neutrino-2-local/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798139342.0,
-      "published_iso": "2026-12-24 19:09 UTC",
-      "summary": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab’s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model’s",
-      "hash": "39111cf4c1cd974b"
-    },
-    {
-      "title": "CALB raises $99.3M from Xiaomi for a 20GWh battery plant in Xiamen",
-      "url": "https://thenextweb.com/news/xiaomi-calb-99m-investment-catl-battery-share",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798139036.0,
-      "published_iso": "2026-12-24 19:03 UTC",
-      "summary": "Xiaomi will invest HK$778.2M ($99.3M) in Chinese battery maker CALB, its second bet on the company, the South China Morning Post reported on Thursday. CALB will issue more than 73.8M new Hong Kong-listed...",
-      "hash": "efa3881786e59294",
-      "thumb": "/assets/thumbs/efa3881786e59294.jpg"
-    },
-    {
-      "title": "IEEE Commemorates 150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1798138803.0,
-      "published_iso": "2026-12-24 19:00 UTC",
-      "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter...",
-      "hash": "e3376dc5835b46ac"
-    },
-    {
-      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798136896.0,
-      "published_iso": "2026-12-24 18:28 UTC",
-      "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years",
-      "hash": "d366fb18c7ed8188",
-      "thumb": "/assets/thumbs/d366fb18c7ed8188.jpg"
-    },
-    {
-      "title": "AI coding startup Factory acquires browser-agent maker Composite",
-      "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798135743.0,
-      "published_iso": "2026-12-24 18:09 UTC",
-      "summary": "Factory, which builds AI coding agents for enterprises, has bought Composite, a browser-automation startup founded in 2025. Co-founder Charlie Deane and his team will help Factory’s Droids work across the...",
-      "hash": "a25ad81977c9c3d7",
-      "thumb": "/assets/thumbs/a25ad81977c9c3d7.jpg"
     }
   ]
 }
