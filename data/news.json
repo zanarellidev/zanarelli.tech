@@ -1,9 +1,102 @@
 {
-  "updated_at": "2026-12-26 14:52 UTC",
-  "feeds_ok": 21,
+  "updated_at": "2026-12-26 20:06 UTC",
+  "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798315017.0,
+      "published_iso": "2026-12-26 19:56 UTC",
+      "summary": "",
+      "hash": "1029a799214f0cbb",
+      "thumb": "/assets/thumbs/1029a799214f0cbb.png"
+    },
+    {
+      "title": "A protocol for malleable software",
+      "url": "https://stevekrouse.com/fabric",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798313314.0,
+      "published_iso": "2026-12-26 19:28 UTC",
+      "summary": "",
+      "hash": "817071a5dd944ddb",
+      "thumb": "/assets/thumbs/817071a5dd944ddb.png"
+    },
+    {
+      "title": "Outgoing US officials approve AI data centres before new governors arrive",
+      "url": "https://thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798311700.0,
+      "published_iso": "2026-12-26 19:01 UTC",
+      "summary": "Officials in Texas and Ohio have kept issuing AI data centre approvals in their last weeks in office. The governors who replace them in January want to pause new projects, or set conditions on them. Texas...",
+      "hash": "d5124a946f22af5c"
+    },
+    {
+      "title": "China plans solar and battery capacity controls in 2027, without saying how",
+      "url": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798309928.0,
+      "published_iso": "2026-12-26 18:32 UTC",
+      "summary": "China plans to control production capacity in its solar and lithium battery industries next year. Its industry ministry has not said how, or by how much. The Ministry of Industry and Information Technology...",
+      "hash": "2ac1965f89eb733f"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798309512.0,
+      "published_iso": "2026-12-26 18:25 UTC",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "hash": "c342217317bff1db",
+      "thumb": "/assets/thumbs/c342217317bff1db.webp"
+    },
+    {
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798300800.0,
+      "published_iso": "2026-12-26 16:00 UTC",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on...",
+      "hash": "3ef35022b83deae0",
+      "thumb": "/assets/thumbs/3ef35022b83deae0.webp"
+    },
+    {
+      "title": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1798297320.0,
+      "published_iso": "2026-12-26 15:02 UTC",
+      "summary": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
+      "hash": "4f1724e0e3c1f001",
+      "thumb": "/assets/thumbs/4f1724e0e3c1f001.jpg"
+    },
+    {
+      "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+      "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798297200.0,
+      "published_iso": "2026-12-26 15:00 UTC",
+      "summary": "While investigating the reason why Perplexity’s web app was running slower in Safari, one of the company’s coding agents exposed",
+      "hash": "1cbe44188312411b"
+    },
     {
       "title": "How BART works",
       "url": "https://gaissmai.github.io/bart/",
@@ -24,7 +117,8 @@
       "published_ts": 1798295306.0,
       "published_iso": "2026-12-26 14:28 UTC",
       "summary": "Hackers are going after luxury yachts, and the number of incidents is rising, lawyers and advisers told the Financial Times. In some cases, outsiders took control of technology on board. In others, they...",
-      "hash": "f1164be63b79e36d"
+      "hash": "f1164be63b79e36d",
+      "thumb": "/assets/thumbs/f1164be63b79e36d.jpg"
     },
     {
       "title": "Amazon Leo ends 2026 with half its planned launches, far behind Starlink",
@@ -35,7 +129,8 @@
       "published_ts": 1798294143.0,
       "published_iso": "2026-12-26 14:09 UTC",
       "summary": "Amazon planned more than 20 launches this year for Leo, its satellite internet network. It flew 10, and one of those rockets failed. The company is falling further behind SpaceX’s Starlink, the Financial...",
-      "hash": "49393ce572b66a08"
+      "hash": "49393ce572b66a08",
+      "thumb": "/assets/thumbs/49393ce572b66a08.jpg"
     },
     {
       "title": "Publishing Git repos with a static site generator",
@@ -96,6 +191,30 @@
       "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
       "hash": "548181bf31fdc8f0",
       "thumb": "/assets/thumbs/548181bf31fdc8f0.png"
+    },
+    {
+      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+      "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798282800.0,
+      "published_iso": "2026-12-26 11:00 UTC",
+      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
+      "hash": "e8695c85d03702d8",
+      "thumb": "/assets/thumbs/e8695c85d03702d8.jpg"
+    },
+    {
+      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798282800.0,
+      "published_iso": "2026-12-26 11:00 UTC",
+      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+      "hash": "7b1fb37e4be56e4b",
+      "thumb": "/assets/thumbs/7b1fb37e4be56e4b.jpg"
     },
     {
       "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
@@ -585,124 +704,6 @@
       "summary": "Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection. She walks through six key evaluation questions, and shows how to translate...",
       "hash": "0f61f03871cb6415",
       "thumb": "/assets/thumbs/0f61f03871cb6415.jpg"
-    },
-    {
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1798192800.0,
-      "published_iso": "2026-12-25 10:00 UTC",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and...",
-      "hash": "588fa85960503a32",
-      "thumb": "/assets/thumbs/588fa85960503a32.jpg"
-    },
-    {
-      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798187460.0,
-      "published_iso": "2026-12-25 08:31 UTC",
-      "summary": "God rest ye merry gentlemen. Until 3am",
-      "hash": "ccedd02a81e6063c",
-      "thumb": "/assets/thumbs/ccedd02a81e6063c.jpg"
-    },
-    {
-      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
-      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798182540.0,
-      "published_iso": "2026-12-25 07:09 UTC",
-      "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades...",
-      "hash": "46fe245fc8359e84",
-      "thumb": "/assets/thumbs/46fe245fc8359e84.jpg"
-    },
-    {
-      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798178760.0,
-      "published_iso": "2026-12-25 06:06 UTC",
-      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and...",
-      "hash": "84ece1eca718adfd",
-      "thumb": "/assets/thumbs/84ece1eca718adfd.jpg"
-    },
-    {
-      "title": "Scheme Index (R7RS large + SRFIs)",
-      "url": "https://scheme-index.aartaka.me/r7rs_all.html",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798168852.0,
-      "published_iso": "2026-12-25 03:20 UTC",
-      "summary": "",
-      "hash": "28d174d6a51b6881"
-    },
-    {
-      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
-      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798165813.0,
-      "published_iso": "2026-12-25 02:30 UTC",
-      "summary": "",
-      "hash": "8232f7f66b686370",
-      "thumb": "/assets/thumbs/8232f7f66b686370.webp"
-    },
-    {
-      "title": "New Floating Point Parsing/Formatting Implementation",
-      "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798156054.0,
-      "published_iso": "2026-12-24 23:47 UTC",
-      "summary": "",
-      "hash": "a20e4cbfeeaa5e90"
-    },
-    {
-      "title": "Unitree brings humanoid robots to a car parts line as it pivots to industry",
-      "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798155364.0,
-      "published_iso": "2026-12-24 23:36 UTC",
-      "summary": "Unitree says its dual-arm G1-D humanoids are working on a production line at an unnamed Chinese maker of car seats and headrests. It called the results preliminary trials and gave no robot count or...",
-      "hash": "36ddb0052fa41dd6",
-      "thumb": "/assets/thumbs/36ddb0052fa41dd6.jpg"
-    },
-    {
-      "title": "SK Hynix will put $10B into an outside AI and chip fund next year",
-      "url": "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798153982.0,
-      "published_iso": "2026-12-24 23:13 UTC",
-      "summary": "SK Hynix’s board approved a 13.4 trillion won ($10B) cash commitment to an external AI and semiconductor fund, paid quarterly through 2027. The amount and timing may change, and the fund’s base and targets...",
-      "hash": "b3f6f83e9473b63c",
-      "thumb": "/assets/thumbs/b3f6f83e9473b63c.jpg"
-    },
-    {
-      "title": "I Got an E-Ink Keychain Thing",
-      "url": "https://abhi.now/blog/an-eink-keychain-thing/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798152468.0,
-      "published_iso": "2026-12-24 22:47 UTC",
-      "summary": "",
-      "hash": "a3cc41901f8ab153",
-      "thumb": "/assets/thumbs/a3cc41901f8ab153.jpg"
     }
   ]
 }
