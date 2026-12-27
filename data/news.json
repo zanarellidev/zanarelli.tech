@@ -1,9 +1,113 @@
 {
-  "updated_at": "2026-12-27 15:17 UTC",
+  "updated_at": "2026-12-27 20:38 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Trump asks if he can stop federal contractors offshoring office jobs",
+      "url": "https://thenextweb.com/news/white-collar-offshoring-trump-memo-federal-contractors",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798403289.0,
+      "published_iso": "2026-12-27 20:28 UTC",
+      "summary": "US President Donald Trump has ordered a study of white-collar offshoring, when companies move office jobs abroad. He also wants to know if he can stop federal contractors from doing it. His memorandum...",
+      "hash": "673da431a3a3e7ce"
+    },
+    {
+      "title": "Claude Code’s creator hasn’t read every code change ‘in a while’",
+      "url": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798402227.0,
+      "published_iso": "2026-12-27 20:10 UTC",
+      "summary": "Boris Cherny, who created Anthropic’s AI coding tool Claude Code, has not read every code change himself “in a while”. He said so in a reply on X on 23 December, after a user asked if he still did. The...",
+      "hash": "ff0cd3dd5a820e21"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798399942.0,
+      "published_iso": "2026-12-27 19:32 UTC",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "hash": "20ffc8394e1413d4",
+      "thumb": "/assets/thumbs/20ffc8394e1413d4.webp"
+    },
+    {
+      "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+      "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798398000.0,
+      "published_iso": "2026-12-27 19:00 UTC",
+      "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging...",
+      "hash": "e93f7eaf51d00482",
+      "thumb": "/assets/thumbs/e93f7eaf51d00482.jpg"
+    },
+    {
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798395059.0,
+      "published_iso": "2026-12-27 18:10 UTC",
+      "summary": "",
+      "hash": "67327a241117356f",
+      "thumb": "/assets/thumbs/67327a241117356f.png"
+    },
+    {
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798394944.0,
+      "published_iso": "2026-12-27 18:09 UTC",
+      "summary": "",
+      "hash": "b345ae8afff4c4ef"
+    },
+    {
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798391929.0,
+      "published_iso": "2026-12-27 17:18 UTC",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "hash": "acb1203b68e31b1c",
+      "thumb": "/assets/thumbs/acb1203b68e31b1c.webp"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798390260.0,
+      "published_iso": "2026-12-27 16:51 UTC",
+      "summary": "",
+      "hash": "65057e1f46fe3d55"
+    },
+    {
+      "title": "Kryptobörse Coinbase erleidet Cyberangriff",
+      "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1798386540.0,
+      "published_iso": "2026-12-27 15:49 UTC",
+      "summary": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.",
+      "hash": "c71d8e1356eac111",
+      "thumb": "/assets/thumbs/c71d8e1356eac111.jpg"
+    },
     {
       "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
       "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
@@ -15,6 +119,18 @@
       "summary": "Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.",
       "hash": "3ebc645383dc7ee1",
       "thumb": "/assets/thumbs/3ebc645383dc7ee1.jpg"
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798383758.0,
+      "published_iso": "2026-12-27 15:02 UTC",
+      "summary": "",
+      "hash": "deaa2c61c9908ecd",
+      "thumb": "/assets/thumbs/deaa2c61c9908ecd.jpg"
     },
     {
       "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
@@ -96,7 +212,8 @@
       "published_ts": 1798378516.0,
       "published_iso": "2026-12-27 13:35 UTC",
       "summary": "Parents claimed a record one million Trump Accounts in a single day this week. The rush followed a gift of two SpaceX shares to every account that already had a parent behind it. More than 10 million...",
-      "hash": "e1c01c743b9c41fb"
+      "hash": "e1c01c743b9c41fb",
+      "thumb": "/assets/thumbs/e1c01c743b9c41fb.jpg"
     },
     {
       "title": "Actress behind AI avatar Emma says she licensed her face, not sold it",
@@ -107,7 +224,8 @@
       "published_ts": 1798377802.0,
       "published_iso": "2026-12-27 13:23 UTC",
       "summary": "The actress behind the viral AI avatar Emma licensed her face and voice to a startup, but set limits on what it can discuss. Courtney Goffney explained those limits in a Washington Post interview on...",
-      "hash": "a586cd93f99f4d10"
+      "hash": "a586cd93f99f4d10",
+      "thumb": "/assets/thumbs/a586cd93f99f4d10.jpg"
     },
     {
       "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
@@ -168,6 +286,29 @@
       "summary": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or GPU...",
       "hash": "b96f0304b52bc3dd",
       "thumb": "/assets/thumbs/b96f0304b52bc3dd.jpg"
+    },
+    {
+      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "url": "https://www.wired.com/story/best-air-quality-monitors/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798369500.0,
+      "published_iso": "2026-12-27 11:05 UTC",
+      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+      "hash": "8e2b34f4e085ffb4",
+      "thumb": "/assets/thumbs/8e2b34f4e085ffb4.jpg"
+    },
+    {
+      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798369200.0,
+      "published_iso": "2026-12-27 11:00 UTC",
+      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "hash": "1afe47604201d984"
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
@@ -570,148 +711,6 @@
       "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
       "hash": "548181bf31fdc8f0",
       "thumb": "/assets/thumbs/548181bf31fdc8f0.png"
-    },
-    {
-      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
-      "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798282800.0,
-      "published_iso": "2026-12-26 11:00 UTC",
-      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
-      "hash": "e8695c85d03702d8",
-      "thumb": "/assets/thumbs/e8695c85d03702d8.jpg"
-    },
-    {
-      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798282800.0,
-      "published_iso": "2026-12-26 11:00 UTC",
-      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
-      "hash": "7b1fb37e4be56e4b",
-      "thumb": "/assets/thumbs/7b1fb37e4be56e4b.jpg"
-    },
-    {
-      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798279200.0,
-      "published_iso": "2026-12-26 10:00 UTC",
-      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency...",
-      "hash": "42508ba3872b5b28",
-      "thumb": "/assets/thumbs/42508ba3872b5b28.jpg"
-    },
-    {
-      "title": "If you must vibe code, here are some projects we'd like to see",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798273920.0,
-      "published_iso": "2026-12-26 08:32 UTC",
-      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind",
-      "hash": "0932fea61136986e",
-      "thumb": "/assets/thumbs/0932fea61136986e.jpg"
-    },
-    {
-      "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798268820.0,
-      "published_iso": "2026-12-26 07:07 UTC",
-      "summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-quantum...",
-      "hash": "68797fc3ed0d84e1",
-      "thumb": "/assets/thumbs/68797fc3ed0d84e1.jpg"
-    },
-    {
-      "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
-      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798261740.0,
-      "published_iso": "2026-12-26 05:09 UTC",
-      "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized...",
-      "hash": "492c8d2e759cab67",
-      "thumb": "/assets/thumbs/492c8d2e759cab67.jpg"
-    },
-    {
-      "title": "Handwritten Digit Recognition",
-      "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798260698.0,
-      "published_iso": "2026-12-26 04:51 UTC",
-      "summary": "",
-      "hash": "ce4bb7d0c8c3b820"
-    },
-    {
-      "title": "Comparing parallel functional array languages: Programming and performance",
-      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798260651.0,
-      "published_iso": "2026-12-26 04:50 UTC",
-      "summary": "",
-      "hash": "30ebe92e9ad166bc"
-    },
-    {
-      "title": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
-      "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798245540.0,
-      "published_iso": "2026-12-26 00:39 UTC",
-      "summary": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen.",
-      "hash": "0c12c1226048ff19",
-      "thumb": "/assets/thumbs/0c12c1226048ff19.png"
-    },
-    {
-      "title": "A look back at the European unicorns of 2026",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798242300.0,
-      "published_iso": "2026-12-25 23:45 UTC",
-      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "hash": "b45f6d284ed2ea57",
-      "thumb": "/assets/thumbs/b45f6d284ed2ea57.webp"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798241129.0,
-      "published_iso": "2026-12-25 23:25 UTC",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027...",
-      "hash": "b41328d61c54e820",
-      "thumb": "/assets/thumbs/b41328d61c54e820.webp"
-    },
-    {
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798240627.0,
-      "published_iso": "2026-12-25 23:17 UTC",
-      "summary": "",
-      "hash": "e08f68b6135e64a0",
-      "thumb": "/assets/thumbs/e08f68b6135e64a0.png"
     }
   ]
 }
