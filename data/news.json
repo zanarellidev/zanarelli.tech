@@ -1,9 +1,44 @@
 {
-  "updated_at": "2026-12-26 23:39 UTC",
+  "updated_at": "2026-12-27 05:36 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+      "url": "https://sic.pm/about/purpose/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798336026.0,
+      "published_iso": "2026-12-27 01:47 UTC",
+      "summary": "",
+      "hash": "d60df43691db2217"
+    },
+    {
+      "title": "News/Merry Christmas 2026! NEVER SEEN",
+      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798333541.0,
+      "published_iso": "2026-12-27 01:05 UTC",
+      "summary": "",
+      "hash": "ebd612da407ab563",
+      "thumb": "/assets/thumbs/ebd612da407ab563.png"
+    },
+    {
+      "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+      "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798332000.0,
+      "published_iso": "2026-12-27 00:40 UTC",
+      "summary": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend...",
+      "hash": "940112525b0f7cc3",
+      "thumb": "/assets/thumbs/940112525b0f7cc3.jpg"
+    },
     {
       "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
       "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
@@ -36,7 +71,8 @@
       "published_ts": 1798319659.0,
       "published_iso": "2026-12-26 21:14 UTC",
       "summary": "PointClickCare has confirmed that a security incident is behind the outage of its nursing home software. The company switched the platform off on Christmas Day. On Saturday, it said it was bringing it back...",
-      "hash": "41e830a1cb1bb404"
+      "hash": "41e830a1cb1bb404",
+      "thumb": "/assets/thumbs/41e830a1cb1bb404.jpg"
     },
     {
       "title": "It’s a tough time for influencers",
@@ -49,6 +85,18 @@
       "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
       "hash": "6de3175d0fe43fb9",
       "thumb": "/assets/thumbs/6de3175d0fe43fb9.webp"
+    },
+    {
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798317860.0,
+      "published_iso": "2026-12-26 20:44 UTC",
+      "summary": "",
+      "hash": "50f9693ba63eebb4",
+      "thumb": "/assets/thumbs/50f9693ba63eebb4.png"
     },
     {
       "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
@@ -142,7 +190,20 @@
       "published_ts": 1798308735.0,
       "published_iso": "2026-12-26 18:12 UTC",
       "summary": "Canadian telecoms company Rogers has warned some internet and TV customers that someone broke into an internal system. The Rogers data breach may have exposed their names, addresses, email addresses, phone...",
-      "hash": "c25b768207b1f1b9"
+      "hash": "c25b768207b1f1b9",
+      "thumb": "/assets/thumbs/c25b768207b1f1b9.jpg"
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798306531.0,
+      "published_iso": "2026-12-26 17:35 UTC",
+      "summary": "",
+      "hash": "3f483554b01dc027",
+      "thumb": "/assets/thumbs/3f483554b01dc027.png"
     },
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -643,64 +704,6 @@
       "published_iso": "2026-12-25 14:24 UTC",
       "summary": "Security updates have been issued by Debian (c-ares), Fedora (cri-tools1.35, cri-tools1.36, deluge, doctl, fastnetmon, helm3, kernel, opentofu, rapidyaml, syncthing, and trafficserver), Mageia (hivex), SUSE...",
       "hash": "5612e55fc0b06b4b"
-    },
-    {
-      "title": "Ruby 4.1.0 Released",
-      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798206989.0,
-      "published_iso": "2026-12-25 13:56 UTC",
-      "summary": "",
-      "hash": "4a20dac1e0c61da0",
-      "thumb": "/assets/thumbs/4a20dac1e0c61da0.png"
-    },
-    {
-      "title": "The Grug Brained Developer",
-      "url": "https://grugbrain.dev/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798205744.0,
-      "published_iso": "2026-12-25 13:35 UTC",
-      "summary": "",
-      "hash": "e4f27b8dddcaced0"
-    },
-    {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798203600.0,
-      "published_iso": "2026-12-25 13:00 UTC",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said...",
-      "hash": "2cd0c62e6691e64f",
-      "thumb": "/assets/thumbs/2cd0c62e6691e64f.jpg"
-    },
-    {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798202718.0,
-      "published_iso": "2026-12-25 12:45 UTC",
-      "summary": "",
-      "hash": "c98b06a8815b28fb"
-    },
-    {
-      "title": "When can you retire a signing algorithm?",
-      "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1798201800.0,
-      "published_iso": "2026-12-25 12:30 UTC",
-      "summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your...",
-      "hash": "268d7cd4a5e04815",
-      "thumb": "/assets/thumbs/268d7cd4a5e04815.jpg"
     }
   ]
 }
