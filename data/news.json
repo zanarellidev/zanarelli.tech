@@ -1,9 +1,77 @@
 {
-  "updated_at": "2026-12-27 20:38 UTC",
+  "updated_at": "2026-12-28 06:12 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "30 years on Linux, and where I'm going from there",
+      "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798434159.0,
+      "published_iso": "2026-12-28 05:02 UTC",
+      "summary": "",
+      "hash": "72e96677462cc08b"
+    },
+    {
+      "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+      "url": "https://cargo-portable.netlify.app/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798429323.0,
+      "published_iso": "2026-12-28 03:42 UTC",
+      "summary": "",
+      "hash": "460041bdf1469591"
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798425135.0,
+      "published_iso": "2026-12-28 02:32 UTC",
+      "summary": "",
+      "hash": "35cba165aeed50bd"
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798419404.0,
+      "published_iso": "2026-12-28 00:56 UTC",
+      "summary": "",
+      "hash": "7b2aa7f00714396a"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798409700.0,
+      "published_iso": "2026-12-27 22:15 UTC",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "hash": "7f526381658765fe",
+      "thumb": "/assets/thumbs/7f526381658765fe.webp"
+    },
+    {
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798408800.0,
+      "published_iso": "2026-12-27 22:00 UTC",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "hash": "aa29e6230b60c93f",
+      "thumb": "/assets/thumbs/aa29e6230b60c93f.webp"
+    },
     {
       "title": "Trump asks if he can stop federal contractors offshoring office jobs",
       "url": "https://thenextweb.com/news/white-collar-offshoring-trump-memo-federal-contractors",
@@ -13,7 +81,8 @@
       "published_ts": 1798403289.0,
       "published_iso": "2026-12-27 20:28 UTC",
       "summary": "US President Donald Trump has ordered a study of white-collar offshoring, when companies move office jobs abroad. He also wants to know if he can stop federal contractors from doing it. His memorandum...",
-      "hash": "673da431a3a3e7ce"
+      "hash": "673da431a3a3e7ce",
+      "thumb": "/assets/thumbs/673da431a3a3e7ce.jpg"
     },
     {
       "title": "Claude Code’s creator hasn’t read every code change ‘in a while’",
@@ -24,7 +93,19 @@
       "published_ts": 1798402227.0,
       "published_iso": "2026-12-27 20:10 UTC",
       "summary": "Boris Cherny, who created Anthropic’s AI coding tool Claude Code, has not read every code change himself “in a while”. He said so in a reply on X on 23 December, after a user asked if he still did. The...",
-      "hash": "ff0cd3dd5a820e21"
+      "hash": "ff0cd3dd5a820e21",
+      "thumb": "/assets/thumbs/ff0cd3dd5a820e21.jpg"
+    },
+    {
+      "title": "Vodafone UK says a breach may have exposed some customers’ bank details",
+      "url": "https://thenextweb.com/news/vodafone-uk-data-breach-bank-details-customers",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798402215.0,
+      "published_iso": "2026-12-27 20:10 UTC",
+      "summary": "Vodafone UK has told fewer than 25,000 customers that someone got into its systems and accessed information about them. For some, the Vodafone data breach may include their bank account number and sort...",
+      "hash": "a8b888bcfafc3524"
     },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -49,6 +130,17 @@
       "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging...",
       "hash": "e93f7eaf51d00482",
       "thumb": "/assets/thumbs/e93f7eaf51d00482.jpg"
+    },
+    {
+      "title": "Small firms make ads with AI, but 74% lose interest if it looks AI-made",
+      "url": "https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798397883.0,
+      "published_iso": "2026-12-27 18:58 UTC",
+      "summary": "Small businesses are using AI to make more of their ads, but many customers do not like the look. In a Canva survey, 74% of consumers said they lose interest in brands that feel overly AI-generated. The...",
+      "hash": "dfae880ad2fee668"
     },
     {
       "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
@@ -308,7 +400,8 @@
       "published_ts": 1798369200.0,
       "published_iso": "2026-12-27 11:00 UTC",
       "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
-      "hash": "1afe47604201d984"
+      "hash": "1afe47604201d984",
+      "thumb": "/assets/thumbs/1afe47604201d984.jpg"
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
@@ -616,101 +709,6 @@
       "published_iso": "2026-12-26 14:51 UTC",
       "summary": "",
       "hash": "abf7fd7c871abb0c"
-    },
-    {
-      "title": "How BART works",
-      "url": "https://gaissmai.github.io/bart/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798295911.0,
-      "published_iso": "2026-12-26 14:38 UTC",
-      "summary": "",
-      "hash": "d8674f092e79b405"
-    },
-    {
-      "title": "Cyberattacks on luxury yachts are rising, lawyers and advisers tell FT",
-      "url": "https://thenextweb.com/news/luxury-yacht-cyberattacks-cctv-blackmail-ft",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798295306.0,
-      "published_iso": "2026-12-26 14:28 UTC",
-      "summary": "Hackers are going after luxury yachts, and the number of incidents is rising, lawyers and advisers told the Financial Times. In some cases, outsiders took control of technology on board. In others, they...",
-      "hash": "f1164be63b79e36d",
-      "thumb": "/assets/thumbs/f1164be63b79e36d.jpg"
-    },
-    {
-      "title": "Amazon Leo ends 2026 with half its planned launches, far behind Starlink",
-      "url": "https://thenextweb.com/news/amazon-leo-launches-2026-half-planned-behind-starlink",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798294143.0,
-      "published_iso": "2026-12-26 14:09 UTC",
-      "summary": "Amazon planned more than 20 launches this year for Leo, its satellite internet network. It flew 10, and one of those rockets failed. The company is falling further behind SpaceX’s Starlink, the Financial...",
-      "hash": "49393ce572b66a08",
-      "thumb": "/assets/thumbs/49393ce572b66a08.jpg"
-    },
-    {
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://alexwlchan.net/2026/static-git/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798292499.0,
-      "published_iso": "2026-12-26 13:41 UTC",
-      "summary": "",
-      "hash": "cd251f954f62c890",
-      "thumb": "/assets/thumbs/cd251f954f62c890.jpg"
-    },
-    {
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798290000.0,
-      "published_iso": "2026-12-26 13:00 UTC",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other...",
-      "hash": "5033ff6cca0bb966",
-      "thumb": "/assets/thumbs/5033ff6cca0bb966.jpg"
-    },
-    {
-      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798286400.0,
-      "published_iso": "2026-12-26 12:00 UTC",
-      "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
-      "hash": "eb6c84a05777593f",
-      "thumb": "/assets/thumbs/eb6c84a05777593f.jpg"
-    },
-    {
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798286400.0,
-      "published_iso": "2026-12-26 12:00 UTC",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you...",
-      "hash": "a1864552dfcfb50c",
-      "thumb": "/assets/thumbs/a1864552dfcfb50c.jpg"
-    },
-    {
-      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
-      "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798284660.0,
-      "published_iso": "2026-12-26 11:31 UTC",
-      "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
-      "hash": "548181bf31fdc8f0",
-      "thumb": "/assets/thumbs/548181bf31fdc8f0.png"
     }
   ]
 }
