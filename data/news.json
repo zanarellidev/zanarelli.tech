@@ -1,9 +1,171 @@
 {
-  "updated_at": "2026-12-28 18:57 UTC",
+  "updated_at": "2026-12-29 02:56 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798512844.0,
+      "published_iso": "2026-12-29 02:54 UTC",
+      "summary": "",
+      "hash": "a534b5eba8503014"
+    },
+    {
+      "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+      "url": "https://blog.magnolia-ca.eu/signer/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798510165.0,
+      "published_iso": "2026-12-29 02:09 UTC",
+      "summary": "",
+      "hash": "d5a70438adf644d0",
+      "thumb": "/assets/thumbs/d5a70438adf644d0.png"
+    },
+    {
+      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+      "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798507731.0,
+      "published_iso": "2026-12-29 01:28 UTC",
+      "summary": "How many ineligible services fit on the head of a pin?",
+      "hash": "e2faa8532b104dac",
+      "thumb": "/assets/thumbs/e2faa8532b104dac.jpg"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798497028.0,
+      "published_iso": "2026-12-28 22:30 UTC",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "hash": "758f553da310a2db",
+      "thumb": "/assets/thumbs/758f553da310a2db.webp"
+    },
+    {
+      "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+      "url": "https://thenewstack.io/claude-generated-ci-checks/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798496309.0,
+      "published_iso": "2026-12-28 22:18 UTC",
+      "summary": "Claude Code creator Boris Cherny prompted Claude to review a project’s entire bug history and to write CI checks that",
+      "hash": "8e443cc0b562a631"
+    },
+    {
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798495389.0,
+      "published_iso": "2026-12-28 22:03 UTC",
+      "summary": "The Claudefather is watching",
+      "hash": "e5ab1b481c7352a3",
+      "thumb": "/assets/thumbs/e5ab1b481c7352a3.jpg"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798493220.0,
+      "published_iso": "2026-12-28 21:27 UTC",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "hash": "f1ea883f120616cf",
+      "thumb": "/assets/thumbs/f1ea883f120616cf.webp"
+    },
+    {
+      "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
+      "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798491553.0,
+      "published_iso": "2026-12-28 20:59 UTC",
+      "summary": "Codex Cloud can now build iPhone and iPad apps and show a live, interactive preview in the browser without Xcode, according to an OpenAI support page reported by Digital Trends. It is open to ChatGPT Plus...",
+      "hash": "2aa2c609efc7bada"
+    },
+    {
+      "title": "Reflection says its Beam model now runs on half the Nvidia GPUs",
+      "url": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798490663.0,
+      "published_iso": "2026-12-28 20:44 UTC",
+      "summary": "Reflection AI says FP8 and NVFP4 versions of its 501B open-weight Beam model serve the full 1M-token context on four Nvidia B300 GPUs instead of eight, keeping about 99% of benchmark scores. Its DFlash2...",
+      "hash": "07de0cab1d861f9c"
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798490397.0,
+      "published_iso": "2026-12-28 20:39 UTC",
+      "summary": "",
+      "hash": "d239eb6b93635310"
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798490216.0,
+      "published_iso": "2026-12-28 20:36 UTC",
+      "summary": "",
+      "hash": "0032b46613aaad4d",
+      "thumb": "/assets/thumbs/0032b46613aaad4d.png"
+    },
+    {
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798488703.0,
+      "published_iso": "2026-12-28 20:11 UTC",
+      "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+      "hash": "778834c5c7c9d321",
+      "thumb": "/assets/thumbs/778834c5c7c9d321.jpg"
+    },
+    {
+      "title": "A pause for man-pages maintenance",
+      "url": "https://lwn.net/Articles/1116771/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1798488542.0,
+      "published_iso": "2026-12-28 20:09 UTC",
+      "summary": "Alejandro Colomar, the maintainer of the Linux man pages (among other things), has let it be known that support for this work has dried up. I'm sorry, but I cannot sustain this work economically any more...",
+      "hash": "bc2dfb89dc0e86c4"
+    },
+    {
+      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798484400.0,
+      "published_iso": "2026-12-28 19:00 UTC",
+      "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the...",
+      "hash": "e81c11d02220deee",
+      "thumb": "/assets/thumbs/e81c11d02220deee.jpg"
+    },
     {
       "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
       "url": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
@@ -24,7 +186,8 @@
       "published_ts": 1798482868.0,
       "published_iso": "2026-12-28 18:34 UTC",
       "summary": "AWS has published a detailed guide to Amazon Bedrock Managed Agents for OpenAI, which runs OpenAI’s Codex harness on Bedrock. It is in preview in select Regions with no separate fee; customers pay for model...",
-      "hash": "d7bf17429656d6e0"
+      "hash": "d7bf17429656d6e0",
+      "thumb": "/assets/thumbs/d7bf17429656d6e0.jpg"
     },
     {
       "title": "Meta gets a legal warning in Germany over its Muse AI agent’s terms",
@@ -35,7 +198,8 @@
       "published_ts": 1798482303.0,
       "published_iso": "2026-12-28 18:25 UTC",
       "summary": "A German consumer group has sent Meta a formal legal warning over Muse, its personal AI agent. The Lower Saxony consumer advice centre said on Monday that many clauses in the terms of use break the rules...",
-      "hash": "d0ce3019087a5874"
+      "hash": "d0ce3019087a5874",
+      "thumb": "/assets/thumbs/d0ce3019087a5874.jpg"
     },
     {
       "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
@@ -69,7 +233,8 @@
       "published_ts": 1798476795.0,
       "published_iso": "2026-12-28 16:53 UTC",
       "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
-      "hash": "16d2ce0a4edb4bbb"
+      "hash": "16d2ce0a4edb4bbb",
+      "thumb": "/assets/thumbs/16d2ce0a4edb4bbb.jpg"
     },
     {
       "title": "Claymation with Three.js",
@@ -153,6 +318,18 @@
       "thumb": "/assets/thumbs/d4272dc551ebccbe.jpg"
     },
     {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798470790.0,
+      "published_iso": "2026-12-28 15:13 UTC",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday...",
+      "hash": "cff45173d5416087",
+      "thumb": "/assets/thumbs/cff45173d5416087.jpg"
+    },
+    {
       "title": "OpenSSH 10.7 released",
       "url": "https://lwn.net/Articles/1116736/",
       "source": "LWN.net",
@@ -188,6 +365,28 @@
       "thumb": "/assets/thumbs/6413d468198864eb.webp"
     },
     {
+      "title": "The biggest barrier to agentic AI will be security data, not intelligence",
+      "url": "https://thenewstack.io/agentic-ai-security-data/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798468320.0,
+      "published_iso": "2026-12-28 14:32 UTC",
+      "summary": "For cybersecurity teams building an agentic SOC, Hydrolix Field CISO Matteo Rebeschini says success in 2027 depends on what AI agents can access, not how sophisticated their models are.",
+      "hash": "53a52b026c2e215f"
+    },
+    {
+      "title": "Security updates for Monday",
+      "url": "https://lwn.net/Articles/1116733/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1798467163.0,
+      "published_iso": "2026-12-28 14:12 UTC",
+      "summary": "Security updates have been issued by AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany...",
+      "hash": "57658f1087dc9739"
+    },
+    {
       "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
       "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
@@ -212,6 +411,18 @@
       "thumb": "/assets/thumbs/329a7e8f92cf985e.jpg"
     },
     {
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798466400.0,
+      "published_iso": "2026-12-28 14:00 UTC",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel...",
+      "hash": "a87483e22b0e0a9f",
+      "thumb": "/assets/thumbs/a87483e22b0e0a9f.jpg"
+    },
+    {
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
       "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
       "source": "Hacker News",
@@ -234,6 +445,17 @@
       "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
       "hash": "ef8ec742d78d6dd3",
       "thumb": "/assets/thumbs/ef8ec742d78d6dd3.jpg"
+    },
+    {
+      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798459200.0,
+      "published_iso": "2026-12-28 12:00 UTC",
+      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+      "hash": "0df7a628648d5229"
     },
     {
       "title": "The 6 Best Laptops for Battery Life",
@@ -282,6 +504,17 @@
       "summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
       "hash": "4ed1dfbf386c4b30",
       "thumb": "/assets/thumbs/4ed1dfbf386c4b30.jpg"
+    },
+    {
+      "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
+      "url": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798457940.0,
+      "published_iso": "2026-12-28 11:39 UTC",
+      "summary": "Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interaction can help people...",
+      "hash": "771600e548d0ba0d"
     },
     {
       "title": "OPINION: Customers who love you aren’t proof of product-market fit",
@@ -342,6 +575,17 @@
       "summary": "Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.",
       "hash": "ff1e64264cd5930f",
       "thumb": "/assets/thumbs/ff1e64264cd5930f.png"
+    },
+    {
+      "title": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
+      "url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798443354.0,
+      "published_iso": "2026-12-28 07:35 UTC",
+      "summary": "SomebodyMakeIt, an Oslo-based AI-powered platform that connects brands with producers and sales partners, has raised €570K (over NOK 6 million) in total funding. According to the company, the funding came...",
+      "hash": "788f99d499427289"
     },
     {
       "title": "30 years on Linux, and where I'm going from there",
@@ -458,253 +702,6 @@
       "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "hash": "20ffc8394e1413d4",
       "thumb": "/assets/thumbs/20ffc8394e1413d4.webp"
-    },
-    {
-      "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
-      "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798398000.0,
-      "published_iso": "2026-12-27 19:00 UTC",
-      "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging...",
-      "hash": "e93f7eaf51d00482",
-      "thumb": "/assets/thumbs/e93f7eaf51d00482.jpg"
-    },
-    {
-      "title": "Small firms make ads with AI, but 74% lose interest if it looks AI-made",
-      "url": "https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798397883.0,
-      "published_iso": "2026-12-27 18:58 UTC",
-      "summary": "Small businesses are using AI to make more of their ads, but many customers do not like the look. In a Canva survey, 74% of consumers said they lose interest in brands that feel overly AI-generated. The...",
-      "hash": "dfae880ad2fee668"
-    },
-    {
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798395059.0,
-      "published_iso": "2026-12-27 18:10 UTC",
-      "summary": "",
-      "hash": "67327a241117356f",
-      "thumb": "/assets/thumbs/67327a241117356f.png"
-    },
-    {
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798394944.0,
-      "published_iso": "2026-12-27 18:09 UTC",
-      "summary": "",
-      "hash": "b345ae8afff4c4ef"
-    },
-    {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798391929.0,
-      "published_iso": "2026-12-27 17:18 UTC",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "hash": "acb1203b68e31b1c",
-      "thumb": "/assets/thumbs/acb1203b68e31b1c.webp"
-    },
-    {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798390260.0,
-      "published_iso": "2026-12-27 16:51 UTC",
-      "summary": "",
-      "hash": "65057e1f46fe3d55"
-    },
-    {
-      "title": "Kryptobörse Coinbase erleidet Cyberangriff",
-      "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798386540.0,
-      "published_iso": "2026-12-27 15:49 UTC",
-      "summary": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.",
-      "hash": "c71d8e1356eac111",
-      "thumb": "/assets/thumbs/c71d8e1356eac111.jpg"
-    },
-    {
-      "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
-      "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798383840.0,
-      "published_iso": "2026-12-27 15:04 UTC",
-      "summary": "Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.",
-      "hash": "3ebc645383dc7ee1",
-      "thumb": "/assets/thumbs/3ebc645383dc7ee1.jpg"
-    },
-    {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798383758.0,
-      "published_iso": "2026-12-27 15:02 UTC",
-      "summary": "",
-      "hash": "deaa2c61c9908ecd",
-      "thumb": "/assets/thumbs/deaa2c61c9908ecd.jpg"
-    },
-    {
-      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
-      "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1798383602.0,
-      "published_iso": "2026-12-27 15:00 UTC",
-      "summary": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut...",
-      "hash": "711cf7f3c85b23f6"
-    },
-    {
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798383600.0,
-      "published_iso": "2026-12-27 15:00 UTC",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes...",
-      "hash": "2fcb514787470ca1",
-      "thumb": "/assets/thumbs/2fcb514787470ca1.webp"
-    },
-    {
-      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
-      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798382261.0,
-      "published_iso": "2026-12-27 14:37 UTC",
-      "summary": "With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even...",
-      "hash": "08d1c6b72bf1b302"
-    },
-    {
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798381680.0,
-      "published_iso": "2026-12-27 14:28 UTC",
-      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
-      "hash": "ea86476a5a75d100",
-      "thumb": "/assets/thumbs/ea86476a5a75d100.jpg"
-    },
-    {
-      "title": "40C3: Datenschutz könnte unter den Omnibus geraten",
-      "url": "https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798380900.0,
-      "published_iso": "2026-12-27 14:15 UTC",
-      "summary": "Der bekannte österreichische Datenschutzaktivist Max Schrems warnt beim Chaos Communication Congress vor heimlichem Aushöhlen der Datenschutzrechte.",
-      "hash": "0ba43f31480938c1",
-      "thumb": "/assets/thumbs/0ba43f31480938c1.png"
-    },
-    {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798380000.0,
-      "published_iso": "2026-12-27 14:00 UTC",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot...",
-      "hash": "7a33fa1f0d31b7bf",
-      "thumb": "/assets/thumbs/7a33fa1f0d31b7bf.jpg"
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798379458.0,
-      "published_iso": "2026-12-27 13:50 UTC",
-      "summary": "",
-      "hash": "dc60ce0ef1482f89",
-      "thumb": "/assets/thumbs/dc60ce0ef1482f89.png"
-    },
-    {
-      "title": "Parents claim 1 million Trump Accounts in a day after SpaceX gift",
-      "url": "https://thenextweb.com/news/trump-accounts-spacex-shares-1-million-claimed-one-day",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798378516.0,
-      "published_iso": "2026-12-27 13:35 UTC",
-      "summary": "Parents claimed a record one million Trump Accounts in a single day this week. The rush followed a gift of two SpaceX shares to every account that already had a parent behind it. More than 10 million...",
-      "hash": "e1c01c743b9c41fb",
-      "thumb": "/assets/thumbs/e1c01c743b9c41fb.jpg"
-    },
-    {
-      "title": "Actress behind AI avatar Emma says she licensed her face, not sold it",
-      "url": "https://thenextweb.com/news/emma-ai-avatar-actress-courtney-goffney-licence",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798377802.0,
-      "published_iso": "2026-12-27 13:23 UTC",
-      "summary": "The actress behind the viral AI avatar Emma licensed her face and voice to a startup, but set limits on what it can discuss. Courtney Goffney explained those limits in a Washington Post interview on...",
-      "hash": "a586cd93f99f4d10",
-      "thumb": "/assets/thumbs/a586cd93f99f4d10.jpg"
-    },
-    {
-      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798372800.0,
-      "published_iso": "2026-12-27 12:00 UTC",
-      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
-      "hash": "b405dc48fd3bfa19",
-      "thumb": "/assets/thumbs/b405dc48fd3bfa19.jpg"
-    },
-    {
-      "title": "How China’s EVs became an existential threat to the US",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798372800.0,
-      "published_iso": "2026-12-27 12:00 UTC",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's...",
-      "hash": "8f6a8caeaae5522c",
-      "thumb": "/assets/thumbs/8f6a8caeaae5522c.jpg"
-    },
-    {
-      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-      "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798371660.0,
-      "published_iso": "2026-12-27 11:41 UTC",
-      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry",
-      "hash": "ec19eb657301476a",
-      "thumb": "/assets/thumbs/ec19eb657301476a.jpg"
     }
   ]
 }
