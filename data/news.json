@@ -1,9 +1,221 @@
 {
-  "updated_at": "2026-12-29 02:56 UTC",
+  "updated_at": "2026-12-29 12:25 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798547040.0,
+      "published_iso": "2026-12-29 12:24 UTC",
+      "summary": "Don't think SaaSpocalypse. Think Excel macros, on steroids, for every conceivable workflow",
+      "hash": "5da159271e8964d4",
+      "thumb": "/assets/thumbs/5da159271e8964d4.jpg"
+    },
+    {
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798545600.0,
+      "published_iso": "2026-12-29 12:00 UTC",
+      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since...",
+      "hash": "b0a03eb6cb41adb4",
+      "thumb": "/assets/thumbs/b0a03eb6cb41adb4.jpg"
+    },
+    {
+      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+      "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798545600.0,
+      "published_iso": "2026-12-29 12:00 UTC",
+      "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
+      "hash": "af09af86f6c6c520",
+      "thumb": "/assets/thumbs/af09af86f6c6c520.jpg"
+    },
+    {
+      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+      "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798545600.0,
+      "published_iso": "2026-12-29 12:00 UTC",
+      "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
+      "hash": "4dbf7aa8462d8fc0",
+      "thumb": "/assets/thumbs/4dbf7aa8462d8fc0.jpg"
+    },
+    {
+      "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+      "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+      "source": "CNCF Blog",
+      "region": "Global",
+      "category": "cloud",
+      "published_ts": 1798545600.0,
+      "published_iso": "2026-12-29 12:00 UTC",
+      "summary": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that’s fine....",
+      "hash": "2188d424b14399a7",
+      "thumb": "/assets/thumbs/2188d424b14399a7.jpg"
+    },
+    {
+      "title": "Instagram head Mosseri says he got OpenAI’s IPO and the AI race wrong",
+      "url": "https://thenextweb.com/news/adam-mosseri-openai-ipo-ai-race-wrong-predictions",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798544803.0,
+      "published_iso": "2026-12-29 11:46 UTC",
+      "summary": "Instagram head Adam Mosseri expected OpenAI to be a public company by now. He also thought that one AI lab would stay ahead for most of 2026. Neither happened, he told Semafor. He says that the changing...",
+      "hash": "eef6fc0cd92ba10e"
+    },
+    {
+      "title": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
+      "url": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798544585.0,
+      "published_iso": "2026-12-29 11:43 UTC",
+      "summary": "MotorK, a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase...",
+      "hash": "900408b2c0b801c8",
+      "thumb": "/assets/thumbs/900408b2c0b801c8.jpg"
+    },
+    {
+      "title": "LinkedIn bans dating, but 22% of US workers in a survey have tried it",
+      "url": "https://thenextweb.com/news/linkedin-dating-survey-rules-zety",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798543883.0,
+      "published_iso": "2026-12-29 11:31 UTC",
+      "summary": "LinkedIn’s rules ban dating, but some people use it for that anyway. In a survey of 1,023 US employees by CV builder Zety, 22% said they had sent or answered a message on LinkedIn with romantic intent. One...",
+      "hash": "ad2f10af28bb0e93"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798542689.0,
+      "published_iso": "2026-12-29 11:11 UTC",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as...",
+      "hash": "5f7be6b405c87c77",
+      "thumb": "/assets/thumbs/5f7be6b405c87c77.jpg"
+    },
+    {
+      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798542000.0,
+      "published_iso": "2026-12-29 11:00 UTC",
+      "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF...",
+      "hash": "5d934c7f6ddba7ea",
+      "thumb": "/assets/thumbs/5d934c7f6ddba7ea.jpg"
+    },
+    {
+      "title": "Lite XL compiled into WebAssembly",
+      "url": "https://lite-xl.com/playground/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798541097.0,
+      "published_iso": "2026-12-29 10:44 UTC",
+      "summary": "",
+      "hash": "a5e099428a68f5a1"
+    },
+    {
+      "title": "Why is everyone excited to be unemployed?",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798539684.0,
+      "published_iso": "2026-12-29 10:21 UTC",
+      "summary": "",
+      "hash": "dd6aa03b54e9a226"
+    },
+    {
+      "title": "Can Europe’s cloud startups win public contracts in 2027?",
+      "url": "https://www.eu-startups.com/2026/12/can-europes-cloud-startups-win-public-contracts-in-2027/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798538451.0,
+      "published_iso": "2026-12-29 10:00 UTC",
+      "summary": "A first public contract can give a cloud startup a reference. The second order is the real test. If another public buyer can use the same product with less custom work, the startup has a stronger case for...",
+      "hash": "8211ee3fc82959b0",
+      "thumb": "/assets/thumbs/8211ee3fc82959b0.png"
+    },
+    {
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1798538400.0,
+      "published_iso": "2026-12-29 10:00 UTC",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years...",
+      "hash": "0007b482944c25e4",
+      "thumb": "/assets/thumbs/0007b482944c25e4.jpg"
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1798538400.0,
+      "published_iso": "2026-12-29 10:00 UTC",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over...",
+      "hash": "3c17f70106ddce43",
+      "thumb": "/assets/thumbs/3c17f70106ddce43.jpg"
+    },
+    {
+      "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+      "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798536480.0,
+      "published_iso": "2026-12-29 09:28 UTC",
+      "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies",
+      "hash": "ba82cc8019332904",
+      "thumb": "/assets/thumbs/ba82cc8019332904.jpg"
+    },
+    {
+      "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+      "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798524180.0,
+      "published_iso": "2026-12-29 06:03 UTC",
+      "summary": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster...",
+      "hash": "314e03df830f1975",
+      "thumb": "/assets/thumbs/314e03df830f1975.jpg"
+    },
+    {
+      "title": "The most active acquirers of European startups in 2026",
+      "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798520438.0,
+      "published_iso": "2026-12-29 05:00 UTC",
+      "summary": "",
+      "hash": "1106625ba7905513",
+      "thumb": "/assets/thumbs/1106625ba7905513.png"
+    },
     {
       "title": "The recovery of the Morris Worm's original source code, after 38 years",
       "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
@@ -28,6 +240,18 @@
       "thumb": "/assets/thumbs/d5a70438adf644d0.png"
     },
     {
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798507804.0,
+      "published_iso": "2026-12-29 01:30 UTC",
+      "summary": "",
+      "hash": "92df4471a4f9598b",
+      "thumb": "/assets/thumbs/92df4471a4f9598b.png"
+    },
+    {
       "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
       "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
       "source": "The Register",
@@ -38,6 +262,18 @@
       "summary": "How many ineligible services fit on the head of a pin?",
       "hash": "e2faa8532b104dac",
       "thumb": "/assets/thumbs/e2faa8532b104dac.jpg"
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798507133.0,
+      "published_iso": "2026-12-29 01:18 UTC",
+      "summary": "",
+      "hash": "e348331de84c7c66",
+      "thumb": "/assets/thumbs/e348331de84c7c66.png"
     },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -87,6 +323,18 @@
       "thumb": "/assets/thumbs/f1ea883f120616cf.webp"
     },
     {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798493077.0,
+      "published_iso": "2026-12-28 21:24 UTC",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export...",
+      "hash": "c5b4fb10fdeec4f7",
+      "thumb": "/assets/thumbs/c5b4fb10fdeec4f7.webp"
+    },
+    {
       "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
       "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
       "source": "The Next Web",
@@ -95,7 +343,8 @@
       "published_ts": 1798491553.0,
       "published_iso": "2026-12-28 20:59 UTC",
       "summary": "Codex Cloud can now build iPhone and iPad apps and show a live, interactive preview in the browser without Xcode, according to an OpenAI support page reported by Digital Trends. It is open to ChatGPT Plus...",
-      "hash": "2aa2c609efc7bada"
+      "hash": "2aa2c609efc7bada",
+      "thumb": "/assets/thumbs/2aa2c609efc7bada.jpg"
     },
     {
       "title": "Reflection says its Beam model now runs on half the Nvidia GPUs",
@@ -106,7 +355,8 @@
       "published_ts": 1798490663.0,
       "published_iso": "2026-12-28 20:44 UTC",
       "summary": "Reflection AI says FP8 and NVFP4 versions of its 501B open-weight Beam model serve the full 1M-token context on four Nvidia B300 GPUs instead of eight, keeping about 99% of benchmark scores. Its DFlash2...",
-      "hash": "07de0cab1d861f9c"
+      "hash": "07de0cab1d861f9c",
+      "thumb": "/assets/thumbs/07de0cab1d861f9c.jpg"
     },
     {
       "title": "Fraude – Anthropic Wall of Shame",
@@ -130,6 +380,18 @@
       "summary": "",
       "hash": "0032b46613aaad4d",
       "thumb": "/assets/thumbs/0032b46613aaad4d.png"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798489981.0,
+      "published_iso": "2026-12-28 20:33 UTC",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "hash": "20ef8f16fc8bf761",
+      "thumb": "/assets/thumbs/20ef8f16fc8bf761.webp"
     },
     {
       "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
@@ -445,263 +707,6 @@
       "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
       "hash": "ef8ec742d78d6dd3",
       "thumb": "/assets/thumbs/ef8ec742d78d6dd3.jpg"
-    },
-    {
-      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798459200.0,
-      "published_iso": "2026-12-28 12:00 UTC",
-      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
-      "hash": "0df7a628648d5229"
-    },
-    {
-      "title": "The 6 Best Laptops for Battery Life",
-      "url": "https://www.wired.com/story/best-laptops-for-battery-life/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798459200.0,
-      "published_iso": "2026-12-28 12:00 UTC",
-      "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
-      "hash": "86d332c27d5b0adb",
-      "thumb": "/assets/thumbs/86d332c27d5b0adb.jpg"
-    },
-    {
-      "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
-      "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1798459200.0,
-      "published_iso": "2026-12-28 12:00 UTC",
-      "summary": "Platform teams run AI models on shared Kubernetes clusters. With the Gateway API Inference Extension, a team routes traffic to a model the same way it routes traffic to any other backend: an HTTPRoute...",
-      "hash": "c7c3a3f9dd3e9f76",
-      "thumb": "/assets/thumbs/c7c3a3f9dd3e9f76.jpg"
-    },
-    {
-      "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-      "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798459200.0,
-      "published_iso": "2026-12-28 12:00 UTC",
-      "summary": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or...",
-      "hash": "a7ff62aa630c95cc",
-      "thumb": "/assets/thumbs/a7ff62aa630c95cc.jpg"
-    },
-    {
-      "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
-      "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798458120.0,
-      "published_iso": "2026-12-28 11:42 UTC",
-      "summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
-      "hash": "4ed1dfbf386c4b30",
-      "thumb": "/assets/thumbs/4ed1dfbf386c4b30.jpg"
-    },
-    {
-      "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
-      "url": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798457940.0,
-      "published_iso": "2026-12-28 11:39 UTC",
-      "summary": "Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interaction can help people...",
-      "hash": "771600e548d0ba0d"
-    },
-    {
-      "title": "OPINION: Customers who love you aren’t proof of product-market fit",
-      "url": "https://www.eu-startups.com/2026/12/opinion-customers-who-love-you-arent-proof-of-product-market-fit/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798452022.0,
-      "published_iso": "2026-12-28 10:00 UTC",
-      "summary": "PhonePe’s founders thought they knew who would use their app: Flipkart’s shoppers. They were wrong. What took off was people sending money to one another. A validated problem, enthusiastic interest or even...",
-      "hash": "a285a2ffc59a9d93",
-      "thumb": "/assets/thumbs/a285a2ffc59a9d93.png"
-    },
-    {
-      "title": "This invisible light could make indoor air safer",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1798452000.0,
-      "published_iso": "2026-12-28 10:00 UTC",
-      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry...",
-      "hash": "96de70943807ba4f",
-      "thumb": "/assets/thumbs/96de70943807ba4f.jpg"
-    },
-    {
-      "title": "What’s next in space for 2027",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1798452000.0,
-      "published_iso": "2026-12-28 10:00 UTC",
-      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more...",
-      "hash": "a2133789e3417346",
-      "thumb": "/assets/thumbs/a2133789e3417346.jpg"
-    },
-    {
-      "title": "Malmö-based Crowdster raises €1.68 million to take its real estate crowdlending platform across Europe",
-      "url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798446905.0,
-      "published_iso": "2026-12-28 08:35 UTC",
-      "summary": "Crowdster.eu, a Malmö-based crowdlending platform that finances real estate developments, has raised €1.68 million (SEK 19 million) in pre-Seed funding. In a statement, the company did not name the...",
-      "hash": "982ef9491cd38f1d",
-      "thumb": "/assets/thumbs/982ef9491cd38f1d.jpg"
-    },
-    {
-      "title": "40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
-      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798443720.0,
-      "published_iso": "2026-12-28 07:42 UTC",
-      "summary": "Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.",
-      "hash": "ff1e64264cd5930f",
-      "thumb": "/assets/thumbs/ff1e64264cd5930f.png"
-    },
-    {
-      "title": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
-      "url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798443354.0,
-      "published_iso": "2026-12-28 07:35 UTC",
-      "summary": "SomebodyMakeIt, an Oslo-based AI-powered platform that connects brands with producers and sales partners, has raised €570K (over NOK 6 million) in total funding. According to the company, the funding came...",
-      "hash": "788f99d499427289"
-    },
-    {
-      "title": "30 years on Linux, and where I'm going from there",
-      "url": "https://chronicles.mad-scientist.club/tales/xxx/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798434159.0,
-      "published_iso": "2026-12-28 05:02 UTC",
-      "summary": "",
-      "hash": "72e96677462cc08b"
-    },
-    {
-      "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
-      "url": "https://cargo-portable.netlify.app/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798429323.0,
-      "published_iso": "2026-12-28 03:42 UTC",
-      "summary": "",
-      "hash": "460041bdf1469591"
-    },
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798425135.0,
-      "published_iso": "2026-12-28 02:32 UTC",
-      "summary": "",
-      "hash": "35cba165aeed50bd"
-    },
-    {
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798419404.0,
-      "published_iso": "2026-12-28 00:56 UTC",
-      "summary": "",
-      "hash": "7b2aa7f00714396a"
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798409700.0,
-      "published_iso": "2026-12-27 22:15 UTC",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "hash": "7f526381658765fe",
-      "thumb": "/assets/thumbs/7f526381658765fe.webp"
-    },
-    {
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798408800.0,
-      "published_iso": "2026-12-27 22:00 UTC",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "hash": "aa29e6230b60c93f",
-      "thumb": "/assets/thumbs/aa29e6230b60c93f.webp"
-    },
-    {
-      "title": "Trump asks if he can stop federal contractors offshoring office jobs",
-      "url": "https://thenextweb.com/news/white-collar-offshoring-trump-memo-federal-contractors",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798403289.0,
-      "published_iso": "2026-12-27 20:28 UTC",
-      "summary": "US President Donald Trump has ordered a study of white-collar offshoring, when companies move office jobs abroad. He also wants to know if he can stop federal contractors from doing it. His memorandum...",
-      "hash": "673da431a3a3e7ce",
-      "thumb": "/assets/thumbs/673da431a3a3e7ce.jpg"
-    },
-    {
-      "title": "Claude Code’s creator hasn’t read every code change ‘in a while’",
-      "url": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798402227.0,
-      "published_iso": "2026-12-27 20:10 UTC",
-      "summary": "Boris Cherny, who created Anthropic’s AI coding tool Claude Code, has not read every code change himself “in a while”. He said so in a reply on X on 23 December, after a user asked if he still did. The...",
-      "hash": "ff0cd3dd5a820e21",
-      "thumb": "/assets/thumbs/ff0cd3dd5a820e21.jpg"
-    },
-    {
-      "title": "Vodafone UK says a breach may have exposed some customers’ bank details",
-      "url": "https://thenextweb.com/news/vodafone-uk-data-breach-bank-details-customers",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798402215.0,
-      "published_iso": "2026-12-27 20:10 UTC",
-      "summary": "Vodafone UK has told fewer than 25,000 customers that someone got into its systems and accessed information about them. For some, the Vodafone data breach may include their bank account number and sort...",
-      "hash": "a8b888bcfafc3524",
-      "thumb": "/assets/thumbs/a8b888bcfafc3524.jpg"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798399942.0,
-      "published_iso": "2026-12-27 19:32 UTC",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "hash": "20ffc8394e1413d4",
-      "thumb": "/assets/thumbs/20ffc8394e1413d4.webp"
     }
   ]
 }
