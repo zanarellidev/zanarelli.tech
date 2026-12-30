@@ -1,9 +1,147 @@
 {
-  "updated_at": "2026-12-29 22:12 UTC",
+  "updated_at": "2026-12-30 06:09 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "String operations are evil (2025)",
+      "url": "https://boppreh.com/strings",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798600837.0,
+      "published_iso": "2026-12-30 03:20 UTC",
+      "summary": "",
+      "hash": "7ab920b4c6830913",
+      "thumb": "/assets/thumbs/7ab920b4c6830913.png"
+    },
+    {
+      "title": "File descriptors with strings attached",
+      "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798596501.0,
+      "published_iso": "2026-12-30 02:08 UTC",
+      "summary": "",
+      "hash": "1e06b8be6f33beee"
+    },
+    {
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798592968.0,
+      "published_iso": "2026-12-30 01:09 UTC",
+      "summary": "",
+      "hash": "c990b185b83d553e"
+    },
+    {
+      "title": "IBM joins California’s push to train students in quantum computing",
+      "url": "https://thenextweb.com/news/ibm-california-quantum-training-students",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798589084.0,
+      "published_iso": "2026-12-30 00:04 UTC",
+      "summary": "IBM will help to train about 410 students in quantum software through two California projects, led by UCLA and Cal State Long Beach. Each gets $100,000 from a $5M state programme. California also plans a...",
+      "hash": "1ef832df02995e84"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798588946.0,
+      "published_iso": "2026-12-30 00:02 UTC",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "hash": "307960b2b7004a75",
+      "thumb": "/assets/thumbs/307960b2b7004a75.webp"
+    },
+    {
+      "title": "BYD beats its highway charging goal in China with 3,000 stations",
+      "url": "https://thenextweb.com/news/byd-3000-highway-fast-charging-stations",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798588002.0,
+      "published_iso": "2026-12-29 23:46 UTC",
+      "summary": "BYD has opened its 3,000th fast-charging station on China’s highways, 50% more than it planned for 2026. It wants 3,000 more next year and near-full coverage of highway service areas by the end of 2027. It...",
+      "hash": "fa246f9093d558df"
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798587218.0,
+      "published_iso": "2026-12-29 23:33 UTC",
+      "summary": "",
+      "hash": "a6403cf264777842"
+    },
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798586685.0,
+      "published_iso": "2026-12-29 23:24 UTC",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied...",
+      "hash": "86f0d9a90acb306d",
+      "thumb": "/assets/thumbs/86f0d9a90acb306d.jpg"
+    },
+    {
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798586670.0,
+      "published_iso": "2026-12-29 23:24 UTC",
+      "summary": "The FBI is reportedly on the case",
+      "hash": "4b47b9fd497a9b24",
+      "thumb": "/assets/thumbs/4b47b9fd497a9b24.jpg"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798586636.0,
+      "published_iso": "2026-12-29 23:23 UTC",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "hash": "38c697830291ac26",
+      "thumb": "/assets/thumbs/38c697830291ac26.webp"
+    },
+    {
+      "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+      "url": "https://thenewstack.io/vercel-sdk-event-loop/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798584945.0,
+      "published_iso": "2026-12-29 22:55 UTC",
+      "summary": "Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request",
+      "hash": "19bbf46a3c81a75e"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798584281.0,
+      "published_iso": "2026-12-29 22:44 UTC",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some...",
+      "hash": "1e753c59111cefed",
+      "thumb": "/assets/thumbs/1e753c59111cefed.jpg"
+    },
     {
       "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
       "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
@@ -25,7 +163,8 @@
       "published_ts": 1798577459.0,
       "published_iso": "2026-12-29 20:50 UTC",
       "summary": "Xpeng’s chief executive, He Xiaopeng, expects humanoid robots to earn more profit than its cars within three to four years, a shorter timeline than he gave a month ago. Mass production of the Iron robot...",
-      "hash": "201e297a496bca0b"
+      "hash": "201e297a496bca0b",
+      "thumb": "/assets/thumbs/201e297a496bca0b.jpg"
     },
     {
       "title": "glibc local privilege escalation bug",
@@ -48,7 +187,8 @@
       "published_ts": 1798575726.0,
       "published_iso": "2026-12-29 20:22 UTC",
       "summary": "During preparations for the 2024 US presidential election, a national television network in New York connected two studios in real time to create one continuous virtual space. Ajinkya, a technical account...",
-      "hash": "31a0cc0effdd3e8a"
+      "hash": "31a0cc0effdd3e8a",
+      "thumb": "/assets/thumbs/31a0cc0effdd3e8a.jpg"
     },
     {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -85,6 +225,18 @@
       "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small...",
       "hash": "81ccd875881b567f",
       "thumb": "/assets/thumbs/81ccd875881b567f.webp"
+    },
+    {
+      "title": "Teen Mentors Open the Door to STEM Research",
+      "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1798570803.0,
+      "published_iso": "2026-12-29 19:00 UTC",
+      "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research...",
+      "hash": "5b414dbcd1b9d1ba",
+      "thumb": "/assets/thumbs/5b414dbcd1b9d1ba.jpg"
     },
     {
       "title": "Why Anthropic is a bad company",
@@ -155,6 +307,17 @@
       "summary": "",
       "hash": "f9d8574a8dc56ba4",
       "thumb": "/assets/thumbs/f9d8574a8dc56ba4.png"
+    },
+    {
+      "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+      "url": "https://thenewstack.io/claude-opus-vs-fable/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798561800.0,
+      "published_iso": "2026-12-29 16:30 UTC",
+      "summary": "Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though",
+      "hash": "a549470ed298112b"
     },
     {
       "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
@@ -545,171 +708,6 @@
       "summary": "How many ineligible services fit on the head of a pin?",
       "hash": "e2faa8532b104dac",
       "thumb": "/assets/thumbs/e2faa8532b104dac.jpg"
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798507133.0,
-      "published_iso": "2026-12-29 01:18 UTC",
-      "summary": "",
-      "hash": "e348331de84c7c66",
-      "thumb": "/assets/thumbs/e348331de84c7c66.png"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798497028.0,
-      "published_iso": "2026-12-28 22:30 UTC",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "hash": "758f553da310a2db",
-      "thumb": "/assets/thumbs/758f553da310a2db.webp"
-    },
-    {
-      "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
-      "url": "https://thenewstack.io/claude-generated-ci-checks/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798496309.0,
-      "published_iso": "2026-12-28 22:18 UTC",
-      "summary": "Claude Code creator Boris Cherny prompted Claude to review a project’s entire bug history and to write CI checks that",
-      "hash": "8e443cc0b562a631"
-    },
-    {
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798495389.0,
-      "published_iso": "2026-12-28 22:03 UTC",
-      "summary": "The Claudefather is watching",
-      "hash": "e5ab1b481c7352a3",
-      "thumb": "/assets/thumbs/e5ab1b481c7352a3.jpg"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798493220.0,
-      "published_iso": "2026-12-28 21:27 UTC",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "hash": "f1ea883f120616cf",
-      "thumb": "/assets/thumbs/f1ea883f120616cf.webp"
-    },
-    {
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798493077.0,
-      "published_iso": "2026-12-28 21:24 UTC",
-      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export...",
-      "hash": "c5b4fb10fdeec4f7",
-      "thumb": "/assets/thumbs/c5b4fb10fdeec4f7.webp"
-    },
-    {
-      "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
-      "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798491553.0,
-      "published_iso": "2026-12-28 20:59 UTC",
-      "summary": "Codex Cloud can now build iPhone and iPad apps and show a live, interactive preview in the browser without Xcode, according to an OpenAI support page reported by Digital Trends. It is open to ChatGPT Plus...",
-      "hash": "2aa2c609efc7bada",
-      "thumb": "/assets/thumbs/2aa2c609efc7bada.jpg"
-    },
-    {
-      "title": "Reflection says its Beam model now runs on half the Nvidia GPUs",
-      "url": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798490663.0,
-      "published_iso": "2026-12-28 20:44 UTC",
-      "summary": "Reflection AI says FP8 and NVFP4 versions of its 501B open-weight Beam model serve the full 1M-token context on four Nvidia B300 GPUs instead of eight, keeping about 99% of benchmark scores. Its DFlash2...",
-      "hash": "07de0cab1d861f9c",
-      "thumb": "/assets/thumbs/07de0cab1d861f9c.jpg"
-    },
-    {
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798490397.0,
-      "published_iso": "2026-12-28 20:39 UTC",
-      "summary": "",
-      "hash": "d239eb6b93635310"
-    },
-    {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798490216.0,
-      "published_iso": "2026-12-28 20:36 UTC",
-      "summary": "",
-      "hash": "0032b46613aaad4d",
-      "thumb": "/assets/thumbs/0032b46613aaad4d.png"
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798489981.0,
-      "published_iso": "2026-12-28 20:33 UTC",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "hash": "20ef8f16fc8bf761",
-      "thumb": "/assets/thumbs/20ef8f16fc8bf761.webp"
-    },
-    {
-      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
-      "source": "Wired",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798488703.0,
-      "published_iso": "2026-12-28 20:11 UTC",
-      "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
-      "hash": "778834c5c7c9d321",
-      "thumb": "/assets/thumbs/778834c5c7c9d321.jpg"
-    },
-    {
-      "title": "A pause for man-pages maintenance",
-      "url": "https://lwn.net/Articles/1116771/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1798488542.0,
-      "published_iso": "2026-12-28 20:09 UTC",
-      "summary": "Alejandro Colomar, the maintainer of the Linux man pages (among other things), has let it be known that support for this work has dried up. I'm sorry, but I cannot sustain this work economically any more...",
-      "hash": "bc2dfb89dc0e86c4"
-    },
-    {
-      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798484400.0,
-      "published_iso": "2026-12-28 19:00 UTC",
-      "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the...",
-      "hash": "e81c11d02220deee",
-      "thumb": "/assets/thumbs/e81c11d02220deee.jpg"
     }
   ]
 }
