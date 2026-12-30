@@ -1,9 +1,170 @@
 {
-  "updated_at": "2026-12-30 16:40 UTC",
+  "updated_at": "2026-12-30 22:01 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+      "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+      "source": "CNCF Blog",
+      "region": "Global",
+      "category": "cloud",
+      "published_ts": 1798667128.0,
+      "published_iso": "2026-12-30 21:45 UTC",
+      "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
+      "hash": "839b0620ebb16323",
+      "thumb": "/assets/thumbs/839b0620ebb16323.jpg"
+    },
+    {
+      "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+      "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798661771.0,
+      "published_iso": "2026-12-30 20:16 UTC",
+      "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with",
+      "hash": "538c496c7d32e684"
+    },
+    {
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798661543.0,
+      "published_iso": "2026-12-30 20:12 UTC",
+      "summary": "",
+      "hash": "5caebb96f7eb1f69"
+    },
+    {
+      "title": "Sleep tracking is moving off the wrist and into the smart bed",
+      "url": "https://thenextweb.com/news/smart-bed-sleep-tracking-without-wearable",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798661130.0,
+      "published_iso": "2026-12-30 20:05 UTC",
+      "summary": "Rock Health’s survey of 8,000 US adults, published June 1, 2026, puts wearable ownership at 46%, up from 13% in 2015, and finds that adoption growth has plateaued. Only 26% of owners use theirs to track...",
+      "hash": "189976cb20e855fb"
+    },
+    {
+      "title": "Break or die",
+      "url": "https://fzakaria.com/2026/12/30/break-or-die",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798660863.0,
+      "published_iso": "2026-12-30 20:01 UTC",
+      "summary": "",
+      "hash": "5733ae42aeb22fc1"
+    },
+    {
+      "title": "Europe’s AI champions are scaling without going public",
+      "url": "https://thenextweb.com/news/europe-ai-champions-private-secondary-market",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798660247.0,
+      "published_iso": "2026-12-30 19:50 UTC",
+      "summary": "For years, the European tech debate has followed a familiar script. Startups here grow up, run out of local capital, then either sell to an American acquirer or list too late, too small or not at all...",
+      "hash": "2ec8120591b87946"
+    },
+    {
+      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+      "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1798657020.0,
+      "published_iso": "2026-12-30 18:57 UTC",
+      "summary": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
+      "hash": "95b4830d11250586",
+      "thumb": "/assets/thumbs/95b4830d11250586.png"
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798656586.0,
+      "published_iso": "2026-12-30 18:49 UTC",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "hash": "3f0ce73a63cb448a",
+      "thumb": "/assets/thumbs/3f0ce73a63cb448a.webp"
+    },
+    {
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798655125.0,
+      "published_iso": "2026-12-30 18:25 UTC",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like...",
+      "hash": "222bf6488e27452e",
+      "thumb": "/assets/thumbs/222bf6488e27452e.jpg"
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798654174.0,
+      "published_iso": "2026-12-30 18:09 UTC",
+      "summary": "",
+      "hash": "45196804f947b137"
+    },
+    {
+      "title": "Fonts can do WHAT?",
+      "url": "https://techiavellian.com/fonts-can-do-what/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798652307.0,
+      "published_iso": "2026-12-30 17:38 UTC",
+      "summary": "",
+      "hash": "933234ac6ae25b81",
+      "thumb": "/assets/thumbs/933234ac6ae25b81.png"
+    },
+    {
+      "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+      "url": "https://thenewstack.io/telegram-tinyasr-apache-license/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798651092.0,
+      "published_iso": "2026-12-30 17:18 UTC",
+      "summary": "In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram’s speech recognition library maintainer",
+      "hash": "5656766fb5c322b4"
+    },
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798650300.0,
+      "published_iso": "2026-12-30 17:05 UTC",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "hash": "f356e9c9ed6aded3",
+      "thumb": "/assets/thumbs/f356e9c9ed6aded3.webp"
+    },
+    {
+      "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+      "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798650000.0,
+      "published_iso": "2026-12-30 17:00 UTC",
+      "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor...",
+      "hash": "2f62d388bb100dce",
+      "thumb": "/assets/thumbs/2f62d388bb100dce.jpg"
+    },
     {
       "title": "Trump was wary of hurting Nvidia’s sales after spy warning, NYT reports",
       "url": "https://thenextweb.com/news/trump-nvidia-spy-warning-megaspeed-nyt",
@@ -13,7 +174,8 @@
       "published_ts": 1798648083.0,
       "published_iso": "2026-12-30 16:28 UTC",
       "summary": "US President Donald Trump took no action when officials warned him about a suspected Chinese spy who was close to Nvidia’s chief executive, The New York Times reported on Wednesday. Above all, he was wary...",
-      "hash": "ddf68e3dd2b1381c"
+      "hash": "ddf68e3dd2b1381c",
+      "thumb": "/assets/thumbs/ddf68e3dd2b1381c.jpg"
     },
     {
       "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
@@ -157,6 +319,18 @@
       "hash": "abd267aa1f9403e1"
     },
     {
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1798642803.0,
+      "published_iso": "2026-12-30 15:00 UTC",
+      "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion...",
+      "hash": "d02c76042aeec2e7",
+      "thumb": "/assets/thumbs/d02c76042aeec2e7.png"
+    },
+    {
       "title": "[$] Paperless-ngx: a document-management system",
       "url": "https://lwn.net/Articles/1107829/",
       "source": "LWN.net",
@@ -178,6 +352,18 @@
       "summary": "Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend...",
       "hash": "0976f4ea76e9e148",
       "thumb": "/assets/thumbs/0976f4ea76e9e148.jpg"
+    },
+    {
+      "title": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1798641840.0,
+      "published_iso": "2026-12-30 14:44 UTC",
+      "summary": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.",
+      "hash": "7a0f9a4aa6c18198",
+      "thumb": "/assets/thumbs/7a0f9a4aa6c18198.jpg"
     },
     {
       "title": "Airport departure board has lost the GPS plot",
@@ -212,7 +398,8 @@
       "published_ts": 1798640414.0,
       "published_iso": "2026-12-30 14:20 UTC",
       "summary": "French Prime Minister Sébastien Lecornu has told the public to expect more temporary shutdowns of online public services, as cyberattacks on the country surge. He posted the warning on X on Wednesday...",
-      "hash": "4cfe95703a332510"
+      "hash": "4cfe95703a332510",
+      "thumb": "/assets/thumbs/4cfe95703a332510.jpg"
     },
     {
       "title": "London meetup - 24th Jan 2027",
@@ -224,6 +411,18 @@
       "published_iso": "2026-12-30 14:19 UTC",
       "summary": "Pub Address: The Counting House, 50 Cornhill, London, EC3V 3PD Date: Sunday 24th January 2027. Time: 2pm. Please do send me a direct message if you want to be added to the London Lobsters Signal group.",
       "hash": "7c204af60e069291"
+    },
+    {
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798639200.0,
+      "published_iso": "2026-12-30 14:00 UTC",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with...",
+      "hash": "ad66a668ea4722ba",
+      "thumb": "/assets/thumbs/ad66a668ea4722ba.jpg"
     },
     {
       "title": "Three stable kernels for Wednesday",
@@ -249,6 +448,17 @@
       "thumb": "/assets/thumbs/2895f0abf92eff17.png"
     },
     {
+      "title": "Security updates for Wednesday",
+      "url": "https://lwn.net/Articles/1117027/",
+      "source": "LWN.net",
+      "region": "EUA/Europa",
+      "category": "systems",
+      "published_ts": 1798638641.0,
+      "published_iso": "2026-12-30 13:50 UTC",
+      "summary": "Security updates have been issued by Debian (exim4, ruby-mustache, and samba), Fedora (baresip, buildstream, libdigidocpp, libre, perl-Cache-Cache, proftpd, prometheus-podman-exporter, prosody, qdigidoc...",
+      "hash": "2cd4f79ac885faa0"
+    },
+    {
       "title": "“I could not ship something that I would not be willing myself to stand behind,” says Gui Wainwright, co-founder and CEO of Occam Industries",
       "url": "https://www.eu-startups.com/2026/12/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-myself-to-stand-behind-says-gui-wainwright-co-founder-and-ceo-of-occam-industries/",
       "source": "EU-Startups",
@@ -258,6 +468,28 @@
       "published_iso": "2026-12-30 13:32 UTC",
       "summary": "Key points: Frontline testing reveals requirements no office environment can: value and utility are judged instantly, with no grading on a scale. A conversation with Sir Alex Younger reframed the mission...",
       "hash": "55c53d0e2cf92616"
+    },
+    {
+      "title": "Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories",
+      "url": "https://www.eu-startups.com/2026/12/germanys-hyting-secures-e1-14-million-eu-grant-to-bring-flameless-hydrogen-heating-to-factories/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798634414.0,
+      "published_iso": "2026-12-30 12:40 UTC",
+      "summary": "HYTING, a Wiesbaden-based hydrogen heating technology startup, has secured €1.14 million from the European Regional Development Fund (ERDF) for ProSYS, its €2.93 million development programme to...",
+      "hash": "dace9b47dd478d63"
+    },
+    {
+      "title": "Italy’s Space Factory raises €2.4 million to develop its satellite programme",
+      "url": "https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798630284.0,
+      "published_iso": "2026-12-30 11:31 UTC",
+      "summary": "Naples-based SpaceTech company Space Factory, which specialises in atmospheric reentry technologies and preclinical experimentation in microgravity, has completed the first close of a €2.4 million capital...",
+      "hash": "2cecaab6b8f31d15"
     },
     {
       "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
@@ -284,6 +516,28 @@
       "thumb": "/assets/thumbs/2d6a90e017770100.jpg"
     },
     {
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798628400.0,
+      "published_iso": "2026-12-30 11:00 UTC",
+      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "hash": "95d7298a51e52ba6"
+    },
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798628400.0,
+      "published_iso": "2026-12-30 11:00 UTC",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "hash": "53c01cd0dc2baef2"
+    },
+    {
       "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
       "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
@@ -308,6 +562,17 @@
       "thumb": "/assets/thumbs/54e380685f014aa0.png"
     },
     {
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1798624800.0,
+      "published_iso": "2026-12-30 10:00 UTC",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join...",
+      "hash": "d63ff02887b045ec"
+    },
+    {
       "title": "Job titles of the future: Neural implant trainer",
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
       "source": "MIT Tech Review",
@@ -330,6 +595,17 @@
       "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress...",
       "hash": "33d2912f81c07753",
       "thumb": "/assets/thumbs/33d2912f81c07753.jpg"
+    },
+    {
+      "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
+      "url": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798621200.0,
+      "published_iso": "2026-12-30 09:00 UTC",
+      "summary": "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct...",
+      "hash": "15bffd07f29a6540"
     },
     {
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
@@ -423,290 +699,6 @@
       "published_iso": "2026-12-29 23:33 UTC",
       "summary": "",
       "hash": "a6403cf264777842"
-    },
-    {
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798586685.0,
-      "published_iso": "2026-12-29 23:24 UTC",
-      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied...",
-      "hash": "86f0d9a90acb306d",
-      "thumb": "/assets/thumbs/86f0d9a90acb306d.jpg"
-    },
-    {
-      "title": "Google cries thief as attacker steals code from two AI models",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798586670.0,
-      "published_iso": "2026-12-29 23:24 UTC",
-      "summary": "The FBI is reportedly on the case",
-      "hash": "4b47b9fd497a9b24",
-      "thumb": "/assets/thumbs/4b47b9fd497a9b24.jpg"
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798586636.0,
-      "published_iso": "2026-12-29 23:23 UTC",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "hash": "38c697830291ac26",
-      "thumb": "/assets/thumbs/38c697830291ac26.webp"
-    },
-    {
-      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
-      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1798585776.0,
-      "published_iso": "2026-12-29 23:09 UTC",
-      "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect...",
-      "hash": "640ce6d647bc0db8",
-      "thumb": "/assets/thumbs/640ce6d647bc0db8.jpg"
-    },
-    {
-      "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
-      "url": "https://thenewstack.io/vercel-sdk-event-loop/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798584945.0,
-      "published_iso": "2026-12-29 22:55 UTC",
-      "summary": "Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request",
-      "hash": "19bbf46a3c81a75e"
-    },
-    {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798584281.0,
-      "published_iso": "2026-12-29 22:44 UTC",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some...",
-      "hash": "1e753c59111cefed",
-      "thumb": "/assets/thumbs/1e753c59111cefed.jpg"
-    },
-    {
-      "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
-      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798579620.0,
-      "published_iso": "2026-12-29 21:27 UTC",
-      "summary": "",
-      "hash": "16941072caf1af6b",
-      "thumb": "/assets/thumbs/16941072caf1af6b.jpg"
-    },
-    {
-      "title": "Xpeng expects its robots to out-earn its cars in three to four years",
-      "url": "https://thenextweb.com/news/xpeng-humanoid-robots-profit-cars-forecast",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798577459.0,
-      "published_iso": "2026-12-29 20:50 UTC",
-      "summary": "Xpeng’s chief executive, He Xiaopeng, expects humanoid robots to earn more profit than its cars within three to four years, a shorter timeline than he gave a month ago. Mass production of the Iron robot...",
-      "hash": "201e297a496bca0b",
-      "thumb": "/assets/thumbs/201e297a496bca0b.jpg"
-    },
-    {
-      "title": "glibc local privilege escalation bug",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798576895.0,
-      "published_iso": "2026-12-29 20:41 UTC",
-      "summary": "",
-      "hash": "124e652b244193b5",
-      "thumb": "/assets/thumbs/124e652b244193b5.png"
-    },
-    {
-      "title": "Bringing virtual production to live television",
-      "url": "https://thenextweb.com/news/ajinkya-hukerikar-virtual-production-live-television",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798575726.0,
-      "published_iso": "2026-12-29 20:22 UTC",
-      "summary": "During preparations for the 2024 US presidential election, a national television network in New York connected two studios in real time to create one continuous virtual space. Ajinkya, a technical account...",
-      "hash": "31a0cc0effdd3e8a",
-      "thumb": "/assets/thumbs/31a0cc0effdd3e8a.jpg"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798575300.0,
-      "published_iso": "2026-12-29 20:15 UTC",
-      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "hash": "05ae997afa853400",
-      "thumb": "/assets/thumbs/05ae997afa853400.webp"
-    },
-    {
-      "title": "AI-free Haiku OS seeing lots of AI-related activity",
-      "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798574337.0,
-      "published_iso": "2026-12-29 19:58 UTC",
-      "summary": "Plus it has a whole new family of LLM-assisted forks",
-      "hash": "dd9c8d55f35a67d2",
-      "thumb": "/assets/thumbs/dd9c8d55f35a67d2.jpg"
-    },
-    {
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798573470.0,
-      "published_iso": "2026-12-29 19:44 UTC",
-      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small...",
-      "hash": "81ccd875881b567f",
-      "thumb": "/assets/thumbs/81ccd875881b567f.webp"
-    },
-    {
-      "title": "Teen Mentors Open the Door to STEM Research",
-      "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1798570803.0,
-      "published_iso": "2026-12-29 19:00 UTC",
-      "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research...",
-      "hash": "5b414dbcd1b9d1ba",
-      "thumb": "/assets/thumbs/5b414dbcd1b9d1ba.jpg"
-    },
-    {
-      "title": "Why Anthropic is a bad company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798569308.0,
-      "published_iso": "2026-12-29 18:35 UTC",
-      "summary": "",
-      "hash": "ce2ffe5e2601e0ab",
-      "thumb": "/assets/thumbs/ce2ffe5e2601e0ab.jpg"
-    },
-    {
-      "title": "QCon AI New York 2026: The Future of the Engineering Org",
-      "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798567560.0,
-      "published_iso": "2026-12-29 18:06 UTC",
-      "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and...",
-      "hash": "b56df14ea53ca64e",
-      "thumb": "/assets/thumbs/b56df14ea53ca64e.jpg"
-    },
-    {
-      "title": "Should you still roll your own AI SRE?",
-      "url": "https://thenewstack.io/diy-ai-sre-limits/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798565297.0,
-      "published_iso": "2026-12-29 17:28 UTC",
-      "summary": "Over the summer, Palo Alto Networks’ Cortex XCOR joined The New Stack podcast to argue that companies should try building",
-      "hash": "e7cbb6c3daf494a0"
-    },
-    {
-      "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
-      "url": "https://thenewstack.io/opencode-code-mode-api/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798565170.0,
-      "published_iso": "2026-12-29 17:26 UTC",
-      "summary": "Anomaly is the company behind an open source AI coding agent called OpenCode, which introduced on Tuesday, a new permission",
-      "hash": "f8020891259e6927"
-    },
-    {
-      "title": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
-      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798563840.0,
-      "published_iso": "2026-12-29 17:04 UTC",
-      "summary": "Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.",
-      "hash": "320647a004eac634",
-      "thumb": "/assets/thumbs/320647a004eac634.jpg"
-    },
-    {
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798563377.0,
-      "published_iso": "2026-12-29 16:56 UTC",
-      "summary": "",
-      "hash": "f9d8574a8dc56ba4",
-      "thumb": "/assets/thumbs/f9d8574a8dc56ba4.png"
-    },
-    {
-      "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
-      "url": "https://thenewstack.io/claude-opus-vs-fable/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798561800.0,
-      "published_iso": "2026-12-29 16:30 UTC",
-      "summary": "Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though",
-      "hash": "a549470ed298112b"
-    },
-    {
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798561800.0,
-      "published_iso": "2026-12-29 16:30 UTC",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy...",
-      "hash": "403870212f3c7980",
-      "thumb": "/assets/thumbs/403870212f3c7980.png"
-    },
-    {
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798560290.0,
-      "published_iso": "2026-12-29 16:04 UTC",
-      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how...",
-      "hash": "eb38f4030a2b0e16",
-      "thumb": "/assets/thumbs/eb38f4030a2b0e16.jpg"
-    },
-    {
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "source": "GitHub Blog",
-      "region": "EUA",
-      "category": "software",
-      "published_ts": 1798560000.0,
-      "published_iso": "2026-12-29 16:00 UTC",
-      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
-      "hash": "376c6c9453f30ec9",
-      "thumb": "/assets/thumbs/376c6c9453f30ec9.png"
     }
   ]
 }
