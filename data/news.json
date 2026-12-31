@@ -1,9 +1,111 @@
 {
-  "updated_at": "2026-12-30 22:01 UTC",
+  "updated_at": "2026-12-31 06:08 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "The funding records broken by European startups in 2026",
+      "url": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798693252.0,
+      "published_iso": "2026-12-31 05:00 UTC",
+      "summary": "",
+      "hash": "ffa0dcb8b09d51c6",
+      "thumb": "/assets/thumbs/ffa0dcb8b09d51c6.png"
+    },
+    {
+      "title": "Europe’s tech leaders share their New Year’s resolutions for 2027",
+      "url": "https://sifted.eu/articles/europes-tech-leaders-share-their-new-years-resolutions-for-2027/",
+      "source": "Sifted",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798693235.0,
+      "published_iso": "2026-12-31 05:00 UTC",
+      "summary": "",
+      "hash": "250b4b9bd6de8a92",
+      "thumb": "/assets/thumbs/250b4b9bd6de8a92.jpg"
+    },
+    {
+      "title": "Multistep Machines",
+      "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798686043.0,
+      "published_iso": "2026-12-31 03:00 UTC",
+      "summary": "I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general)...",
+      "hash": "f8dc623c9a645651"
+    },
+    {
+      "title": "Introduction to Hyperdimensional Computing with Gistish",
+      "url": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798684061.0,
+      "published_iso": "2026-12-31 02:27 UTC",
+      "summary": "",
+      "hash": "070747f35e0a1591"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798679672.0,
+      "published_iso": "2026-12-31 01:14 UTC",
+      "summary": "",
+      "hash": "c5ef41ebb8a2f7c0"
+    },
+    {
+      "title": "Judge refuses to block California’s ban on addictive feeds for under-16s",
+      "url": "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798676265.0,
+      "published_iso": "2026-12-31 00:17 UTC",
+      "summary": "A US judge has refused to block a new California social media law. It bans personalised feeds and autoplay for children under 16. Google, Meta, and TikTok had asked him to stop it before it starts on...",
+      "hash": "d1a0d118ec654479"
+    },
+    {
+      "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+      "url": "https://thenewstack.io/github-stars-ai-agents/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798676189.0,
+      "published_iso": "2026-12-31 00:16 UTC",
+      "summary": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is",
+      "hash": "49497c80d081678b"
+    },
+    {
+      "title": "Five tech giants may outspend the rest of the S&P 500 in 2027, FT reports",
+      "url": "https://thenextweb.com/news/big-tech-capex-2027-outspend-sp-500",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798675114.0,
+      "published_iso": "2026-12-30 23:58 UTC",
+      "summary": "Five tech companies may invest more in 2027 than the rest of the S&P 500 put together. Analysts expect Amazon, Alphabet, Meta, Microsoft, and Oracle to spend a combined $1.2tn, the Financial Times reported...",
+      "hash": "130b09166fab9a00"
+    },
+    {
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798671547.0,
+      "published_iso": "2026-12-30 22:59 UTC",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of...",
+      "hash": "e681fa02979704ae",
+      "thumb": "/assets/thumbs/e681fa02979704ae.jpg"
+    },
     {
       "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
       "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
@@ -47,7 +149,20 @@
       "published_ts": 1798661130.0,
       "published_iso": "2026-12-30 20:05 UTC",
       "summary": "Rock Health’s survey of 8,000 US adults, published June 1, 2026, puts wearable ownership at 46%, up from 13% in 2015, and finds that adoption growth has plateaued. Only 26% of owners use theirs to track...",
-      "hash": "189976cb20e855fb"
+      "hash": "189976cb20e855fb",
+      "thumb": "/assets/thumbs/189976cb20e855fb.jpg"
+    },
+    {
+      "title": "Bringing old OSes back to life on modern hardware",
+      "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798660919.0,
+      "published_iso": "2026-12-30 20:01 UTC",
+      "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
+      "hash": "5993eb671ae5e3be",
+      "thumb": "/assets/thumbs/5993eb671ae5e3be.jpg"
     },
     {
       "title": "Break or die",
@@ -69,7 +184,8 @@
       "published_ts": 1798660247.0,
       "published_iso": "2026-12-30 19:50 UTC",
       "summary": "For years, the European tech debate has followed a familiar script. Startups here grow up, run out of local capital, then either sell to an American acquirer or list too late, too small or not at all...",
-      "hash": "2ec8120591b87946"
+      "hash": "2ec8120591b87946",
+      "thumb": "/assets/thumbs/2ec8120591b87946.jpg"
     },
     {
       "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
@@ -119,6 +235,18 @@
       "hash": "45196804f947b137"
     },
     {
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798653153.0,
+      "published_iso": "2026-12-30 17:52 UTC",
+      "summary": "",
+      "hash": "0454ada1f75e0e90",
+      "thumb": "/assets/thumbs/0454ada1f75e0e90.jpg"
+    },
+    {
       "title": "Fonts can do WHAT?",
       "url": "https://techiavellian.com/fonts-can-do-what/",
       "source": "Lobste.rs",
@@ -164,6 +292,29 @@
       "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor...",
       "hash": "2f62d388bb100dce",
       "thumb": "/assets/thumbs/2f62d388bb100dce.jpg"
+    },
+    {
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798649100.0,
+      "published_iso": "2026-12-30 16:45 UTC",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "hash": "abb9696488cc3fd7",
+      "thumb": "/assets/thumbs/abb9696488cc3fd7.webp"
+    },
+    {
+      "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+      "url": "https://thenewstack.io/no-claude-license-mitnc/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798648944.0,
+      "published_iso": "2026-12-30 16:42 UTC",
+      "summary": "A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too.",
+      "hash": "52f4c58fbc8ddcbb"
     },
     {
       "title": "Trump was wary of hurting Nvidia’s sales after spy warning, NYT reports",
@@ -378,6 +529,17 @@
       "thumb": "/assets/thumbs/02b013820b6ed4da.jpg"
     },
     {
+      "title": "International Space Station chills out during the holidays",
+      "url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798641400.0,
+      "published_iso": "2026-12-30 14:36 UTC",
+      "summary": "Three spacewalks = one restored cooling loop",
+      "hash": "ddb1c47640b4d530"
+    },
+    {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge",
@@ -536,169 +698,6 @@
       "published_iso": "2026-12-30 11:00 UTC",
       "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
       "hash": "53c01cd0dc2baef2"
-    },
-    {
-      "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
-      "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798628400.0,
-      "published_iso": "2026-12-30 11:00 UTC",
-      "summary": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by...",
-      "hash": "35e291d5ffc895dc",
-      "thumb": "/assets/thumbs/35e291d5ffc895dc.jpg"
-    },
-    {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798627065.0,
-      "published_iso": "2026-12-30 10:37 UTC",
-      "summary": "",
-      "hash": "54e380685f014aa0",
-      "thumb": "/assets/thumbs/54e380685f014aa0.png"
-    },
-    {
-      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1798624800.0,
-      "published_iso": "2026-12-30 10:00 UTC",
-      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join...",
-      "hash": "d63ff02887b045ec"
-    },
-    {
-      "title": "Job titles of the future: Neural implant trainer",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1798624800.0,
-      "published_iso": "2026-12-30 10:00 UTC",
-      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis...",
-      "hash": "100bede812cd786e",
-      "thumb": "/assets/thumbs/100bede812cd786e.jpg"
-    },
-    {
-      "title": "Here are the climate highs and lows of 2026",
-      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-      "source": "MIT Tech Review",
-      "region": "EUA",
-      "category": "research",
-      "published_ts": 1798624800.0,
-      "published_iso": "2026-12-30 10:00 UTC",
-      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress...",
-      "hash": "33d2912f81c07753",
-      "thumb": "/assets/thumbs/33d2912f81c07753.jpg"
-    },
-    {
-      "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
-      "url": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798621200.0,
-      "published_iso": "2026-12-30 09:00 UTC",
-      "summary": "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct...",
-      "hash": "15bffd07f29a6540"
-    },
-    {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798617312.0,
-      "published_iso": "2026-12-30 07:55 UTC",
-      "summary": "",
-      "hash": "28f059de92a49474",
-      "thumb": "/assets/thumbs/28f059de92a49474.png"
-    },
-    {
-      "title": "String operations are evil (2025)",
-      "url": "https://boppreh.com/strings",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798600837.0,
-      "published_iso": "2026-12-30 03:20 UTC",
-      "summary": "",
-      "hash": "7ab920b4c6830913",
-      "thumb": "/assets/thumbs/7ab920b4c6830913.png"
-    },
-    {
-      "title": "File descriptors with strings attached",
-      "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798596501.0,
-      "published_iso": "2026-12-30 02:08 UTC",
-      "summary": "",
-      "hash": "1e06b8be6f33beee"
-    },
-    {
-      "title": "ChatGPT is not your friend",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798592968.0,
-      "published_iso": "2026-12-30 01:09 UTC",
-      "summary": "",
-      "hash": "c990b185b83d553e"
-    },
-    {
-      "title": "IBM joins California’s push to train students in quantum computing",
-      "url": "https://thenextweb.com/news/ibm-california-quantum-training-students",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798589084.0,
-      "published_iso": "2026-12-30 00:04 UTC",
-      "summary": "IBM will help to train about 410 students in quantum software through two California projects, led by UCLA and Cal State Long Beach. Each gets $100,000 from a $5M state programme. California also plans a...",
-      "hash": "1ef832df02995e84",
-      "thumb": "/assets/thumbs/1ef832df02995e84.jpg"
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798588946.0,
-      "published_iso": "2026-12-30 00:02 UTC",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "hash": "307960b2b7004a75",
-      "thumb": "/assets/thumbs/307960b2b7004a75.webp"
-    },
-    {
-      "title": "BYD beats its highway charging goal in China with 3,000 stations",
-      "url": "https://thenextweb.com/news/byd-3000-highway-fast-charging-stations",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798588002.0,
-      "published_iso": "2026-12-29 23:46 UTC",
-      "summary": "BYD has opened its 3,000th fast-charging station on China’s highways, 50% more than it planned for 2026. It wants 3,000 more next year and near-full coverage of highway service areas by the end of 2027. It...",
-      "hash": "fa246f9093d558df",
-      "thumb": "/assets/thumbs/fa246f9093d558df.jpg"
-    },
-    {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798587218.0,
-      "published_iso": "2026-12-29 23:33 UTC",
-      "summary": "",
-      "hash": "a6403cf264777842"
     }
   ]
 }
