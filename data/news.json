@@ -1,9 +1,149 @@
 {
-  "updated_at": "2027-01-01 01:22 UTC",
+  "updated_at": "2027-01-01 12:43 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798804800.0,
+      "published_iso": "2027-01-01 12:00 UTC",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "hash": "b77684b57857e81d",
+      "thumb": "/assets/thumbs/b77684b57857e81d.jpg"
+    },
+    {
+      "title": "Solving Advent of Code “Amplification Circuit” in Co",
+      "url": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798804066.0,
+      "published_iso": "2027-01-01 11:47 UTC",
+      "summary": "",
+      "hash": "d28dff4a6d58b673"
+    },
+    {
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798803240.0,
+      "published_iso": "2027-01-01 11:34 UTC",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "hash": "63984da381ace4ed",
+      "thumb": "/assets/thumbs/63984da381ace4ed.jpg"
+    },
+    {
+      "title": "Virginia declares a cyber emergency after hackers reach food aid card data",
+      "url": "https://thenextweb.com/news/virginia-cyber-emergency-food-benefit-cards-national-guard",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798803182.0,
+      "published_iso": "2027-01-01 11:33 UTC",
+      "summary": "Virginia has declared a state of emergency over cyberattacks. The Virginia cyber emergency began on Thursday, a week after hackers hit the systems that handle the state’s food and cash benefits. It is the...",
+      "hash": "274b8f09f2174c60"
+    },
+    {
+      "title": "Musk’s Grok 5 nearly catches Claude and GPT, but few people can use it",
+      "url": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798802504.0,
+      "published_iso": "2027-01-01 11:21 UTC",
+      "summary": "Elon Musk’s SpaceX has launched Grok 5, a new AI model that comes close to the best from Anthropic and OpenAI. But most people cannot use it yet. The Grok 5 beta, which opened on Thursday, is for people who...",
+      "hash": "744910b9eebfc6db"
+    },
+    {
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798802173.0,
+      "published_iso": "2027-01-01 11:16 UTC",
+      "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "hash": "c70ec139417a4a2f"
+    },
+    {
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Tech Review",
+      "region": "EUA",
+      "category": "research",
+      "published_ts": 1798797600.0,
+      "published_iso": "2027-01-01 10:00 UTC",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up...",
+      "hash": "085e5791425b4963",
+      "thumb": "/assets/thumbs/085e5791425b4963.jpg"
+    },
+    {
+      "title": "The rise of the alt AI accelerators",
+      "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798794840.0,
+      "published_iso": "2027-01-01 09:14 UTC",
+      "summary": "Nothing like a GPU shortage to focus minds and open pockets",
+      "hash": "79fc99a7d0f1efdd",
+      "thumb": "/assets/thumbs/79fc99a7d0f1efdd.jpg"
+    },
+    {
+      "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+      "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798790880.0,
+      "published_iso": "2027-01-01 08:08 UTC",
+      "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to...",
+      "hash": "f8f4a3f9f9d9db3b",
+      "thumb": "/assets/thumbs/f8f4a3f9f9d9db3b.jpg"
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798788070.0,
+      "published_iso": "2027-01-01 07:21 UTC",
+      "summary": "",
+      "hash": "845a16820c0914c7",
+      "thumb": "/assets/thumbs/845a16820c0914c7.png"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798782862.0,
+      "published_iso": "2027-01-01 05:54 UTC",
+      "summary": "",
+      "hash": "c7f19ab4c927542b",
+      "thumb": "/assets/thumbs/c7f19ab4c927542b.jpg"
+    },
+    {
+      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+      "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798775700.0,
+      "published_iso": "2027-01-01 03:55 UTC",
+      "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
+      "hash": "fa331eadb92591a7",
+      "thumb": "/assets/thumbs/fa331eadb92591a7.jpg"
+    },
     {
       "title": "The government squeezes in one more startup stake before 2027",
       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
@@ -133,6 +273,30 @@
       "thumb": "/assets/thumbs/b2042c14f6b7edc0.jpg"
     },
     {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798741800.0,
+      "published_iso": "2026-12-31 18:30 UTC",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "hash": "34c9f6034f0eee03",
+      "thumb": "/assets/thumbs/34c9f6034f0eee03.webp"
+    },
+    {
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798740803.0,
+      "published_iso": "2026-12-31 18:13 UTC",
+      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "hash": "382131b26924c478",
+      "thumb": "/assets/thumbs/382131b26924c478.webp"
+    },
+    {
       "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
       "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
       "source": "The New Stack",
@@ -176,7 +340,8 @@
       "published_ts": 1798735968.0,
       "published_iso": "2026-12-31 16:52 UTC",
       "summary": "GitHub has fixed a security flaw that could have let attackers compromise some of the automated jobs that software teams run on its platform. The fix disrupted the service, GitHub Actions, for some...",
-      "hash": "e843a1a0da365395"
+      "hash": "e843a1a0da365395",
+      "thumb": "/assets/thumbs/e843a1a0da365395.jpg"
     },
     {
       "title": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
@@ -199,7 +364,8 @@
       "published_ts": 1798735101.0,
       "published_iso": "2026-12-31 16:38 UTC",
       "summary": "France has shut the website that people use to apply for passports, identity cards, and driving licences, after a data breach. The interior ministry announced the closure on Thursday afternoon. It says that...",
-      "hash": "26db04201c98b41e"
+      "hash": "26db04201c98b41e",
+      "thumb": "/assets/thumbs/26db04201c98b41e.jpg"
     },
     {
       "title": "The next wave of fusion power startups promise to do it cheaper and faster",
@@ -540,168 +706,6 @@
       "published_iso": "2026-12-31 09:45 UTC",
       "summary": "SD Worx, a European provider of HR, pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people intelligence company. The financial terms of the deal were not disclosed, and SD Worx...",
       "hash": "f4a9fb72b2434912"
-    },
-    {
-      "title": "The funding records broken by European startups in 2026",
-      "url": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798693252.0,
-      "published_iso": "2026-12-31 05:00 UTC",
-      "summary": "",
-      "hash": "ffa0dcb8b09d51c6",
-      "thumb": "/assets/thumbs/ffa0dcb8b09d51c6.png"
-    },
-    {
-      "title": "Europe’s tech leaders share their New Year’s resolutions for 2027",
-      "url": "https://sifted.eu/articles/europes-tech-leaders-share-their-new-years-resolutions-for-2027/",
-      "source": "Sifted",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798693235.0,
-      "published_iso": "2026-12-31 05:00 UTC",
-      "summary": "",
-      "hash": "250b4b9bd6de8a92",
-      "thumb": "/assets/thumbs/250b4b9bd6de8a92.jpg"
-    },
-    {
-      "title": "Multistep Machines",
-      "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798686043.0,
-      "published_iso": "2026-12-31 03:00 UTC",
-      "summary": "I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general)...",
-      "hash": "f8dc623c9a645651"
-    },
-    {
-      "title": "Introduction to Hyperdimensional Computing with Gistish",
-      "url": "https://alexalejandre.com/programming/lisp/gistish-intro/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798684061.0,
-      "published_iso": "2026-12-31 02:27 UTC",
-      "summary": "",
-      "hash": "070747f35e0a1591"
-    },
-    {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798679672.0,
-      "published_iso": "2026-12-31 01:14 UTC",
-      "summary": "",
-      "hash": "c5ef41ebb8a2f7c0"
-    },
-    {
-      "title": "Judge refuses to block California’s ban on addictive feeds for under-16s",
-      "url": "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798676265.0,
-      "published_iso": "2026-12-31 00:17 UTC",
-      "summary": "A US judge has refused to block a new California social media law. It bans personalised feeds and autoplay for children under 16. Google, Meta, and TikTok had asked him to stop it before it starts on...",
-      "hash": "d1a0d118ec654479",
-      "thumb": "/assets/thumbs/d1a0d118ec654479.jpg"
-    },
-    {
-      "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
-      "url": "https://thenewstack.io/github-stars-ai-agents/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798676189.0,
-      "published_iso": "2026-12-31 00:16 UTC",
-      "summary": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is",
-      "hash": "49497c80d081678b"
-    },
-    {
-      "title": "Five tech giants may outspend the rest of the S&P 500 in 2027, FT reports",
-      "url": "https://thenextweb.com/news/big-tech-capex-2027-outspend-sp-500",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798675114.0,
-      "published_iso": "2026-12-30 23:58 UTC",
-      "summary": "Five tech companies may invest more in 2027 than the rest of the S&P 500 put together. Analysts expect Amazon, Alphabet, Meta, Microsoft, and Oracle to spend a combined $1.2tn, the Financial Times reported...",
-      "hash": "130b09166fab9a00",
-      "thumb": "/assets/thumbs/130b09166fab9a00.jpg"
-    },
-    {
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798671547.0,
-      "published_iso": "2026-12-30 22:59 UTC",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of...",
-      "hash": "e681fa02979704ae",
-      "thumb": "/assets/thumbs/e681fa02979704ae.jpg"
-    },
-    {
-      "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
-      "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
-      "source": "CNCF Blog",
-      "region": "Global",
-      "category": "cloud",
-      "published_ts": 1798667128.0,
-      "published_iso": "2026-12-30 21:45 UTC",
-      "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
-      "hash": "839b0620ebb16323",
-      "thumb": "/assets/thumbs/839b0620ebb16323.jpg"
-    },
-    {
-      "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
-      "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798661771.0,
-      "published_iso": "2026-12-30 20:16 UTC",
-      "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with",
-      "hash": "538c496c7d32e684"
-    },
-    {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798661543.0,
-      "published_iso": "2026-12-30 20:12 UTC",
-      "summary": "",
-      "hash": "5caebb96f7eb1f69"
-    },
-    {
-      "title": "Sleep tracking is moving off the wrist and into the smart bed",
-      "url": "https://thenextweb.com/news/smart-bed-sleep-tracking-without-wearable",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798661130.0,
-      "published_iso": "2026-12-30 20:05 UTC",
-      "summary": "Rock Health’s survey of 8,000 US adults, published June 1, 2026, puts wearable ownership at 46%, up from 13% in 2015, and finds that adoption growth has plateaued. Only 26% of owners use theirs to track...",
-      "hash": "189976cb20e855fb",
-      "thumb": "/assets/thumbs/189976cb20e855fb.jpg"
-    },
-    {
-      "title": "Bringing old OSes back to life on modern hardware",
-      "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798660919.0,
-      "published_iso": "2026-12-30 20:01 UTC",
-      "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
-      "hash": "5993eb671ae5e3be",
-      "thumb": "/assets/thumbs/5993eb671ae5e3be.jpg"
     }
   ]
 }
