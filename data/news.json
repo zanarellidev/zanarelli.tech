@@ -1,9 +1,206 @@
 {
-  "updated_at": "2026-12-31 16:21 UTC",
+  "updated_at": "2027-01-01 01:22 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798763233.0,
+      "published_iso": "2027-01-01 00:27 UTC",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "hash": "1b8c5ced9b3e87c5",
+      "thumb": "/assets/thumbs/1b8c5ced9b3e87c5.webp"
+    },
+    {
+      "title": "The Mac I Want is Linux",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798756504.0,
+      "published_iso": "2026-12-31 22:35 UTC",
+      "summary": "",
+      "hash": "048e56fdda3dcfa6"
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798751555.0,
+      "published_iso": "2026-12-31 21:12 UTC",
+      "summary": "",
+      "hash": "61c0c50aa96cca9d"
+    },
+    {
+      "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+      "url": "https://thenewstack.io/gemini-flash-price-doubles/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798750459.0,
+      "published_iso": "2026-12-31 20:54 UTC",
+      "summary": "Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers",
+      "hash": "27e42355dbd9c80a"
+    },
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798749819.0,
+      "published_iso": "2026-12-31 20:43 UTC",
+      "summary": "",
+      "hash": "a9bb8718d103af4c",
+      "thumb": "/assets/thumbs/a9bb8718d103af4c.png"
+    },
+    {
+      "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+      "url": "https://zyghost.com/articles/expert-witness.html",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798748019.0,
+      "published_iso": "2026-12-31 20:13 UTC",
+      "summary": "",
+      "hash": "3c5aff063f6f568f"
+    },
+    {
+      "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+      "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798746720.0,
+      "published_iso": "2026-12-31 19:52 UTC",
+      "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through...",
+      "hash": "13a2e0c45bf12479",
+      "thumb": "/assets/thumbs/13a2e0c45bf12479.jpg"
+    },
+    {
+      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798746170.0,
+      "published_iso": "2026-12-31 19:42 UTC",
+      "summary": "Does vinyl still sound better when the music comes from pixels?",
+      "hash": "2a0a85a8530537c8",
+      "thumb": "/assets/thumbs/2a0a85a8530537c8.jpg"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798745278.0,
+      "published_iso": "2026-12-31 19:27 UTC",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "hash": "0a9da094656c9387",
+      "thumb": "/assets/thumbs/0a9da094656c9387.webp"
+    },
+    {
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798745094.0,
+      "published_iso": "2026-12-31 19:24 UTC",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially...",
+      "hash": "b7a8ebb1a76e555e",
+      "thumb": "/assets/thumbs/b7a8ebb1a76e555e.jpg"
+    },
+    {
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "url": "https://spectrum.ieee.org/computer-science-board-game",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1798743602.0,
+      "published_iso": "2026-12-31 19:00 UTC",
+      "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS...",
+      "hash": "b2042c14f6b7edc0",
+      "thumb": "/assets/thumbs/b2042c14f6b7edc0.jpg"
+    },
+    {
+      "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+      "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798740329.0,
+      "published_iso": "2026-12-31 18:05 UTC",
+      "summary": "OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential",
+      "hash": "ce4ffabe95264716"
+    },
+    {
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798737421.0,
+      "published_iso": "2026-12-31 17:17 UTC",
+      "summary": "Sorry, security teams: You've got a lot of work to do",
+      "hash": "618540b21fc58be4",
+      "thumb": "/assets/thumbs/618540b21fc58be4.jpg"
+    },
+    {
+      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+      "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798736400.0,
+      "published_iso": "2026-12-31 17:00 UTC",
+      "summary": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a working staging version in just one week and...",
+      "hash": "cde3ee2982d9a333",
+      "thumb": "/assets/thumbs/cde3ee2982d9a333.jpg"
+    },
+    {
+      "title": "GitHub disrupted its own service to fix a flaw it has yet to explain",
+      "url": "https://thenextweb.com/news/github-actions-flaw-fix-disruption-workflows",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798735968.0,
+      "published_iso": "2026-12-31 16:52 UTC",
+      "summary": "GitHub has fixed a security flaw that could have let attackers compromise some of the automated jobs that software teams run on its platform. The fix disrupted the service, GitHub Actions, for some...",
+      "hash": "e843a1a0da365395"
+    },
+    {
+      "title": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1798735440.0,
+      "published_iso": "2026-12-31 16:44 UTC",
+      "summary": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene.",
+      "hash": "cb2df9e653b6dfa7",
+      "thumb": "/assets/thumbs/cb2df9e653b6dfa7.jpg"
+    },
+    {
+      "title": "France shuts its passport and ID website after a data breach",
+      "url": "https://thenextweb.com/news/france-titres-data-breach-passport-id-website",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798735101.0,
+      "published_iso": "2026-12-31 16:38 UTC",
+      "summary": "France has shut the website that people use to apply for passports, identity cards, and driving licences, after a data breach. The interior ministry announced the closure on Thursday afternoon. It says that...",
+      "hash": "26db04201c98b41e"
+    },
     {
       "title": "The next wave of fusion power startups promise to do it cheaper and faster",
       "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
@@ -25,7 +222,8 @@
       "published_ts": 1798733157.0,
       "published_iso": "2026-12-31 16:05 UTC",
       "summary": "AI agents have found a security hole that sat in most Linux systems for 26 years. The glibc flaw lets an ordinary user of a computer take full control of it, without a password. Security start-up Wakefield...",
-      "hash": "e93add0e000b90c1"
+      "hash": "e93add0e000b90c1",
+      "thumb": "/assets/thumbs/e93add0e000b90c1.jpg"
     },
     {
       "title": "Sysadmins: Just use RSA-4096 and stop caring",
@@ -59,7 +257,8 @@
       "published_ts": 1798732780.0,
       "published_iso": "2026-12-31 15:59 UTC",
       "summary": "South Korea has stopped one of its biggest internet companies from buying the country’s largest crypto exchange. The Fair Trade Commission (FTC) said on Wednesday that Naver’s financial arm cannot take over...",
-      "hash": "6d057e9f674e645a"
+      "hash": "6d057e9f674e645a",
+      "thumb": "/assets/thumbs/6d057e9f674e645a.jpg"
     },
     {
       "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 21 – Dec. 31)",
@@ -214,6 +413,30 @@
       "thumb": "/assets/thumbs/4df6b338450e2f8e.png"
     },
     {
+      "title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+      "url": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798718766.0,
+      "published_iso": "2026-12-31 12:06 UTC",
+      "summary": "Vocals, a Barcelona-based startup whose voice AI copilot helps maintenance technicians diagnose and record faults by phone, has raised €1.3 million in a pre-Seed funding round. The round was led by Abac...",
+      "hash": "4b5ea4ed33403ca0",
+      "thumb": "/assets/thumbs/4b5ea4ed33403ca0.jpg"
+    },
+    {
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798718400.0,
+      "published_iso": "2026-12-31 12:00 UTC",
+      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive...",
+      "hash": "3f1565351946c671",
+      "thumb": "/assets/thumbs/3f1565351946c671.jpg"
+    },
+    {
       "title": "2026’s biggest power play",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "source": "The Verge",
@@ -234,7 +457,8 @@
       "published_ts": 1798718400.0,
       "published_iso": "2026-12-31 12:00 UTC",
       "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-      "hash": "1e4d66ef28fee0c1"
+      "hash": "1e4d66ef28fee0c1",
+      "thumb": "/assets/thumbs/1e4d66ef28fee0c1.jpg"
     },
     {
       "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
@@ -249,6 +473,17 @@
       "thumb": "/assets/thumbs/d0b9f2a483c74a8f.jpg"
     },
     {
+      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
+      "url": "https://www.wired.com/story/best-air-purifiers/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798716600.0,
+      "published_iso": "2026-12-31 11:30 UTC",
+      "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
+      "hash": "8553fff8ce274302"
+    },
+    {
       "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
       "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
       "source": "Wired",
@@ -259,6 +494,17 @@
       "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
       "hash": "2f2c6ce4a47aa891",
       "thumb": "/assets/thumbs/2f2c6ce4a47aa891.jpg"
+    },
+    {
+      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
+      "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798715700.0,
+      "published_iso": "2026-12-31 11:15 UTC",
+      "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
+      "hash": "12b765bf8b8fd6d9"
     },
     {
       "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
@@ -283,6 +529,17 @@
       "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the...",
       "hash": "9ca7a9bbf7a624b1",
       "thumb": "/assets/thumbs/9ca7a9bbf7a624b1.jpg"
+    },
+    {
+      "title": "Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX",
+      "url": "https://www.eu-startups.com/2026/12/belgiums-sd-worx-acquires-cologne-based-ai-workforce-analytics-startup-peopleix/",
+      "source": "EU-Startups",
+      "region": "Europa",
+      "category": "tech",
+      "published_ts": 1798710338.0,
+      "published_iso": "2026-12-31 09:45 UTC",
+      "summary": "SD Worx, a European provider of HR, pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people intelligence company. The financial terms of the deal were not disclosed, and SD Worx...",
+      "hash": "f4a9fb72b2434912"
     },
     {
       "title": "The funding records broken by European startups in 2026",
@@ -445,264 +702,6 @@
       "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
       "hash": "5993eb671ae5e3be",
       "thumb": "/assets/thumbs/5993eb671ae5e3be.jpg"
-    },
-    {
-      "title": "Break or die",
-      "url": "https://fzakaria.com/2026/12/30/break-or-die",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798660863.0,
-      "published_iso": "2026-12-30 20:01 UTC",
-      "summary": "",
-      "hash": "5733ae42aeb22fc1"
-    },
-    {
-      "title": "Europe’s AI champions are scaling without going public",
-      "url": "https://thenextweb.com/news/europe-ai-champions-private-secondary-market",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798660247.0,
-      "published_iso": "2026-12-30 19:50 UTC",
-      "summary": "For years, the European tech debate has followed a familiar script. Startups here grow up, run out of local capital, then either sell to an American acquirer or list too late, too small or not at all...",
-      "hash": "2ec8120591b87946",
-      "thumb": "/assets/thumbs/2ec8120591b87946.jpg"
-    },
-    {
-      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
-      "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798657020.0,
-      "published_iso": "2026-12-30 18:57 UTC",
-      "summary": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
-      "hash": "95b4830d11250586",
-      "thumb": "/assets/thumbs/95b4830d11250586.png"
-    },
-    {
-      "title": "Is Kalshi stacked against the little guy?",
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798656586.0,
-      "published_iso": "2026-12-30 18:49 UTC",
-      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-      "hash": "3f0ce73a63cb448a",
-      "thumb": "/assets/thumbs/3f0ce73a63cb448a.webp"
-    },
-    {
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798655125.0,
-      "published_iso": "2026-12-30 18:25 UTC",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like...",
-      "hash": "222bf6488e27452e",
-      "thumb": "/assets/thumbs/222bf6488e27452e.jpg"
-    },
-    {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798654174.0,
-      "published_iso": "2026-12-30 18:09 UTC",
-      "summary": "",
-      "hash": "45196804f947b137"
-    },
-    {
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798653153.0,
-      "published_iso": "2026-12-30 17:52 UTC",
-      "summary": "",
-      "hash": "0454ada1f75e0e90",
-      "thumb": "/assets/thumbs/0454ada1f75e0e90.jpg"
-    },
-    {
-      "title": "Fonts can do WHAT?",
-      "url": "https://techiavellian.com/fonts-can-do-what/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798652307.0,
-      "published_iso": "2026-12-30 17:38 UTC",
-      "summary": "",
-      "hash": "933234ac6ae25b81",
-      "thumb": "/assets/thumbs/933234ac6ae25b81.png"
-    },
-    {
-      "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
-      "url": "https://thenewstack.io/telegram-tinyasr-apache-license/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798651092.0,
-      "published_iso": "2026-12-30 17:18 UTC",
-      "summary": "In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram’s speech recognition library maintainer",
-      "hash": "5656766fb5c322b4"
-    },
-    {
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798650300.0,
-      "published_iso": "2026-12-30 17:05 UTC",
-      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-      "hash": "f356e9c9ed6aded3",
-      "thumb": "/assets/thumbs/f356e9c9ed6aded3.webp"
-    },
-    {
-      "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
-      "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798650000.0,
-      "published_iso": "2026-12-30 17:00 UTC",
-      "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor...",
-      "hash": "2f62d388bb100dce",
-      "thumb": "/assets/thumbs/2f62d388bb100dce.jpg"
-    },
-    {
-      "title": "Geothermal promises to start reshaping the grid in 2027",
-      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798649100.0,
-      "published_iso": "2026-12-30 16:45 UTC",
-      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-      "hash": "abb9696488cc3fd7",
-      "thumb": "/assets/thumbs/abb9696488cc3fd7.webp"
-    },
-    {
-      "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
-      "url": "https://thenewstack.io/no-claude-license-mitnc/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798648944.0,
-      "published_iso": "2026-12-30 16:42 UTC",
-      "summary": "A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too.",
-      "hash": "52f4c58fbc8ddcbb"
-    },
-    {
-      "title": "Trump was wary of hurting Nvidia’s sales after spy warning, NYT reports",
-      "url": "https://thenextweb.com/news/trump-nvidia-spy-warning-megaspeed-nyt",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798648083.0,
-      "published_iso": "2026-12-30 16:28 UTC",
-      "summary": "US President Donald Trump took no action when officials warned him about a suspected Chinese spy who was close to Nvidia’s chief executive, The New York Times reported on Wednesday. Above all, he was wary...",
-      "hash": "ddf68e3dd2b1381c",
-      "thumb": "/assets/thumbs/ddf68e3dd2b1381c.jpg"
-    },
-    {
-      "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
-      "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798648080.0,
-      "published_iso": "2026-12-30 16:28 UTC",
-      "summary": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
-      "hash": "d7a7fe92bead734b",
-      "thumb": "/assets/thumbs/d7a7fe92bead734b.png"
-    },
-    {
-      "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
-      "url": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798647954.0,
-      "published_iso": "2026-12-30 16:25 UTC",
-      "summary": "Stockholm-based AI startup Rerun, which develops data infrastructure for robotics and physical AI, has reportedly raised €33 million (SEK 380 million), bringing its valuation to €151 million (SEK 1.7...",
-      "hash": "a6093672ac79ad3b",
-      "thumb": "/assets/thumbs/a6093672ac79ad3b.png"
-    },
-    {
-      "title": "Creating your own luck in the tech industry with swyx",
-      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
-      "source": "Pragmatic Engineer",
-      "region": "Europa/Global",
-      "category": "software",
-      "published_ts": 1798647097.0,
-      "published_iso": "2026-12-30 16:11 UTC",
-      "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
-      "hash": "2fe1c20379334ee3",
-      "thumb": "/assets/thumbs/2fe1c20379334ee3.jpg"
-    },
-    {
-      "title": "In 2027, more AI will run on your laptop",
-      "url": "https://thenewstack.io/ai-models-predictions-2027/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798646400.0,
-      "published_iso": "2026-12-30 16:00 UTC",
-      "summary": "While proprietary AI models continue to push the frontier forward, the more interesting story of 2026 was that open-weight models",
-      "hash": "215069b50a6cf569"
-    },
-    {
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-      "source": "GitHub Blog",
-      "region": "EUA",
-      "category": "software",
-      "published_ts": 1798646400.0,
-      "published_iso": "2026-12-30 16:00 UTC",
-      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.",
-      "hash": "832e0f2060f0ee0d",
-      "thumb": "/assets/thumbs/832e0f2060f0ee0d.png"
-    },
-    {
-      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798645398.0,
-      "published_iso": "2026-12-30 15:43 UTC",
-      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-      "hash": "7ecdc5aed4902d32",
-      "thumb": "/assets/thumbs/7ecdc5aed4902d32.webp"
-    },
-    {
-      "title": "Why the most successful software factories in 2027 will be dim",
-      "url": "https://thenewstack.io/dim-software-factories-2027/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798644600.0,
-      "published_iso": "2026-12-30 15:30 UTC",
-      "summary": "Much of the conversation around AI-assisted software development this year centered on how much work coding agents could take on.",
-      "hash": "6d458a38c2a84c1b"
-    },
-    {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798644420.0,
-      "published_iso": "2026-12-30 15:27 UTC",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "hash": "fd4f1e2541cf0cd0",
-      "thumb": "/assets/thumbs/fd4f1e2541cf0cd0.webp"
     }
   ]
 }
