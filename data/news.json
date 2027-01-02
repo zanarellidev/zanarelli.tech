@@ -1,9 +1,88 @@
 {
-  "updated_at": "2027-01-02 15:16 UTC",
-  "feeds_ok": 21,
+  "updated_at": "2027-01-02 20:42 UTC",
+  "feeds_ok": 20,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "The Leibniz programming language: a new type-safe C99 [auf Deutsch]",
+      "url": "https://di-fg.de/leibniz-sprache.html",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798918963.0,
+      "published_iso": "2027-01-02 19:42 UTC",
+      "summary": "",
+      "hash": "211f91a679e4ff4b"
+    },
+    {
+      "title": "Inbox Zero for Privacy, not Productivity",
+      "url": "https://マリウス.com/inbox-zero-for-privacy-not-productivity/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798916508.0,
+      "published_iso": "2027-01-02 19:01 UTC",
+      "summary": "",
+      "hash": "2b5abf37de361c9b"
+    },
+    {
+      "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+      "source": "TechCrunch",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798916005.0,
+      "published_iso": "2027-01-02 18:53 UTC",
+      "summary": "Asha Sharma is still bullish on AI.",
+      "hash": "b9d140455fa576b0",
+      "thumb": "/assets/thumbs/b9d140455fa576b0.webp"
+    },
+    {
+      "title": "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
+      "url": "https://elbowsapp.ca/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798911790.0,
+      "published_iso": "2027-01-02 17:43 UTC",
+      "summary": "",
+      "hash": "0b1c81d59017f6b2"
+    },
+    {
+      "title": "Classic 1931 films of 'Dracula' and 'Frankenstein' enter the public domain",
+      "url": "https://www.polygon.com/public-domain-list-2027/",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798909310.0,
+      "published_iso": "2027-01-02 17:01 UTC",
+      "summary": "",
+      "hash": "31299795e43f8505",
+      "thumb": "/assets/thumbs/31299795e43f8505.jpg"
+    },
+    {
+      "title": "Anthropic’s privacy blunder leaves developers questioning trust",
+      "url": "https://thenewstack.io/anthropic-claude-developer-trust/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798907429.0,
+      "published_iso": "2027-01-02 16:30 UTC",
+      "summary": "Anthropic’s recent admission over the device-fingerprinting mechanism in Claude Desktop for Windows and macOS has brought the organization under scrutiny",
+      "hash": "6080ca16c898e734"
+    },
+    {
+      "title": "River says its new AI model beats DeepSeek at coding — but you’ll need nearly 2 TB of GPU memory to run it",
+      "url": "https://thenewstack.io/river-ai-beats-deepseek/",
+      "source": "The New Stack",
+      "region": "EUA",
+      "category": "cloud",
+      "published_ts": 1798903800.0,
+      "published_iso": "2027-01-02 15:30 UTC",
+      "summary": "A U.S. startup founded by xAI co-founder Igor Babuschkin called River AI had four engineers that spent about two months",
+      "hash": "e914b4b9c1ee4fd2"
+    },
     {
       "title": "Navigating The Future Of Open Source",
       "url": "https://www.aeracode.org/2027/01/02/navigating-future-open-source/",
@@ -48,7 +127,8 @@
       "published_ts": 1798900866.0,
       "published_iso": "2027-01-02 14:41 UTC",
       "summary": "Tesla delivered 1,835,718 vehicles in 2026, more than in any year before. That is 12% more than in 2025, and it ends two years of falling sales. The company published the numbers on Saturday. The last three...",
-      "hash": "84a9822ab30a75a4"
+      "hash": "84a9822ab30a75a4",
+      "thumb": "/assets/thumbs/84a9822ab30a75a4.jpg"
     },
     {
       "title": "Stewart Brand, whose catalogue inspired Steve Jobs, has died at 88",
@@ -59,7 +139,30 @@
       "published_ts": 1798899944.0,
       "published_iso": "2027-01-02 14:25 UTC",
       "summary": "Stewart Brand, who published the Whole Earth Catalog and helped to start one of the first online communities, died on Friday at his home in Petaluma, California. He was 88. The cause was idiopathic...",
-      "hash": "e665ae3b5075494e"
+      "hash": "e665ae3b5075494e",
+      "thumb": "/assets/thumbs/e665ae3b5075494e.jpg"
+    },
+    {
+      "title": "Stolen WhatsApp keys could let scammers write as your bank, CloudSEK says",
+      "url": "https://thenextweb.com/news/whatsapp-business-keys-stolen-ai-agents-cloudsek",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798898657.0,
+      "published_iso": "2027-01-02 14:04 UTC",
+      "summary": "Hackers have collected more than 23,900 of the digital keys that companies use to send WhatsApp messages, and they are still looking for more. With a working key, a scammer can write to customers as the...",
+      "hash": "bf7964515622bcd7"
+    },
+    {
+      "title": "At least 22 shops warn Romanian customers after a wave of cyberattacks",
+      "url": "https://thenextweb.com/news/romania-cyberattacks-shops-customers-carrefour-dr-max-suppliers",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798897503.0,
+      "published_iso": "2027-01-02 13:45 UTC",
+      "summary": "At least 22 shops have warned customers in Romania since mid-December that hackers may have their data. The list includes Carrefour, Ikea, the DIY chain Dedeman, and the pharmacy chain Dr. Max. At least 15...",
+      "hash": "7c3f8cb600b35c85"
     },
     {
       "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
@@ -98,6 +201,18 @@
       "thumb": "/assets/thumbs/998e9253471eb22a.jpg"
     },
     {
+      "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+      "url": "https://www.wired.com/story/best-handheld-vacuums/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798889400.0,
+      "published_iso": "2027-01-02 11:30 UTC",
+      "summary": "Lightweight, powerful, and generally inexpensive, the handheld vacuum is the perfect household helper.",
+      "hash": "10640ed9e0eb40fb",
+      "thumb": "/assets/thumbs/10640ed9e0eb40fb.jpg"
+    },
+    {
       "title": "Exoskeletons Are Coming for Your Knees",
       "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
       "source": "Wired",
@@ -106,7 +221,20 @@
       "published_ts": 1798889400.0,
       "published_iso": "2027-01-02 11:30 UTC",
       "summary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski.",
-      "hash": "92ed3f9de9c7897e"
+      "hash": "92ed3f9de9c7897e",
+      "thumb": "/assets/thumbs/92ed3f9de9c7897e.jpg"
+    },
+    {
+      "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+      "url": "https://www.wired.com/gallery/the-best-juicer-2027/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798887780.0,
+      "published_iso": "2027-01-02 11:03 UTC",
+      "summary": "The best glass of juice is the one you’ll actually make. We found machines with fewer parts to rinse, removable pieces you can toss in the dishwasher, and hoppers you can fill in one go.",
+      "hash": "ea9beba43e36fbe2",
+      "thumb": "/assets/thumbs/ea9beba43e36fbe2.jpg"
     },
     {
       "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
@@ -578,134 +706,6 @@
       "summary": "",
       "hash": "c7f19ab4c927542b",
       "thumb": "/assets/thumbs/c7f19ab4c927542b.jpg"
-    },
-    {
-      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
-      "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798775700.0,
-      "published_iso": "2027-01-01 03:55 UTC",
-      "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
-      "hash": "fa331eadb92591a7",
-      "thumb": "/assets/thumbs/fa331eadb92591a7.jpg"
-    },
-    {
-      "title": "The government squeezes in one more startup stake before 2027",
-      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798763233.0,
-      "published_iso": "2027-01-01 00:27 UTC",
-      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
-      "hash": "1b8c5ced9b3e87c5",
-      "thumb": "/assets/thumbs/1b8c5ced9b3e87c5.webp"
-    },
-    {
-      "title": "The Mac I Want is Linux",
-      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798756504.0,
-      "published_iso": "2026-12-31 22:35 UTC",
-      "summary": "",
-      "hash": "048e56fdda3dcfa6"
-    },
-    {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798751555.0,
-      "published_iso": "2026-12-31 21:12 UTC",
-      "summary": "",
-      "hash": "61c0c50aa96cca9d"
-    },
-    {
-      "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
-      "url": "https://thenewstack.io/gemini-flash-price-doubles/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798750459.0,
-      "published_iso": "2026-12-31 20:54 UTC",
-      "summary": "Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers",
-      "hash": "27e42355dbd9c80a"
-    },
-    {
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798749819.0,
-      "published_iso": "2026-12-31 20:43 UTC",
-      "summary": "",
-      "hash": "a9bb8718d103af4c",
-      "thumb": "/assets/thumbs/a9bb8718d103af4c.png"
-    },
-    {
-      "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
-      "url": "https://zyghost.com/articles/expert-witness.html",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798748019.0,
-      "published_iso": "2026-12-31 20:13 UTC",
-      "summary": "",
-      "hash": "3c5aff063f6f568f"
-    },
-    {
-      "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
-      "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798746720.0,
-      "published_iso": "2026-12-31 19:52 UTC",
-      "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through...",
-      "hash": "13a2e0c45bf12479",
-      "thumb": "/assets/thumbs/13a2e0c45bf12479.jpg"
-    },
-    {
-      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798746170.0,
-      "published_iso": "2026-12-31 19:42 UTC",
-      "summary": "Does vinyl still sound better when the music comes from pixels?",
-      "hash": "2a0a85a8530537c8",
-      "thumb": "/assets/thumbs/2a0a85a8530537c8.jpg"
-    },
-    {
-      "title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798745278.0,
-      "published_iso": "2026-12-31 19:27 UTC",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "hash": "0a9da094656c9387",
-      "thumb": "/assets/thumbs/0a9da094656c9387.webp"
-    },
-    {
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "source": "The Verge",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798745094.0,
-      "published_iso": "2026-12-31 19:24 UTC",
-      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially...",
-      "hash": "b7a8ebb1a76e555e",
-      "thumb": "/assets/thumbs/b7a8ebb1a76e555e.jpg"
     }
   ]
 }
