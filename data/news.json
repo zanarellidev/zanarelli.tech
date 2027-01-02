@@ -1,9 +1,149 @@
 {
-  "updated_at": "2027-01-02 05:58 UTC",
+  "updated_at": "2027-01-02 15:16 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Navigating The Future Of Open Source",
+      "url": "https://www.aeracode.org/2027/01/02/navigating-future-open-source/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798902914.0,
+      "published_iso": "2027-01-02 15:15 UTC",
+      "summary": "",
+      "hash": "ff06499ea50dda81"
+    },
+    {
+      "title": "Scrapbook · One cache API for every PHP cache backend",
+      "url": "https://www.scrapbook.cash/",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798902247.0,
+      "published_iso": "2027-01-02 15:04 UTC",
+      "summary": "",
+      "hash": "a755af5844ae5762",
+      "thumb": "/assets/thumbs/a755af5844ae5762.png"
+    },
+    {
+      "title": "The Official Swift MCP SDK Reaches 1.0 and 100% Protocol Conformance",
+      "url": "https://www.infoq.com/news/2027/01/swift-mcp-sdk-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798902000.0,
+      "published_iso": "2027-01-02 15:00 UTC",
+      "summary": "The official Swift SDK for the Model Context Protocol (MCP) has reached version 1.0, enabling the creation of MCP servers across all Apple platforms and Linux, as announced by Andrey Velichkevich, Swift MCP...",
+      "hash": "f550ad66ffb7ce01",
+      "thumb": "/assets/thumbs/f550ad66ffb7ce01.jpg"
+    },
+    {
+      "title": "Tesla delivered a record 1.84M EVs in 2026, but BYD sold far more",
+      "url": "https://thenextweb.com/news/tesla-deliveries-record-2026-byd-europe",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798900866.0,
+      "published_iso": "2027-01-02 14:41 UTC",
+      "summary": "Tesla delivered 1,835,718 vehicles in 2026, more than in any year before. That is 12% more than in 2025, and it ends two years of falling sales. The company published the numbers on Saturday. The last three...",
+      "hash": "84a9822ab30a75a4"
+    },
+    {
+      "title": "Stewart Brand, whose catalogue inspired Steve Jobs, has died at 88",
+      "url": "https://thenextweb.com/news/stewart-brand-dies-whole-earth-catalog-well-steve-jobs",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798899944.0,
+      "published_iso": "2027-01-02 14:25 UTC",
+      "summary": "Stewart Brand, who published the Whole Earth Catalog and helped to start one of the first online communities, died on Friday at his home in Petaluma, California. He was 88. The cause was idiopathic...",
+      "hash": "e665ae3b5075494e"
+    },
+    {
+      "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+      "url": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1798894802.0,
+      "published_iso": "2027-01-02 13:00 UTC",
+      "summary": "The week of his 96th birthday he fell in the unfamiliar hallway of his new wife’s home. From his sunlit bed, he told me about the Able Mouse he was developing for arthritic hands, how it could register a...",
+      "hash": "5c7c2fec20606b4d",
+      "thumb": "/assets/thumbs/5c7c2fec20606b4d.jpg"
+    },
+    {
+      "title": "Bericht: Internet im Iran stark gedrosselt",
+      "url": "https://www.heise.de/news/Bericht-Internet-im-Iran-stark-gedrosselt-11574334.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "Heise Online",
+      "region": "Europa (DE)",
+      "category": "tech",
+      "published_ts": 1798892700.0,
+      "published_iso": "2027-01-02 12:25 UTC",
+      "summary": "Nach dem Wiederaufflammen des Krieges meldet Netblocks einen fast vollständigen Internetausfall im Iran. Was die Einschränkungen für die Bevölkerung bedeuten.",
+      "hash": "0107640a3a94c1d3",
+      "thumb": "/assets/thumbs/0107640a3a94c1d3.jpg"
+    },
+    {
+      "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+      "url": "https://www.wired.com/story/best-gaming-monitors/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798891200.0,
+      "published_iso": "2027-01-02 12:00 UTC",
+      "summary": "After your PC, there’s no more important part of your gaming setup than your monitor. After testing many of the latest models, here are our top picks.",
+      "hash": "998e9253471eb22a",
+      "thumb": "/assets/thumbs/998e9253471eb22a.jpg"
+    },
+    {
+      "title": "Exoskeletons Are Coming for Your Knees",
+      "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
+      "source": "Wired",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798889400.0,
+      "published_iso": "2027-01-02 11:30 UTC",
+      "summary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski.",
+      "hash": "92ed3f9de9c7897e"
+    },
+    {
+      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+      "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+      "source": "The Register",
+      "region": "Europa (UK)",
+      "category": "tech",
+      "published_ts": 1798884900.0,
+      "published_iso": "2027-01-02 10:15 UTC",
+      "summary": "Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them",
+      "hash": "88ed17ed2c5d752b",
+      "thumb": "/assets/thumbs/88ed17ed2c5d752b.jpg"
+    },
+    {
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798877753.0,
+      "published_iso": "2027-01-02 08:15 UTC",
+      "summary": "",
+      "hash": "fe9fb810776695a8",
+      "thumb": "/assets/thumbs/fe9fb810776695a8.png"
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798868961.0,
+      "published_iso": "2027-01-02 05:49 UTC",
+      "summary": "",
+      "hash": "c3b5545397e67f32",
+      "thumb": "/assets/thumbs/c3b5545397e67f32.png"
+    },
     {
       "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
       "url": "https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -70,7 +210,8 @@
       "published_ts": 1798842564.0,
       "published_iso": "2027-01-01 22:29 UTC",
       "summary": "US startups raised a record $618.5 billion in 2026, almost twice as much as the year before. Four of every five dollars went to AI companies. But the boom was narrow: fewer venture funds raised money, and...",
-      "hash": "11b9dc6e3470d75c"
+      "hash": "11b9dc6e3470d75c",
+      "thumb": "/assets/thumbs/11b9dc6e3470d75c.jpg"
     },
     {
       "title": "Jensen Huang gave away $126M in Nvidia shares, and a third is hard to trace",
@@ -81,7 +222,8 @@
       "published_ts": 1798841376.0,
       "published_iso": "2027-01-01 22:09 UTC",
       "summary": "Jensen Huang gave away Nvidia shares worth about $126 million in a single day. Two-thirds went to his family’s foundation. The rest, about $42 million, went to an account that the filing does not name, and...",
-      "hash": "b04302bb66990671"
+      "hash": "b04302bb66990671",
+      "thumb": "/assets/thumbs/b04302bb66990671.jpg"
     },
     {
       "title": "Chemist Warehouse finds a hidden data breach 19 days after ruling one out",
@@ -564,148 +706,6 @@
       "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially...",
       "hash": "b7a8ebb1a76e555e",
       "thumb": "/assets/thumbs/b7a8ebb1a76e555e.jpg"
-    },
-    {
-      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
-      "url": "https://spectrum.ieee.org/computer-science-board-game",
-      "source": "IEEE Spectrum",
-      "region": "EUA",
-      "category": "engineering",
-      "published_ts": 1798743602.0,
-      "published_iso": "2026-12-31 19:00 UTC",
-      "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS...",
-      "hash": "b2042c14f6b7edc0",
-      "thumb": "/assets/thumbs/b2042c14f6b7edc0.jpg"
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798741800.0,
-      "published_iso": "2026-12-31 18:30 UTC",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "hash": "34c9f6034f0eee03",
-      "thumb": "/assets/thumbs/34c9f6034f0eee03.webp"
-    },
-    {
-      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798740803.0,
-      "published_iso": "2026-12-31 18:13 UTC",
-      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
-      "hash": "382131b26924c478",
-      "thumb": "/assets/thumbs/382131b26924c478.webp"
-    },
-    {
-      "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
-      "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
-      "source": "The New Stack",
-      "region": "EUA",
-      "category": "cloud",
-      "published_ts": 1798740329.0,
-      "published_iso": "2026-12-31 18:05 UTC",
-      "summary": "OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential",
-      "hash": "ce4ffabe95264716"
-    },
-    {
-      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798737421.0,
-      "published_iso": "2026-12-31 17:17 UTC",
-      "summary": "Sorry, security teams: You've got a lot of work to do",
-      "hash": "618540b21fc58be4",
-      "thumb": "/assets/thumbs/618540b21fc58be4.jpg"
-    },
-    {
-      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
-      "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798736400.0,
-      "published_iso": "2026-12-31 17:00 UTC",
-      "summary": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a working staging version in just one week and...",
-      "hash": "cde3ee2982d9a333",
-      "thumb": "/assets/thumbs/cde3ee2982d9a333.jpg"
-    },
-    {
-      "title": "GitHub disrupted its own service to fix a flaw it has yet to explain",
-      "url": "https://thenextweb.com/news/github-actions-flaw-fix-disruption-workflows",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798735968.0,
-      "published_iso": "2026-12-31 16:52 UTC",
-      "summary": "GitHub has fixed a security flaw that could have let attackers compromise some of the automated jobs that software teams run on its platform. The fix disrupted the service, GitHub Actions, for some...",
-      "hash": "e843a1a0da365395",
-      "thumb": "/assets/thumbs/e843a1a0da365395.jpg"
-    },
-    {
-      "title": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
-      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "Heise Online",
-      "region": "Europa (DE)",
-      "category": "tech",
-      "published_ts": 1798735440.0,
-      "published_iso": "2026-12-31 16:44 UTC",
-      "summary": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene.",
-      "hash": "cb2df9e653b6dfa7",
-      "thumb": "/assets/thumbs/cb2df9e653b6dfa7.jpg"
-    },
-    {
-      "title": "France shuts its passport and ID website after a data breach",
-      "url": "https://thenextweb.com/news/france-titres-data-breach-passport-id-website",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798735101.0,
-      "published_iso": "2026-12-31 16:38 UTC",
-      "summary": "France has shut the website that people use to apply for passports, identity cards, and driving licences, after a data breach. The interior ministry announced the closure on Thursday afternoon. It says that...",
-      "hash": "26db04201c98b41e",
-      "thumb": "/assets/thumbs/26db04201c98b41e.jpg"
-    },
-    {
-      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
-      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798733400.0,
-      "published_iso": "2026-12-31 16:10 UTC",
-      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-      "hash": "f6cbd15ca35f112e",
-      "thumb": "/assets/thumbs/f6cbd15ca35f112e.webp"
-    },
-    {
-      "title": "AI agents find a 26-year-old Linux flaw that gives any user full control",
-      "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798733157.0,
-      "published_iso": "2026-12-31 16:05 UTC",
-      "summary": "AI agents have found a security hole that sat in most Linux systems for 26 years. The glibc flaw lets an ordinary user of a computer take full control of it, without a password. Security start-up Wakefield...",
-      "hash": "e93add0e000b90c1",
-      "thumb": "/assets/thumbs/e93add0e000b90c1.jpg"
-    },
-    {
-      "title": "Sysadmins: Just use RSA-4096 and stop caring",
-      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798733085.0,
-      "published_iso": "2026-12-31 16:04 UTC",
-      "summary": "",
-      "hash": "d9e7621f4f84e81b"
     }
   ]
 }
