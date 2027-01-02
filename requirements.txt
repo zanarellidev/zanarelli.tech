@@ -1,4 +1,5 @@
 feedparser==6.0.14 \
     --hash=sha256:e35e3f760151b0c3b22cac9684155cae186a233e16c49bcbc6c49e91e3131137
-feedparser-sgmllib==2.1.0 \
-    --hash=sha256:2cab2d43b95a954f920f18aebce7a4dbbb3f539780b127e2aa114f579821e01d
+feedparser-sgmllib==2.2.0 \
+    --hash=sha256:291234ce8ef9c212f25736a006b38c2cda22efa06ac1b1965290c96cde32b19e \
+    --hash=sha256:531a9eb2ad4d91e4a7bfebd1bdfbba7d46b72ee54a787d55cc435cdc2c459545
