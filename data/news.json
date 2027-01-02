@@ -1,9 +1,88 @@
 {
-  "updated_at": "2027-01-01 22:13 UTC",
+  "updated_at": "2027-01-02 05:58 UTC",
   "feeds_ok": 21,
   "feeds_total": 21,
   "highlights": [],
   "items": [
+    {
+      "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
+      "url": "https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798866300.0,
+      "published_iso": "2027-01-02 05:05 UTC",
+      "summary": "Unstable Build has released Rune, a GPU-accelerated, character-grid IDE written in Go, under the GPLv3. Its terminal performs comparably to Alacritty and Ghostty in vtebench tests. Extensions use a gRPC...",
+      "hash": "589eb3d7d2a8a579",
+      "thumb": "/assets/thumbs/589eb3d7d2a8a579.jpg"
+    },
+    {
+      "title": "meta: Add a neutral \"I disagree\" flag",
+      "url": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798861020.0,
+      "published_iso": "2027-01-02 03:37 UTC",
+      "summary": "I think in a lot of cases flags tend to be the only way some people can use to disagree with some point. I often do the opposite though - up vote something I disagree with and reply to it. This is in the...",
+      "hash": "4dd7ed700a563401"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798857753.0,
+      "published_iso": "2027-01-02 02:42 UTC",
+      "summary": "",
+      "hash": "933b2206923fe266"
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "Hacker News",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798855166.0,
+      "published_iso": "2027-01-02 01:59 UTC",
+      "summary": "",
+      "hash": "ad467101d668c931",
+      "thumb": "/assets/thumbs/ad467101d668c931.png"
+    },
+    {
+      "title": "The synthesis of algorithmic systems (1966)",
+      "url": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+      "source": "Lobste.rs",
+      "region": "Global",
+      "category": "software",
+      "published_ts": 1798849433.0,
+      "published_iso": "2027-01-02 00:23 UTC",
+      "summary": "The very first Turing Award lecture. (ACM open access) Comments",
+      "hash": "7bfd8bb3d69d9466"
+    },
+    {
+      "title": "US startups raised a record $618.5B in 2026, and AI took 80% of it",
+      "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798842564.0,
+      "published_iso": "2027-01-01 22:29 UTC",
+      "summary": "US startups raised a record $618.5 billion in 2026, almost twice as much as the year before. Four of every five dollars went to AI companies. But the boom was narrow: fewer venture funds raised money, and...",
+      "hash": "11b9dc6e3470d75c"
+    },
+    {
+      "title": "Jensen Huang gave away $126M in Nvidia shares, and a third is hard to trace",
+      "url": "https://thenextweb.com/news/jensen-huang-donation-126-million-nvidia-shares-foundation",
+      "source": "The Next Web",
+      "region": "Europa (NL)",
+      "category": "tech",
+      "published_ts": 1798841376.0,
+      "published_iso": "2027-01-01 22:09 UTC",
+      "summary": "Jensen Huang gave away Nvidia shares worth about $126 million in a single day. Two-thirds went to his family’s foundation. The rest, about $42 million, went to an account that the filing does not name, and...",
+      "hash": "b04302bb66990671"
+    },
     {
       "title": "Chemist Warehouse finds a hidden data breach 19 days after ruling one out",
       "url": "https://thenextweb.com/news/chemist-warehouse-data-breach-4300-customers-website-offline",
@@ -13,7 +92,8 @@
       "published_ts": 1798840976.0,
       "published_iso": "2027-01-01 22:02 UTC",
       "summary": "Australian pharmacy chain Chemist Warehouse has found a data breach that affects about 4,300 online customers. It says that it stopped the hack on 29 December. Less than three weeks earlier, the chain’s...",
-      "hash": "d3a34ea64c2266c7"
+      "hash": "d3a34ea64c2266c7",
+      "thumb": "/assets/thumbs/d3a34ea64c2266c7.jpg"
     },
     {
       "title": "A Lean introduction to dependent types",
@@ -47,7 +127,8 @@
       "published_ts": 1798837412.0,
       "published_iso": "2027-01-01 21:03 UTC",
       "summary": "Hackers are building a new iPhone attack on live websites. They test unfinished code on the people who visit, then use the results to improve it. If your iPhone runs any version from iOS 27.0 to 27.2.1...",
-      "hash": "9a26fb26f231c252"
+      "hash": "9a26fb26f231c252",
+      "thumb": "/assets/thumbs/9a26fb26f231c252.jpg"
     },
     {
       "title": "Lisp interpreter in SQL",
@@ -120,6 +201,18 @@
       "thumb": "/assets/thumbs/da8f3a969db548b9.webp"
     },
     {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798822607.0,
+      "published_iso": "2027-01-01 16:56 UTC",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift...",
+      "hash": "84992e71ae9fb144",
+      "thumb": "/assets/thumbs/84992e71ae9fb144.jpg"
+    },
+    {
       "title": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "source": "Hacker News",
@@ -153,6 +246,30 @@
       "published_iso": "2027-01-01 14:09 UTC",
       "summary": "Security updates have been issued by Debian (kernel, python-django, and srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans...",
       "hash": "d74018ade576c472"
+    },
+    {
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "url": "https://spectrum.ieee.org/rd-spending",
+      "source": "IEEE Spectrum",
+      "region": "EUA",
+      "category": "engineering",
+      "published_ts": 1798812002.0,
+      "published_iso": "2027-01-01 14:00 UTC",
+      "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and...",
+      "hash": "0abcbc34506f020f",
+      "thumb": "/assets/thumbs/0abcbc34506f020f.png"
+    },
+    {
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source": "The Verge",
+      "region": "EUA",
+      "category": "tech",
+      "published_ts": 1798812000.0,
+      "published_iso": "2027-01-01 14:00 UTC",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931...",
+      "hash": "218057cd2064188d",
+      "thumb": "/assets/thumbs/218057cd2064188d.jpg"
     },
     {
       "title": "Hyte Y50 Review: A PC Case With Endless Aura",
@@ -235,6 +352,18 @@
       "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
       "hash": "ed97c4fcf31851f7",
       "thumb": "/assets/thumbs/ed97c4fcf31851f7.jpg"
+    },
+    {
+      "title": "Presentation: Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
+      "url": "https://www.infoq.com/presentations/llm-evaluations-healthcare-production/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "region": "EUA/Global",
+      "category": "software",
+      "published_ts": 1798801200.0,
+      "published_iso": "2027-01-01 11:00 UTC",
+      "summary": "Clara Matos explains how to build a robust, eval-driven lifecycle for LLMs in high-stakes healthcare applications. Drawing from scaling Phoenix, she details how to design representative datasets, align...",
+      "hash": "415cd30ac214c025",
+      "thumb": "/assets/thumbs/415cd30ac214c025.jpg"
     },
     {
       "title": "The 17 Best EVs Coming in 2027",
@@ -577,135 +706,6 @@
       "published_iso": "2026-12-31 16:04 UTC",
       "summary": "",
       "hash": "d9e7621f4f84e81b"
-    },
-    {
-      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-      "source": "TechCrunch",
-      "region": "EUA",
-      "category": "tech",
-      "published_ts": 1798732800.0,
-      "published_iso": "2026-12-31 16:00 UTC",
-      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
-      "hash": "dff3dab105f1bc8e",
-      "thumb": "/assets/thumbs/dff3dab105f1bc8e.webp"
-    },
-    {
-      "title": "South Korea stops Naver from buying the country’s biggest crypto exchange",
-      "url": "https://thenextweb.com/news/naver-dunamu-deal-blocked-south-korea-upbit",
-      "source": "The Next Web",
-      "region": "Europa (NL)",
-      "category": "tech",
-      "published_ts": 1798732780.0,
-      "published_iso": "2026-12-31 15:59 UTC",
-      "summary": "South Korea has stopped one of its biggest internet companies from buying the country’s largest crypto exchange. The Fair Trade Commission (FTC) said on Wednesday that Naver’s financial arm cannot take over...",
-      "hash": "6d057e9f674e645a",
-      "thumb": "/assets/thumbs/6d057e9f674e645a.jpg"
-    },
-    {
-      "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 21 – Dec. 31)",
-      "url": "https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-21-dec-31/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798732593.0,
-      "published_iso": "2026-12-31 15:56 UTC",
-      "summary": "This article is visible for CLUB members only. If you are already a member but don’t see the content of this article, please login here. If you’re not a CLUB member yet, but you’d like to read members-only...",
-      "hash": "cef9eebdacd3d525",
-      "thumb": "/assets/thumbs/cef9eebdacd3d525.png"
-    },
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798729285.0,
-      "published_iso": "2026-12-31 15:01 UTC",
-      "summary": "",
-      "hash": "d59d8da9730c0806",
-      "thumb": "/assets/thumbs/d59d8da9730c0806.jpg"
-    },
-    {
-      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
-      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "region": "EUA/Global",
-      "category": "software",
-      "published_ts": 1798729200.0,
-      "published_iso": "2026-12-31 15:00 UTC",
-      "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories...",
-      "hash": "f545e3b7919fcee7",
-      "thumb": "/assets/thumbs/f545e3b7919fcee7.jpg"
-    },
-    {
-      "title": "British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
-      "url": "https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/",
-      "source": "EU-Startups",
-      "region": "Europa",
-      "category": "tech",
-      "published_ts": 1798728741.0,
-      "published_iso": "2026-12-31 14:52 UTC",
-      "summary": "London-based CleanTech startup Arenko, which develops software to optimise battery energy storage and renewable energy assets, has raised approximately €3.8 million (£3.24 million) through a new share...",
-      "hash": "653aab25cb3cb791",
-      "thumb": "/assets/thumbs/653aab25cb3cb791.png"
-    },
-    {
-      "title": "Maybe We're All A Bit Liable?",
-      "url": "https://leejo.github.io/2026/12/31/liability/",
-      "source": "Lobste.rs",
-      "region": "Global",
-      "category": "software",
-      "published_ts": 1798727099.0,
-      "published_iso": "2026-12-31 14:24 UTC",
-      "summary": "",
-      "hash": "8d9bff71c4e7daed"
-    },
-    {
-      "title": "Niri 26.12 released",
-      "url": "https://lwn.net/Articles/1117144/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1798726678.0,
-      "published_iso": "2026-12-31 14:17 UTC",
-      "summary": "Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, addition of remote...",
-      "hash": "de569be5f718a445"
-    },
-    {
-      "title": "Ladybird browser flies onto Windows",
-      "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798726187.0,
-      "published_iso": "2026-12-31 14:09 UTC",
-      "summary": "Indie browser hits alpha status and is an alternative to the status quo",
-      "hash": "c9ce32ccba69cfe8",
-      "thumb": "/assets/thumbs/c9ce32ccba69cfe8.jpg"
-    },
-    {
-      "title": "Security updates for Thursday",
-      "url": "https://lwn.net/Articles/1117143/",
-      "source": "LWN.net",
-      "region": "EUA/Europa",
-      "category": "systems",
-      "published_ts": 1798725838.0,
-      "published_iso": "2026-12-31 14:03 UTC",
-      "summary": "Security updates have been issued by Debian (activemq, ark, collectd, imagemagick, kernel, and wpa), Fedora (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython...",
-      "hash": "38fedd034ca30603"
-    },
-    {
-      "title": "Pushing 50, Voyager 1 returns to science operations",
-      "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
-      "source": "The Register",
-      "region": "Europa (UK)",
-      "category": "tech",
-      "published_ts": 1798725751.0,
-      "published_iso": "2026-12-31 14:02 UTC",
-      "summary": "Veteran probes get ready for a half century since launch",
-      "hash": "30dd324a1b7988d9",
-      "thumb": "/assets/thumbs/30dd324a1b7988d9.jpg"
     }
   ]
 }
